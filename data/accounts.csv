@@ -1,0 +1,401 @@
+account_id,name,domain,industry,employee_count,hq_country,hq_state,erp_system,segment,owner,lifecycle_stage,created_at
+ACC-0001,Riverbend Outfitters Inc.,riverbendoutfitters.example,Retail,2633,US,GA,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-01-01 08:28:00
+ACC-0002,Northgate Industries Inc.,northgateindustries.example,Manufacturing,14193,CA,AB,SAP,Enterprise,Owen Prescott-Vail,closed_lost,2025-01-01 10:13:00
+ACC-0003,Oakhurst Advisors Co.,oakhurstadvisors.example,Professional Services,1338,US,PA,SAP,Mid-Market,Ravi Kendrick,closed_lost,2025-01-01 13:06:00
+ACC-0004,Harborview Outfitters,harborviewoutfitters.example,Retail,1435,US,NJ,Sage Intacct,Mid-Market,Lena Okonkwo-Price,customer,2025-01-01 13:28:00
+ACC-0005,Upland Consulting Inc.,uplandconsulting.example,Professional Services,51,US,NY,Unknown,SMB,Nina Halvorsen,closed_lost,2025-01-02 08:26:00
+ACC-0006,Tamarack Clinics LLC,tamarackclinics.example,Healthcare,41,CA,QC,Sage Intacct,SMB,Theo Castellano,customer,2025-01-02 08:28:00
+ACC-0007,Wexford Hill Builders LLC,wexfordhillbuilders.example,Construction,366,GB,,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-01-02 15:10:00
+ACC-0008,Whitcombe Kitchens Inc.,whitcombekitchens.example,Food & Beverage,45,US,WI,QuickBooks,SMB,Dana Merriweather,prospect,2025-01-02 15:45:00
+ACC-0009,Fairhaven Industries Inc.,fairhavenindustries.example,Manufacturing,8948,US,OH,Unknown,Enterprise,Owen Prescott-Vail,closed_lost,2025-01-03 13:37:00
+ACC-0010,Yarrowdale Logistics,yarrowdalelogistics.example,Logistics,48,US,IL,Unknown,SMB,Nina Halvorsen,closed_lost,2025-01-03 17:25:00
+ACC-0011,Maplecrest Industries,maplecrestindustries.example,Manufacturing,4249,US,TX,SAP,Enterprise,Gabriela Tormey,customer,2025-01-04 08:28:00
+ACC-0012,Elmstead Industries,elmsteadindustries.example,Manufacturing,30,CA,ON,Sage Intacct,SMB,Theo Castellano,churned,2025-01-04 09:51:00
+ACC-0013,Summerset Industries Inc.,summersetindustries.example,Manufacturing,1920,GB,,QuickBooks,Mid-Market,Sam Achterberg,churned,2025-01-04 10:05:00
+ACC-0014,Amberfield Consulting LLC,amberfieldconsulting.example,Professional Services,35,US,AZ,Microsoft Dynamics 365,SMB,Theo Castellano,churned,2025-01-04 14:26:00
+ACC-0015,Oakhurst Supply Co,oakhurstsupplyco.example,Wholesale Distribution,6015,CA,BC,SAP,Enterprise,Owen Prescott-Vail,closed_lost,2025-01-05 08:14:00
+ACC-0016,Wrenfield Contracting LLC,wrenfieldcontracting.example,Construction,36,GB,,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-05 08:28:00
+ACC-0017,Cobalt Ridge Industries Inc.,cobaltridgeindustries.example,Manufacturing,1732,GB,,SAP,Mid-Market,Sam Achterberg,closed_lost,2025-01-05 11:00:00
+ACC-0018,Sparrowhawk Kitchens Inc.,sparrowhawkkitchens.example,Food & Beverage,18,CA,ON,QuickBooks,SMB,Nina Halvorsen,prospect,2025-01-05 15:26:00
+ACC-0019,Driftwood Haulage,driftwoodhaulage.example,Logistics,816,US,NY,NetSuite,Mid-Market,Sam Achterberg,customer,2025-01-05 17:43:00
+ACC-0020,Sparrowhawk Associates LLC,sparrowhawkassociates.example,Professional Services,34,US,OR,Unknown,SMB,Nina Halvorsen,closed_lost,2025-01-06 10:09:00
+ACC-0021,Foxglove Haulage Inc.,foxglovehaulage.example,Logistics,64,US,MN,NetSuite,SMB,Nina Halvorsen,closed_lost,2025-01-06 10:30:00
+ACC-0022,Whitcombe Distributors LLC,whitcombedistributors.example,Wholesale Distribution,60,US,CA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-06 11:39:00
+ACC-0023,Ridgeway Wholesale Co.,ridgewaywholesale.example,Wholesale Distribution,3850,US,TN,SAP,Enterprise,Owen Prescott-Vail,open_opp,2025-01-06 12:05:00
+ACC-0024,Lindenwood Machining Inc.,lindenwoodmachining.example,Manufacturing,596,US,CA,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,closed_lost,2025-01-06 12:38:00
+ACC-0025,Greystone Inns,greystoneinns.example,Hospitality,11611,GB,,SAP,Enterprise,Gabriela Tormey,open_opp,2025-01-06 17:05:00
+ACC-0026,Pebblecreek Software LLC,pebblecreeksoftware.example,Software,1408,US,TX,Unknown,Mid-Market,Ravi Kendrick,customer,2025-01-07 10:02:00
+ACC-0027,Crestmoor Brewing Inc.,crestmoorbrewing.example,Food & Beverage,226,GB,,NetSuite,Mid-Market,Sam Achterberg,churned,2025-01-07 14:02:00
+ACC-0028,Brightwater Clinics LLC,brightwaterclinics.example,Healthcare,1087,US,FL,NetSuite,Mid-Market,Sam Achterberg,closed_lost,2025-01-07 14:56:00
+ACC-0029,Eastmark Inns,eastmarkinns.example,Hospitality,105,US,MA,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-01-07 15:06:00
+ACC-0030,Driftwood Digital,driftwooddigital.example,Software,2666,US,NY,SAP,Enterprise,Owen Prescott-Vail,open_opp,2025-01-08 11:05:00
+ACC-0031,Sparrowhawk Machining Inc.,sparrowhawkmachining.example,Manufacturing,210,US,CA,Sage Intacct,Mid-Market,Ravi Kendrick,customer,2025-01-08 13:00:00
+ACC-0032,Driftwood Clinics,driftwoodclinics.example,Healthcare,29583,CA,AB,NetSuite,Enterprise,Gabriela Tormey,closed_lost,2025-01-08 14:56:00
+ACC-0033,Ironwood Freight Inc.,ironwoodfreight.example,Logistics,98,US,CO,QuickBooks,SMB,Nina Halvorsen,prospect,2025-01-08 15:08:00
+ACC-0034,Thistledown Software Inc.,thistledownsoftware.example,Software,1548,US,AZ,Sage Intacct,Mid-Market,Ravi Kendrick,customer,2025-01-09 17:59:00
+ACC-0035,Ironwood Trading Co.,ironwoodtrading.example,Wholesale Distribution,223,US,IL,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-01-10 08:57:00
+ACC-0036,Upland Components,uplandcomponents.example,Manufacturing,352,US,TX,Unknown,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-01-10 13:55:00
+ACC-0037,Bluestone Associates Inc.,bluestoneassociates.example,Professional Services,63,US,MN,Unknown,SMB,Theo Castellano,customer,2025-01-10 17:07:00
+ACC-0038,Lakemont Contracting LLC,lakemontcontracting.example,Construction,42,CA,BC,QuickBooks,SMB,Nina Halvorsen,prospect,2025-01-11 16:32:00
+ACC-0039,Glenmora Construction Inc.,glenmoraconstruction.example,Construction,246,US,NJ,NetSuite,Mid-Market,Sam Achterberg,customer,2025-01-12 11:09:00
+ACC-0040,Fernbrook Property Management,fernbrookpropertymanagement.example,Real Estate,148,US,TX,QuickBooks,SMB,Nina Halvorsen,customer,2025-01-12 12:08:00
+ACC-0041,Wrenfield Hospitality Group Co.,wrenfieldhospitalitygroup.example,Hospitality,317,US,PA,SAP,Mid-Market,Sam Achterberg,closed_lost,2025-01-12 14:15:00
+ACC-0042,Crestmoor Freight,crestmoorfreight.example,Logistics,493,US,CO,Sage Intacct,Mid-Market,Ravi Kendrick,customer,2025-01-12 15:18:00
+ACC-0043,Hearthstone Builders,hearthstonebuilders.example,Construction,1970,GB,,Unknown,Mid-Market,Sam Achterberg,churned,2025-01-13 11:02:00
+ACC-0044,Foxglove Fabrication Inc.,foxglovefabrication.example,Manufacturing,1077,US,TX,NetSuite,Mid-Market,Sam Achterberg,open_opp,2025-01-13 12:01:00
+ACC-0045,Alderpoint Holdings Inc.,alderpointholdings.example,Real Estate,19355,US,OH,SAP,Enterprise,Owen Prescott-Vail,prospect,2025-01-14 09:55:00
+ACC-0046,Valemont Home Supply LLC,valemonthomesupply.example,Retail,1901,US,NJ,Unknown,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-01-14 12:49:00
+ACC-0047,Foxglove Care Network,foxglovecarenetwork.example,Healthcare,89,GB,,QuickBooks,SMB,Nina Halvorsen,open_opp,2025-01-15 10:43:00
+ACC-0048,Wexford Hill Goods Inc.,wexfordhillgoods.example,Retail,3196,US,NY,Unknown,Enterprise,Gabriela Tormey,closed_lost,2025-01-15 11:17:00
+ACC-0049,Timberline Contracting Co.,timberlinecontracting.example,Construction,23,US,OH,Unknown,SMB,Nina Halvorsen,closed_lost,2025-01-15 16:11:00
+ACC-0050,Hearthstone Outfitters,hearthstoneoutfitters.example,Retail,21,GB,,Unknown,SMB,Theo Castellano,open_opp,2025-01-15 17:33:00
+ACC-0051,Glenmora Freight,glenmorafreight.example,Logistics,63,US,MA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-16 13:55:00
+ACC-0052,Clearbrook Construction Co.,clearbrookconstruction.example,Construction,91,GB,,QuickBooks,SMB,Nina Halvorsen,customer,2025-01-16 15:06:00
+ACC-0053,Northgate Distributors,northgatedistributors.example,Wholesale Distribution,157,CA,QC,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-16 17:22:00
+ACC-0054,Quarry Lane Hotels Inc.,quarrylanehotels.example,Hospitality,1939,US,OR,NetSuite,Mid-Market,Sam Achterberg,customer,2025-01-17 12:35:00
+ACC-0055,Cobalt Ridge Mercantile Co.,cobaltridgemercantile.example,Retail,286,US,MN,NetSuite,Mid-Market,Sam Achterberg,customer,2025-01-17 16:09:00
+ACC-0056,Cobalt Ridge Brewing LLC,cobaltridgebrewing.example,Food & Beverage,370,US,OH,Unknown,Mid-Market,Ravi Kendrick,open_opp,2025-01-18 13:08:00
+ACC-0057,Summerset Property Management,summersetpropertymanagement.example,Real Estate,217,GB,,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-01-18 17:27:00
+ACC-0058,Wexford Hill Hotels LLC,wexfordhillhotels.example,Hospitality,1950,US,MN,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,customer,2025-01-18 17:41:00
+ACC-0059,Ashgrove Trading Inc.,ashgrovetrading.example,Wholesale Distribution,275,CA,QC,Sage Intacct,Mid-Market,Lena Okonkwo-Price,customer,2025-01-19 10:06:00
+ACC-0060,Ashgrove Property Management Inc.,ashgrovepropertymanagement.example,Real Estate,98,GB,,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-19 11:40:00
+ACC-0061,Marlowe Bay Hospitality Group LLC,marlowebayhospitalitygroup.example,Hospitality,73,US,MA,NetSuite,SMB,Nina Halvorsen,closed_lost,2025-01-19 11:46:00
+ACC-0062,Eastmark Provisions Inc.,eastmarkprovisions.example,Food & Beverage,39,US,TX,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-19 12:25:00
+ACC-0063,Meadowlark Provisions,meadowlarkprovisions.example,Food & Beverage,40,US,CA,Unknown,SMB,Nina Halvorsen,open_opp,2025-01-19 15:14:00
+ACC-0064,Greystone Foods,greystonefoods.example,Food & Beverage,79,GB,,Unknown,SMB,Dana Merriweather,closed_lost,2025-01-19 17:13:00
+ACC-0065,Crestmoor Contracting Inc.,crestmoorcontracting.example,Construction,512,US,CA,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,customer,2025-01-20 11:01:00
+ACC-0066,Oakhurst Foods,oakhurstfoods.example,Food & Beverage,707,US,PA,NetSuite,Mid-Market,Sam Achterberg,customer,2025-01-20 12:18:00
+ACC-0067,Ashgrove Industries Inc.,ashgroveindustries.example,Manufacturing,1209,US,CA,Sage Intacct,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-01-20 16:14:00
+ACC-0068,Skyhollow Components,skyhollowcomponents.example,Manufacturing,1477,US,GA,QuickBooks,Mid-Market,Ravi Kendrick,closed_lost,2025-01-20 17:17:00
+ACC-0069,Birchwood Medical Group Inc.,birchwoodmedicalgroup.example,Healthcare,545,US,NY,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-01-21 08:00:00
+ACC-0070,Eastmark Clinics Co.,eastmarkclinics.example,Healthcare,19,CA,ON,Sage Intacct,SMB,Nina Halvorsen,prospect,2025-01-21 09:04:00
+ACC-0071,Rosemoor Construction,rosemoorconstruction.example,Construction,381,US,NC,NetSuite,Mid-Market,Lena Okonkwo-Price,open_opp,2025-01-21 12:14:00
+ACC-0072,Rosemoor Contracting,rosemoorcontracting.example,Construction,22,US,IL,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-21 12:22:00
+ACC-0073,Cedarhill Partners,cedarhillpartners.example,Professional Services,923,US,NJ,QuickBooks,Mid-Market,Ravi Kendrick,customer,2025-01-21 14:27:00
+ACC-0074,Orchard Row Partners LLC,orchardrowpartners.example,Professional Services,48,US,CA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-21 16:49:00
+ACC-0075,Eastmark Industries Inc.,eastmarkindustries.example,Manufacturing,1048,CA,ON,Sage Intacct,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-01-22 08:36:00
+ACC-0076,Lakemont Clinics,lakemontclinics.example,Healthcare,22,US,TX,NetSuite,SMB,Theo Castellano,closed_lost,2025-01-22 08:53:00
+ACC-0077,Quarry Lane Components,quarrylanecomponents.example,Manufacturing,36,US,OH,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-01-22 11:36:00
+ACC-0078,Meadowlark Software,meadowlarksoftware.example,Software,220,CA,QC,Unknown,Mid-Market,Ravi Kendrick,closed_lost,2025-01-23 13:27:00
+ACC-0079,Juniper Hill Advisors Inc.,juniperhilladvisors.example,Professional Services,1562,US,MN,NetSuite,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-01-23 14:54:00
+ACC-0080,Thistledown Home Supply Inc.,thistledownhomesupply.example,Retail,498,US,OH,NetSuite,Mid-Market,Lena Okonkwo-Price,prospect,2025-01-24 16:52:00
+ACC-0081,Lakemont Industries Inc.,lakemontindustries.example,Manufacturing,891,GB,,QuickBooks,Mid-Market,Sam Achterberg,prospect,2025-01-25 16:08:00
+ACC-0082,Windmere Haulage Inc.,windmerehaulage.example,Logistics,60,US,OH,QuickBooks,SMB,Dana Merriweather,prospect,2025-01-25 17:10:00
+ACC-0083,Maplecrest Fabrication,maplecrestfabrication.example,Manufacturing,1765,US,CO,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,customer,2025-01-26 09:40:00
+ACC-0084,Fairhaven Foods Inc.,fairhavenfoods.example,Food & Beverage,4849,US,NY,SAP,Enterprise,Owen Prescott-Vail,open_opp,2025-01-26 10:39:00
+ACC-0085,Fernbrook Resorts Inc.,fernbrookresorts.example,Hospitality,279,GB,,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,prospect,2025-01-26 12:56:00
+ACC-0086,Glenmora Fabrication LLC,glenmorafabrication.example,Manufacturing,2008,US,PA,Unknown,Enterprise,Gabriela Tormey,closed_lost,2025-01-26 13:15:00
+ACC-0087,Lakemont Fabrication Inc.,lakemontfabrication.example,Manufacturing,494,GB,,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,customer,2025-01-26 14:35:00
+ACC-0088,Fernbrook Medical Group LLC,fernbrookmedicalgroup.example,Healthcare,6734,US,NC,NetSuite,Enterprise,Gabriela Tormey,closed_lost,2025-01-26 15:58:00
+ACC-0089,Zephyr Point Home Supply,zephyrpointhomesupply.example,Retail,55,CA,ON,NetSuite,SMB,Nina Halvorsen,prospect,2025-01-26 17:58:00
+ACC-0090,Pebblecreek Mercantile LLC,pebblecreekmercantile.example,Retail,1123,US,FL,Sage Intacct,Mid-Market,Ravi Kendrick,prospect,2025-01-27 08:13:00
+ACC-0091,Summerset Machining LLC,summersetmachining.example,Manufacturing,56,US,NY,QuickBooks,SMB,Theo Castellano,closed_lost,2025-01-27 08:51:00
+ACC-0092,Sandpiper Digital,sandpiperdigital.example,Software,33,US,UT,QuickBooks,SMB,Dana Merriweather,open_opp,2025-01-27 10:07:00
+ACC-0093,Hollowell Advisors Inc.,hollowelladvisors.example,Professional Services,763,US,FL,Unknown,Mid-Market,Ravi Kendrick,customer,2025-01-27 12:59:00
+ACC-0094,Bluestone Components LLC,bluestonecomponents.example,Manufacturing,298,US,CO,Sage Intacct,Mid-Market,Sam Achterberg,prospect,2025-01-27 15:09:00
+ACC-0095,Westbrook Digital Inc.,westbrookdigital.example,Software,18,US,FL,QuickBooks,SMB,Dana Merriweather,prospect,2025-01-27 15:11:00
+ACC-0096,Wrenfield Hotels Co.,wrenfieldhotels.example,Hospitality,213,GB,,QuickBooks,Mid-Market,Ravi Kendrick,churned,2025-01-28 11:02:00
+ACC-0097,Greystone Distributors LLC,greystonedistributors.example,Wholesale Distribution,119,US,TX,QuickBooks,SMB,Theo Castellano,open_opp,2025-01-28 16:01:00
+ACC-0098,Whitcombe Partners LLC,whitcombepartners.example,Professional Services,103,CA,BC,QuickBooks,SMB,Dana Merriweather,prospect,2025-01-28 16:52:00
+ACC-0099,Hearthstone Hotels Inc.,hearthstonehotels.example,Hospitality,16,US,OH,SAP,SMB,Theo Castellano,closed_lost,2025-01-28 17:06:00
+ACC-0100,Orchard Row Inns,orchardrowinns.example,Hospitality,112,US,NY,SAP,SMB,Nina Halvorsen,customer,2025-01-29 12:38:00
+ACC-0101,Zephyr Point Brewing,zephyrpointbrewing.example,Food & Beverage,780,US,OR,Sage Intacct,Mid-Market,Sam Achterberg,customer,2025-01-29 14:29:00
+ACC-0102,Brightwater Hotels Inc.,brightwaterhotels.example,Hospitality,348,US,NY,NetSuite,Mid-Market,Lena Okonkwo-Price,prospect,2025-01-29 14:48:00
+ACC-0103,Fernbrook Kitchens,fernbrookkitchens.example,Food & Beverage,35,US,WA,Unknown,SMB,Dana Merriweather,closed_lost,2025-01-29 15:27:00
+ACC-0104,Brackenridge Partners,brackenridgepartners.example,Professional Services,133,US,CO,QuickBooks,SMB,Nina Halvorsen,closed_lost,2025-01-29 15:29:00
+ACC-0105,Cobalt Ridge Construction,cobaltridgeconstruction.example,Construction,69,US,CA,NetSuite,SMB,Theo Castellano,closed_lost,2025-01-30 11:33:00
+ACC-0106,Driftwood Medical Group,driftwoodmedicalgroup.example,Healthcare,427,US,TX,NetSuite,Mid-Market,Sam Achterberg,customer,2025-01-31 09:08:00
+ACC-0107,Ridgeway Digital,ridgewaydigital.example,Software,12637,CA,QC,Sage Intacct,Enterprise,Owen Prescott-Vail,closed_lost,2025-01-31 09:57:00
+ACC-0108,Sandpiper Health Partners,sandpiperhealthpartners.example,Healthcare,41,US,MA,QuickBooks,SMB,Nina Halvorsen,closed_lost,2025-01-31 12:20:00
+ACC-0109,Hearthstone Machining,hearthstonemachining.example,Manufacturing,229,US,NJ,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,prospect,2025-02-01 11:07:00
+ACC-0110,Quarry Lane Resorts Co.,quarrylaneresorts.example,Hospitality,371,US,AZ,SAP,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-02-01 13:53:00
+ACC-0111,Birchwood Components,birchwoodcomponents.example,Manufacturing,1406,US,MN,Unknown,Mid-Market,Sam Achterberg,open_opp,2025-02-01 15:28:00
+ACC-0112,Bluestone Realty,bluestonerealty.example,Real Estate,4739,US,NC,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-02-01 16:01:00
+ACC-0113,Quarry Lane Hospitality Group LLC,quarrylanehospitalitygroup.example,Hospitality,693,US,MN,Sage Intacct,Mid-Market,Sam Achterberg,customer,2025-02-02 12:54:00
+ACC-0114,Quarry Lane Systems,quarrylanesystems.example,Software,1133,CA,QC,Sage Intacct,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-02-02 13:55:00
+ACC-0115,Whitcombe Freight,whitcombefreight.example,Logistics,3133,US,TX,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-02-02 16:03:00
+ACC-0116,Oakhurst Partners,oakhurstpartners.example,Professional Services,414,US,GA,Sage Intacct,Mid-Market,Lena Okonkwo-Price,customer,2025-02-02 16:44:00
+ACC-0117,Bluestone Industries Co.,bluestoneindustries.example,Manufacturing,480,US,NJ,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,closed_lost,2025-02-02 17:25:00
+ACC-0118,Cobalt Ridge Components Inc.,cobaltridgecomponents.example,Manufacturing,2016,US,GA,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-02-03 08:31:00
+ACC-0119,Redfern Inns,redferninns.example,Hospitality,163,US,MA,QuickBooks,SMB,Nina Halvorsen,closed_lost,2025-02-03 11:27:00
+ACC-0120,Bellhaven Consulting LLC,bellhavenconsulting.example,Professional Services,123,US,TX,Sage Intacct,SMB,Theo Castellano,closed_lost,2025-02-03 11:38:00
+ACC-0121,Millbrook Wholesale,millbrookwholesale.example,Wholesale Distribution,4495,US,IL,SAP,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-03 14:20:00
+ACC-0122,Alderpoint Advisors,alderpointadvisors.example,Professional Services,19219,US,CA,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,customer,2025-02-03 15:25:00
+ACC-0123,Harborview Hospitality Group Co.,harborviewhospitalitygroup.example,Hospitality,76,US,MI,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-02-04 10:11:00
+ACC-0124,Thistledown Supply Co,thistledownsupplyco.example,Wholesale Distribution,284,GB,,SAP,Mid-Market,Ravi Kendrick,closed_lost,2025-02-04 14:37:00
+ACC-0125,Greystone Kitchens Inc.,greystonekitchens.example,Food & Beverage,612,US,FL,Unknown,Mid-Market,Lena Okonkwo-Price,prospect,2025-02-04 14:59:00
+ACC-0126,Copperline Care Network Inc.,copperlinecarenetwork.example,Healthcare,470,US,CA,NetSuite,Mid-Market,Sam Achterberg,open_opp,2025-02-05 09:57:00
+ACC-0127,Meadowlark Industries LLC,meadowlarkindustries.example,Manufacturing,1288,GB,,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,customer,2025-02-05 11:25:00
+ACC-0128,Marlowe Bay Trading,marlowebaytrading.example,Wholesale Distribution,380,US,OR,Sage Intacct,Mid-Market,Ravi Kendrick,customer,2025-02-05 11:44:00
+ACC-0129,Riverbend Goods,riverbendgoods.example,Retail,7613,US,UT,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-02-05 13:00:00
+ACC-0130,Foxglove Freight,foxglovefreight.example,Logistics,486,US,FL,QuickBooks,Mid-Market,Ravi Kendrick,open_opp,2025-02-06 13:59:00
+ACC-0131,Oakhurst Labs,oakhurstlabs.example,Software,17850,US,OR,Unknown,Enterprise,Owen Prescott-Vail,customer,2025-02-07 09:09:00
+ACC-0132,Copperline Transport,copperlinetransport.example,Logistics,778,US,CO,Sage Intacct,Mid-Market,Ravi Kendrick,customer,2025-02-07 16:16:00
+ACC-0133,Skyhollow Transport Inc.,skyhollowtransport.example,Logistics,362,US,TX,Unknown,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-02-07 17:15:00
+ACC-0134,Birchwood Builders,birchwoodbuilders.example,Construction,2963,US,TX,SAP,Enterprise,Gabriela Tormey,prospect,2025-02-08 14:29:00
+ACC-0135,Halloway Construction,hallowayconstruction.example,Construction,5566,US,NC,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,open_opp,2025-02-08 15:06:00
+ACC-0136,Greystone Mercantile LLC,greystonemercantile.example,Retail,593,CA,QC,NetSuite,Mid-Market,Sam Achterberg,customer,2025-02-09 08:34:00
+ACC-0137,Driftwood Resorts,driftwoodresorts.example,Hospitality,583,US,TX,NetSuite,Mid-Market,Sam Achterberg,churned,2025-02-09 11:10:00
+ACC-0138,Skyhollow Home Supply Co.,skyhollowhomesupply.example,Retail,980,GB,,NetSuite,Mid-Market,Lena Okonkwo-Price,customer,2025-02-09 17:43:00
+ACC-0139,Lindenwood Labs Co.,lindenwoodlabs.example,Software,1811,US,MA,NetSuite,Mid-Market,Sam Achterberg,closed_lost,2025-02-10 08:12:00
+ACC-0140,Brackenridge Systems,brackenridgesystems.example,Software,44,US,OH,NetSuite,SMB,Dana Merriweather,closed_lost,2025-02-10 15:10:00
+ACC-0141,Millbrook Home Supply,millbrookhomesupply.example,Retail,63,US,NJ,Sage Intacct,SMB,Theo Castellano,closed_lost,2025-02-10 16:47:00
+ACC-0142,Copperline Industries LLC,copperlineindustries.example,Manufacturing,309,US,UT,Unknown,Mid-Market,Sam Achterberg,closed_lost,2025-02-11 09:58:00
+ACC-0143,Westbrook Care Network,westbrookcarenetwork.example,Healthcare,91,US,FL,QuickBooks,SMB,Theo Castellano,closed_lost,2025-02-11 11:07:00
+ACC-0144,Birchwood Clinics Inc.,birchwoodclinics.example,Healthcare,73,US,CO,QuickBooks,SMB,Dana Merriweather,customer,2025-02-11 15:41:00
+ACC-0145,Hollowell Supply Co Inc.,hollowellsupplyco.example,Wholesale Distribution,25137,US,MA,Unknown,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-11 15:47:00
+ACC-0146,Yarrowdale Resorts,yarrowdaleresorts.example,Hospitality,34,US,MA,NetSuite,SMB,Dana Merriweather,closed_lost,2025-02-11 16:01:00
+ACC-0147,Millbrook Labs,millbrooklabs.example,Software,544,GB,,Unknown,Mid-Market,Sam Achterberg,closed_lost,2025-02-11 17:58:00
+ACC-0148,Sparrowhawk Supply Co LLC,sparrowhawksupplyco.example,Wholesale Distribution,308,US,WA,SAP,Mid-Market,Ravi Kendrick,open_opp,2025-02-12 08:11:00
+ACC-0149,Ashgrove Resorts Inc.,ashgroveresorts.example,Hospitality,11272,US,WA,SAP,Enterprise,Gabriela Tormey,open_opp,2025-02-12 12:47:00
+ACC-0150,Orchard Row Distributors,orchardrowdistributors.example,Wholesale Distribution,36,US,MN,QuickBooks,SMB,Nina Halvorsen,closed_lost,2025-02-12 12:59:00
+ACC-0151,Greystone Fabrication,greystonefabrication.example,Manufacturing,2052,US,CA,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-13 10:35:00
+ACC-0152,Juniper Hill Contracting Inc.,juniperhillcontracting.example,Construction,1833,US,WI,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,prospect,2025-02-13 13:59:00
+ACC-0153,Oakhurst Goods Co.,oakhurstgoods.example,Retail,14565,US,TX,NetSuite,Enterprise,Gabriela Tormey,customer,2025-02-14 08:12:00
+ACC-0154,Northgate Logistics LLC,northgatelogistics.example,Logistics,22,GB,,NetSuite,SMB,Theo Castellano,customer,2025-02-14 17:56:00
+ACC-0155,Ravenwood Hotels,ravenwoodhotels.example,Hospitality,1645,CA,ON,SAP,Mid-Market,Sam Achterberg,customer,2025-02-15 08:19:00
+ACC-0156,Fairhaven Machining Co.,fairhavenmachining.example,Manufacturing,1153,US,TX,Unknown,Mid-Market,Lena Okonkwo-Price,customer,2025-02-15 09:54:00
+ACC-0157,Millbrook Fabrication,millbrookfabrication.example,Manufacturing,159,US,UT,NetSuite,SMB,Theo Castellano,closed_lost,2025-02-15 11:19:00
+ACC-0158,Larkspur Holdings LLC,larkspurholdings.example,Real Estate,313,US,CA,Unknown,Mid-Market,Sam Achterberg,closed_lost,2025-02-15 12:19:00
+ACC-0159,Crestmoor Logistics,crestmoorlogistics.example,Logistics,1528,US,OH,NetSuite,Mid-Market,Sam Achterberg,closed_lost,2025-02-15 14:30:00
+ACC-0160,Driftwood Builders Inc.,driftwoodbuilders.example,Construction,21894,US,GA,SAP,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-15 14:40:00
+ACC-0161,Quarry Lane Associates,quarrylaneassociates.example,Professional Services,380,US,NC,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,open_opp,2025-02-15 17:09:00
+ACC-0162,Fairhaven Digital,fairhavendigital.example,Software,399,US,CA,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,prospect,2025-02-15 17:41:00
+ACC-0163,Brackenridge Care Network LLC,brackenridgecarenetwork.example,Healthcare,2026,US,MA,NetSuite,Enterprise,Gabriela Tormey,closed_lost,2025-02-16 10:14:00
+ACC-0164,Marlowe Bay Consulting,marlowebayconsulting.example,Professional Services,222,US,IL,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,prospect,2025-02-16 16:13:00
+ACC-0165,Foxglove Builders,foxglovebuilders.example,Construction,4476,US,NY,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-02-16 16:25:00
+ACC-0166,Tidewater Health Partners,tidewaterhealthpartners.example,Healthcare,664,US,FL,NetSuite,Mid-Market,Ravi Kendrick,closed_lost,2025-02-16 16:52:00
+ACC-0167,Birchwood Logistics LLC,birchwoodlogistics.example,Logistics,23,US,IL,QuickBooks,SMB,Theo Castellano,customer,2025-02-17 13:49:00
+ACC-0168,Silverleaf Logistics,silverleaflogistics.example,Logistics,14183,US,FL,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,customer,2025-02-17 17:56:00
+ACC-0169,Glenmora Realty,glenmorarealty.example,Real Estate,17,GB,,QuickBooks,SMB,Theo Castellano,closed_lost,2025-02-18 08:55:00
+ACC-0170,Halloway Transport,hallowaytransport.example,Logistics,15687,US,TX,SAP,Enterprise,Gabriela Tormey,prospect,2025-02-18 10:18:00
+ACC-0171,Birchwood Partners,birchwoodpartners.example,Professional Services,3291,US,NC,SAP,Enterprise,Gabriela Tormey,closed_lost,2025-02-19 08:04:00
+ACC-0172,Valemont Foods Inc.,valemontfoods.example,Food & Beverage,887,US,TX,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-02-19 08:09:00
+ACC-0173,Lakemont Trading LLC,lakemonttrading.example,Wholesale Distribution,388,US,TX,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,customer,2025-02-19 12:42:00
+ACC-0174,Tamarack Builders Inc.,tamarackbuilders.example,Construction,295,GB,,Sage Intacct,Mid-Market,Ravi Kendrick,prospect,2025-02-20 08:30:00
+ACC-0175,Sandpiper Contracting Inc.,sandpipercontracting.example,Construction,389,US,CA,Sage Intacct,Mid-Market,Sam Achterberg,customer,2025-02-20 09:25:00
+ACC-0176,Alderpoint Hotels Inc.,alderpointhotels.example,Hospitality,670,US,CA,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,closed_lost,2025-02-20 10:55:00
+ACC-0177,Juniper Hill Inns,juniperhillinns.example,Hospitality,34,US,OH,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-02-20 14:23:00
+ACC-0178,Quarry Lane Digital,quarrylanedigital.example,Software,4626,US,GA,Unknown,Enterprise,Owen Prescott-Vail,customer,2025-02-20 15:05:00
+ACC-0179,Fairhaven Kitchens Inc.,fairhavenkitchens.example,Food & Beverage,16513,US,NJ,Unknown,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-20 16:27:00
+ACC-0180,Ironwood Mercantile,ironwoodmercantile.example,Retail,271,US,OR,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,closed_lost,2025-02-20 17:12:00
+ACC-0181,Driftwood Health Partners Inc.,driftwoodhealthpartners.example,Healthcare,772,US,CA,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,closed_lost,2025-02-21 12:40:00
+ACC-0182,Northgate Realty,northgaterealty.example,Real Estate,35,US,CA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-02-21 14:42:00
+ACC-0183,Hollowell Foods,hollowellfoods.example,Food & Beverage,2463,US,CA,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,open_opp,2025-02-22 08:24:00
+ACC-0184,Orchard Row Property Management Inc.,orchardrowpropertymanagement.example,Real Estate,1940,US,UT,Sage Intacct,Mid-Market,Lena Okonkwo-Price,customer,2025-02-22 12:55:00
+ACC-0185,Oakhurst Hotels LLC,oakhursthotels.example,Hospitality,276,US,MA,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,customer,2025-02-22 13:33:00
+ACC-0186,Cobalt Ridge Hospitality Group,cobaltridgehospitalitygroup.example,Hospitality,20041,CA,ON,NetSuite,Enterprise,Owen Prescott-Vail,prospect,2025-02-22 13:45:00
+ACC-0187,Summerset Brewing Inc.,summersetbrewing.example,Food & Beverage,6647,US,GA,Sage Intacct,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-22 15:21:00
+ACC-0188,Foxglove Wholesale Inc.,foxglovewholesale.example,Wholesale Distribution,28,US,NJ,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-02-23 09:49:00
+ACC-0189,Tamarack Freight,tamarackfreight.example,Logistics,1451,US,MA,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-02-23 10:40:00
+ACC-0190,Quarry Lane Clinics Co.,quarrylaneclinics.example,Healthcare,164,GB,,Unknown,SMB,Nina Halvorsen,prospect,2025-02-23 10:58:00
+ACC-0191,Marlowe Bay Wholesale Co.,marlowebaywholesale.example,Wholesale Distribution,505,US,OH,Unknown,Mid-Market,Sam Achterberg,prospect,2025-02-23 15:33:00
+ACC-0192,Tidewater Associates,tidewaterassociates.example,Professional Services,1188,US,CA,Sage Intacct,Mid-Market,Ravi Kendrick,closed_lost,2025-02-24 10:21:00
+ACC-0193,Wrenfield Holdings Inc.,wrenfieldholdings.example,Real Estate,385,CA,ON,QuickBooks,Mid-Market,Sam Achterberg,closed_lost,2025-02-24 10:35:00
+ACC-0194,Maplecrest Foods,maplecrestfoods.example,Food & Beverage,68,US,MA,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-02-24 13:10:00
+ACC-0195,Sparrowhawk Mercantile LLC,sparrowhawkmercantile.example,Retail,1772,US,CO,Sage Intacct,Mid-Market,Lena Okonkwo-Price,customer,2025-02-24 15:54:00
+ACC-0196,Elmstead Care Network,elmsteadcarenetwork.example,Healthcare,351,CA,ON,QuickBooks,Mid-Market,Lena Okonkwo-Price,open_opp,2025-02-25 08:26:00
+ACC-0197,Ashgrove Clinics LLC,ashgroveclinics.example,Healthcare,1956,US,MA,Unknown,Mid-Market,Lena Okonkwo-Price,customer,2025-02-25 17:52:00
+ACC-0198,Maplecrest Contracting,maplecrestcontracting.example,Construction,86,US,NY,NetSuite,SMB,Dana Merriweather,closed_lost,2025-02-26 08:11:00
+ACC-0199,Ridgeway Industries,ridgewayindustries.example,Manufacturing,459,US,FL,Unknown,Mid-Market,Lena Okonkwo-Price,open_opp,2025-02-26 08:55:00
+ACC-0200,Ravenwood Care Network,ravenwoodcarenetwork.example,Healthcare,831,US,PA,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-02-26 12:20:00
+ACC-0201,Fairhaven Outfitters LLC,fairhavenoutfitters.example,Retail,713,CA,ON,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-02-26 16:06:00
+ACC-0202,Meadowlark Components,meadowlarkcomponents.example,Manufacturing,240,US,IL,Unknown,Mid-Market,Ravi Kendrick,closed_lost,2025-02-26 17:02:00
+ACC-0203,Hollowell Mercantile,hollowellmercantile.example,Retail,345,US,IL,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,prospect,2025-02-27 10:13:00
+ACC-0204,Valemont Components Inc.,valemontcomponents.example,Manufacturing,4979,US,CO,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,closed_lost,2025-02-27 14:00:00
+ACC-0205,Birchwood Freight Inc.,birchwoodfreight.example,Logistics,108,GB,,NetSuite,SMB,Nina Halvorsen,closed_lost,2025-02-27 14:42:00
+ACC-0206,Ashgrove Digital Inc.,ashgrovedigital.example,Software,631,US,TN,QuickBooks,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-02-28 09:04:00
+ACC-0207,Bluestone Provisions,bluestoneprovisions.example,Food & Beverage,616,US,OR,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,closed_lost,2025-02-28 09:38:00
+ACC-0208,Birchwood Labs,birchwoodlabs.example,Software,319,US,AZ,QuickBooks,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-02-28 13:05:00
+ACC-0209,Fairhaven Consulting Inc.,fairhavenconsulting.example,Professional Services,23920,US,FL,Unknown,Enterprise,Owen Prescott-Vail,open_opp,2025-02-28 13:31:00
+ACC-0210,Zephyr Point Goods Inc.,zephyrpointgoods.example,Retail,22,CA,BC,QuickBooks,SMB,Dana Merriweather,open_opp,2025-03-01 14:42:00
+ACC-0211,Westbrook Associates,westbrookassociates.example,Professional Services,689,US,CA,Unknown,Mid-Market,Lena Okonkwo-Price,open_opp,2025-03-01 15:07:00
+ACC-0212,Valemont Medical Group Inc.,valemontmedicalgroup.example,Healthcare,161,US,NC,QuickBooks,SMB,Theo Castellano,closed_lost,2025-03-01 16:59:00
+ACC-0213,Cedarhill Digital Inc.,cedarhilldigital.example,Software,631,US,CA,NetSuite,Mid-Market,Sam Achterberg,prospect,2025-03-02 08:20:00
+ACC-0214,Ashgrove Machining LLC,ashgrovemachining.example,Manufacturing,4016,US,TX,Unknown,Enterprise,Gabriela Tormey,closed_lost,2025-03-02 09:08:00
+ACC-0215,Quarry Lane Home Supply LLC,quarrylanehomesupply.example,Retail,301,US,MN,QuickBooks,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-03-02 10:59:00
+ACC-0216,Cedarhill Industries LLC,cedarhillindustries.example,Manufacturing,14379,US,AZ,NetSuite,Enterprise,Owen Prescott-Vail,closed_lost,2025-03-02 14:17:00
+ACC-0217,Fernbrook Fabrication,fernbrookfabrication.example,Manufacturing,130,US,TX,NetSuite,SMB,Dana Merriweather,prospect,2025-03-02 16:22:00
+ACC-0218,Clearbrook Wholesale Co.,clearbrookwholesale.example,Wholesale Distribution,241,US,CA,Sage Intacct,Mid-Market,Lena Okonkwo-Price,customer,2025-03-07 10:33:00
+ACC-0219,Bellhaven Components LLC,bellhavencomponents.example,Manufacturing,20,US,WA,Microsoft Dynamics 365,SMB,Nina Halvorsen,closed_lost,2025-03-07 11:02:00
+ACC-0220,Saltmarsh Health Partners Inc.,saltmarshhealthpartners.example,Healthcare,489,US,OH,Unknown,Mid-Market,Lena Okonkwo-Price,customer,2025-03-12 10:31:00
+ACC-0221,Cedarhill Provisions LLC,cedarhillprovisions.example,Food & Beverage,33,US,TX,QuickBooks,SMB,Nina Halvorsen,closed_lost,2025-03-14 11:37:00
+ACC-0222,Wrenfield Advisors LLC,wrenfieldadvisors.example,Professional Services,989,US,TX,NetSuite,Mid-Market,Sam Achterberg,closed_lost,2025-03-17 12:07:00
+ACC-0223,Tamarack Contracting,tamarackcontracting.example,Construction,34,US,CA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-03-21 12:25:00
+ACC-0224,Tamarack Labs,tamaracklabs.example,Software,46,US,IL,QuickBooks,SMB,Dana Merriweather,prospect,2025-03-23 17:17:00
+ACC-0225,Glenmora Clinics,glenmoraclinics.example,Healthcare,57,GB,,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-03-26 17:03:00
+ACC-0226,Harborview Distributors,harborviewdistributors.example,Wholesale Distribution,139,CA,BC,Sage Intacct,SMB,Dana Merriweather,closed_lost,2025-03-28 13:15:00
+ACC-0227,Saltmarsh Machining,saltmarshmachining.example,Manufacturing,853,CA,ON,QuickBooks,Mid-Market,Ravi Kendrick,open_opp,2025-04-02 13:58:00
+ACC-0228,Marlowe Bay Holdings Inc.,marlowebayholdings.example,Real Estate,17,GB,,NetSuite,SMB,Theo Castellano,customer,2025-04-04 14:25:00
+ACC-0229,Thistledown Supply Co Inc,WWW.thistledownsupplyco.example,Wholesale Distribution,284,GB,,SAP,Mid-Market,Sam Achterberg,prospect,2025-04-07 10:39:00
+ACC-0230,Alderpoint Resorts Co.,alderpointresorts.example,Hospitality,29445,US,NJ,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,customer,2025-04-10 12:33:00
+ACC-0231,Cedarhill Builders Inc.,cedarhillbuilders.example,Construction,1376,US,NY,Sage Intacct,Mid-Market,Ravi Kendrick,closed_lost,2025-04-10 12:41:00
+ACC-0232,Skyhollow Wholesale LLC,skyhollowwholesale.example,Wholesale Distribution,354,US,TX,Sage Intacct,Mid-Market,Sam Achterberg,customer,2025-04-15 10:29:00
+ACC-0233,Tidewater Freight,tidewaterfreight.example,Logistics,19,US,CA,SAP,SMB,Dana Merriweather,closed_lost,2025-04-22 15:34:00
+ACC-0234,Sparrowhawk Fabrication Inc.,sparrowhawkfabrication.example,Manufacturing,74,US,MN,Unknown,SMB,Nina Halvorsen,closed_lost,2025-05-01 12:02:00
+ACC-0235,Oakhurst Clinics Inc.,oakhurstclinics.example,Healthcare,93,US,CA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-05-01 15:56:00
+ACC-0236,Windmere Labs Co.,windmerelabs.example,Software,39,US,CA,QuickBooks,SMB,Dana Merriweather,prospect,2025-05-03 16:50:00
+ACC-0237,Tamarack Hospitality Group LLC,tamarackhospitalitygroup.example,Hospitality,16,GB,,NetSuite,SMB,Theo Castellano,closed_lost,2025-05-04 09:28:00
+ACC-0238,Sandpiper Machining Inc.,sandpipermachining.example,Manufacturing,235,US,NJ,Unknown,Mid-Market,Sam Achterberg,prospect,2025-05-05 10:14:00
+ACC-0239,Zephyr Point Advisors Inc.,zephyrpointadvisors.example,Professional Services,50,US,NC,NetSuite,SMB,Nina Halvorsen,prospect,2025-05-08 11:23:00
+ACC-0240,Granite Peak Components,granitepeakcomponents.example,Manufacturing,22374,US,AZ,Sage Intacct,Enterprise,Owen Prescott-Vail,open_opp,2025-05-09 11:39:00
+ACC-0241,Birchwood Contracting Co.,birchwoodcontracting.example,Construction,149,CA,ON,Unknown,SMB,Dana Merriweather,closed_lost,2025-05-16 14:55:00
+ACC-0242,Birchwood Haulage LLC,birchwoodhaulage.example,Logistics,196,US,CA,Microsoft Dynamics 365,SMB,Dana Merriweather,closed_lost,2025-05-19 16:36:00
+ACC-0243,Marlowe Bay Health Partners Inc.,marlowebayhealthpartners.example,Healthcare,8564,US,NJ,NetSuite,Enterprise,Gabriela Tormey,closed_lost,2025-05-20 12:15:00
+ACC-0244,Bellhaven Holdings,bellhavenholdings.example,Real Estate,131,US,WI,Unknown,SMB,Theo Castellano,customer,2025-05-21 16:01:00
+ACC-0245,Skyhollow Industries Inc.,skyhollowindustries.example,Manufacturing,3315,US,FL,Unknown,Enterprise,Owen Prescott-Vail,open_opp,2025-05-28 12:17:00
+ACC-0246,Rosemoor Care Network LLC,rosemoorcarenetwork.example,Healthcare,121,GB,,Unknown,SMB,Nina Halvorsen,closed_lost,2025-05-29 12:20:00
+ACC-0247,Eastmark Fabrication,eastmarkfabrication.example,Manufacturing,1291,US,IL,NetSuite,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-06-01 13:24:00
+ACC-0248,Hollowell Labs,hollowelllabs.example,Software,44,US,MN,NetSuite,SMB,Theo Castellano,prospect,2025-06-02 09:18:00
+ACC-0249,Ridgeway Medical Group Inc.,ridgewaymedicalgroup.example,Healthcare,39,US,OR,SAP,SMB,Theo Castellano,closed_lost,2025-06-14 11:50:00
+ACC-0250,Bluestone Fabrication Co.,bluestonefabrication.example,Manufacturing,936,US,CO,QuickBooks,Mid-Market,Sam Achterberg,customer,2025-06-17 16:51:00
+ACC-0251,Kestrel Associates LLC,kestrelassociates.example,Professional Services,4464,US,TX,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,open_opp,2025-06-19 08:23:00
+ACC-0252,Cedarhill Construction Co.,cedarhillconstruction.example,Construction,1814,CA,ON,Sage Intacct,Mid-Market,Ravi Kendrick,prospect,2025-06-19 09:20:00
+ACC-0253,Brightwater Hospitality Group,brightwaterhospitalitygroup.example,Hospitality,1141,US,CA,NetSuite,Mid-Market,Sam Achterberg,prospect,2025-06-25 13:07:00
+ACC-0254,Hearthstone Trading LLC,hearthstonetrading.example,Wholesale Distribution,117,US,GA,NetSuite,SMB,Nina Halvorsen,prospect,2025-07-06 12:27:00
+ACC-0255,Timberline Components LLC,timberlinecomponents.example,Manufacturing,2297,US,NY,SAP,Enterprise,Owen Prescott-Vail,open_opp,2025-07-10 13:31:00
+ACC-0256,Thistledown Components Co.,thistledowncomponents.example,Manufacturing,1643,US,PA,Unknown,Mid-Market,Ravi Kendrick,open_opp,2025-07-12 16:55:00
+ACC-0257,Lindenwood Distributors,lindenwooddistributors.example,Wholesale Distribution,198,CA,AB,QuickBooks,SMB,Theo Castellano,closed_lost,2025-07-19 08:30:00
+ACC-0258,Foxglove Structures Inc.,foxglovestructures.example,Construction,601,US,CA,NetSuite,Mid-Market,Ravi Kendrick,closed_lost,2025-07-20 13:58:00
+ACC-0259,Elmstead Supply Co Inc.,elmsteadsupplyco.example,Wholesale Distribution,129,US,IL,Sage Intacct,SMB,Theo Castellano,closed_lost,2025-07-22 08:59:00
+ACC-0260,Pebblecreek Systems Inc.,pebblecreeksystems.example,Software,289,US,UT,Unknown,Mid-Market,Ravi Kendrick,churned,2025-07-23 12:40:00
+ACC-0261,Silverleaf Medical Group LLC,silverleafmedicalgroup.example,Healthcare,1029,US,IL,SAP,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-07-24 10:42:00
+ACC-0262,Glenmora Digital Inc.,glenmoradigital.example,Software,159,GB,,NetSuite,SMB,Theo Castellano,closed_lost,2025-07-28 13:41:00
+ACC-0263,Meadowlark Freight Inc.,meadowlarkfreight.example,Logistics,23,US,NC,QuickBooks,SMB,Nina Halvorsen,closed_lost,2025-07-29 16:33:00
+ACC-0264,Hearthstone Holdings Inc.,hearthstoneholdings.example,Real Estate,369,GB,,NetSuite,Mid-Market,Sam Achterberg,customer,2025-08-01 08:05:00
+ACC-0265,Glenmora Resorts,glenmoraresorts.example,Hospitality,429,US,TX,QuickBooks,Mid-Market,Ravi Kendrick,closed_lost,2025-08-13 13:39:00
+ACC-0266,Rosemoor Labs LLC,rosemoorlabs.example,Software,23452,GB,,Unknown,Enterprise,Gabriela Tormey,prospect,2025-08-14 17:33:00
+ACC-0267,Quarry Lane Outfitters,quarrylaneoutfitters.example,Retail,3424,US,CO,Unknown,Enterprise,Owen Prescott-Vail,prospect,2025-08-16 11:43:00
+ACC-0268,Fernbrook Trading,fernbrooktrading.example,Wholesale Distribution,59,US,AZ,QuickBooks,SMB,Theo Castellano,closed_lost,2025-08-18 09:39:00
+ACC-0269,Marlowe Bay Distributors Co.,marlowebaydistributors.example,Wholesale Distribution,10697,US,CO,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,closed_lost,2025-08-18 17:36:00
+ACC-0270,Copperline Construction Inc.,copperlineconstruction.example,Construction,99,US,GA,QuickBooks,SMB,Theo Castellano,customer,2025-08-22 14:10:00
+ACC-0271,Fairhaven Property Management Co.,fairhavenpropertymanagement.example,Real Estate,258,US,NY,Unknown,Mid-Market,Sam Achterberg,closed_lost,2025-08-24 14:58:00
+ACC-0272,Summerset Provisions Co.,summersetprovisions.example,Food & Beverage,63,US,NJ,NetSuite,SMB,Theo Castellano,open_opp,2025-08-25 12:16:00
+ACC-0273,Ashgrove Foods Inc.,ashgrovefoods.example,Food & Beverage,322,US,NY,NetSuite,Mid-Market,Lena Okonkwo-Price,customer,2025-09-02 15:01:00
+ACC-0274,Larkspur Mercantile Co.,larkspurmercantile.example,Retail,351,GB,,QuickBooks,Mid-Market,Sam Achterberg,open_opp,2025-09-02 17:45:00
+ACC-0275,Greystone Software Co.,greystonesoftware.example,Software,382,US,WA,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-09-04 10:02:00
+ACC-0276,Birchwood Construction Inc.,birchwoodconstruction.example,Construction,9540,CA,ON,Unknown,Enterprise,Gabriela Tormey,customer,2025-09-08 17:22:00
+ACC-0277,Tamarack Holdings Inc.,tamarackholdings.example,Real Estate,847,US,MA,NetSuite,Mid-Market,Sam Achterberg,prospect,2025-09-14 12:35:00
+ACC-0278,OAKHURST CLINICS,OAKHURSTCLINICS.EXAMPLE,Healthcare,93,US,CA,QuickBooks,SMB,Theo Castellano,prospect,2025-09-17 16:46:00
+ACC-0279,Fernbrook Wholesale,fernbrookwholesale.example,Wholesale Distribution,2538,US,TN,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,open_opp,2025-09-18 15:24:00
+ACC-0280,Halloway Goods LLC,hallowaygoods.example,Retail,224,US,GA,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,prospect,2025-09-19 10:47:00
+ACC-0281,Silverleaf Construction,silverleafconstruction.example,Construction,19,US,OR,NetSuite,SMB,Theo Castellano,prospect,2025-09-22 14:05:00
+ACC-0282,Glenmora Structures,glenmorastructures.example,Construction,156,US,CO,QuickBooks,SMB,Nina Halvorsen,customer,2025-09-27 11:15:00
+ACC-0283,Lakemont Transport LLC,lakemonttransport.example,Logistics,1826,US,IL,Sage Intacct,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-10-03 13:12:00
+ACC-0284,Wexford Hill Labs Inc.,wexfordhilllabs.example,Software,396,US,NJ,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-10-05 16:03:00
+ACC-0285,Hollowell Digital Inc.,hollowelldigital.example,Software,5776,US,PA,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,customer,2025-10-11 11:19:00
+ACC-0286,Quarry Lane Medical Group LLC,quarrylanemedicalgroup.example,Healthcare,389,US,GA,NetSuite,Mid-Market,Sam Achterberg,open_opp,2025-10-11 13:02:00
+ACC-0287,Cedarhill Trading,cedarhilltrading.example,Wholesale Distribution,663,US,NY,NetSuite,Mid-Market,Lena Okonkwo-Price,prospect,2025-10-11 16:50:00
+ACC-0288,Summerset Transport LLC,summersettransport.example,Logistics,85,US,OH,Unknown,SMB,Theo Castellano,closed_lost,2025-10-14 12:52:00
+ACC-0289,Silverleaf Kitchens,silverleafkitchens.example,Food & Beverage,11692,US,PA,NetSuite,Enterprise,Owen Prescott-Vail,customer,2025-10-15 10:32:00
+ACC-0290,Tamarack Outfitters Inc.,tamarackoutfitters.example,Retail,1827,US,MI,Sage Intacct,Mid-Market,Lena Okonkwo-Price,prospect,2025-10-16 08:59:00
+ACC-0291,Redfern Care Network,redferncarenetwork.example,Healthcare,29221,US,MA,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,prospect,2025-10-22 14:49:00
+ACC-0292,Bellhaven Holdings Inc.,www.bellhavenholdings.example,Real Estate,131,US,WI,Unknown,SMB,Sam Achterberg,prospect,2025-10-23 17:58:00
+ACC-0293,Skyhollow Builders Inc.,skyhollowbuilders.example,Construction,192,US,TX,QuickBooks,SMB,Theo Castellano,open_opp,2025-11-01 11:49:00
+ACC-0294,Elmstead Clinics,elmsteadclinics.example,Healthcare,159,US,MA,Unknown,SMB,Dana Merriweather,prospect,2025-11-01 13:15:00
+ACC-0295,Zephyr Point Hospitality Group LLC,zephyrpointhospitalitygroup.example,Hospitality,558,US,IL,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-11-02 08:45:00
+ACC-0296,Riverbend Software Inc.,riverbendsoftware.example,Software,1817,GB,,QuickBooks,Mid-Market,Ravi Kendrick,prospect,2025-11-04 15:23:00
+ACC-0297,Lindenwood Consulting,lindenwoodconsulting.example,Professional Services,1424,US,TX,Sage Intacct,Mid-Market,Lena Okonkwo-Price,churned,2025-11-06 13:07:00
+ACC-0298,Silverleaf Fabrication LLC,silverleaffabrication.example,Manufacturing,1850,US,TN,NetSuite,Mid-Market,Lena Okonkwo-Price,prospect,2025-11-08 14:06:00
+ACC-0299,Ridgeway Associates Inc.,ridgewayassociates.example,Professional Services,65,US,GA,QuickBooks,SMB,Theo Castellano,customer,2025-11-16 11:41:00
+ACC-0300,Quarry Lane Properties Inc.,quarrylaneproperties.example,Real Estate,1143,GB,,NetSuite,Mid-Market,Lena Okonkwo-Price,prospect,2025-11-17 15:58:00
+ACC-0301,Summerset Goods,summersetgoods.example,Retail,20,US,CA,QuickBooks,SMB,Dana Merriweather,closed_lost,2025-11-18 10:24:00
+ACC-0302,Eastmark Labs LLC,eastmarklabs.example,Software,90,US,GA,QuickBooks,SMB,Theo Castellano,closed_lost,2025-11-21 12:44:00
+ACC-0303,Silverleaf Industries Inc.,silverleafindustries.example,Manufacturing,678,US,MA,SAP,Mid-Market,Sam Achterberg,open_opp,2025-11-24 09:30:00
+ACC-0304,Valemont Labs,valemontlabs.example,Software,1601,US,UT,QuickBooks,Mid-Market,Sam Achterberg,closed_lost,2025-11-25 16:26:00
+ACC-0305,Orchard Row Machining,orchardrowmachining.example,Manufacturing,87,US,UT,QuickBooks,SMB,Dana Merriweather,prospect,2025-11-29 12:09:00
+ACC-0306,Brightwater Hospitality Group Inc,www.brightwaterhospitalitygroup.example,Hospitality,1141,US,CA,NetSuite,Mid-Market,Owen Prescott-Vail,prospect,2025-11-30 08:19:00
+ACC-0307,Windmere Home Supply Inc.,windmerehomesupply.example,Retail,1305,GB,,NetSuite,Mid-Market,Ravi Kendrick,customer,2025-11-30 12:39:00
+ACC-0308,Oakhurst Associates,oakhurstassociates.example,Professional Services,683,US,CA,NetSuite,Mid-Market,Ravi Kendrick,prospect,2025-12-03 09:11:00
+ACC-0309,Northgate Medical Group,northgatemedicalgroup.example,Healthcare,1939,US,WA,Unknown,Mid-Market,Sam Achterberg,closed_lost,2025-12-05 15:21:00
+ACC-0310,Bellhaven Brewing Inc.,bellhavenbrewing.example,Food & Beverage,413,US,CO,SAP,Mid-Market,Sam Achterberg,prospect,2025-12-05 15:48:00
+ACC-0311,Pinecrest Components,pinecrestcomponents.example,Manufacturing,4318,US,FL,Sage Intacct,Enterprise,Owen Prescott-Vail,prospect,2025-12-06 10:20:00
+ACC-0312,Pinecrest Freight Inc.,pinecrestfreight.example,Logistics,964,US,FL,QuickBooks,Mid-Market,Ravi Kendrick,prospect,2025-12-07 09:09:00
+ACC-0313,Tamarack Contracting Inc,www.tamarackcontracting.example,Construction,34,US,CA,QuickBooks,SMB,Lena Okonkwo-Price,prospect,2025-12-10 09:52:00
+ACC-0314,Tidewater Inns Co.,tidewaterinns.example,Hospitality,71,US,NY,Unknown,SMB,Theo Castellano,prospect,2025-12-18 15:02:00
+ACC-0315,Summerset Software LLC,summersetsoftware.example,Software,10545,US,IL,SAP,Enterprise,Gabriela Tormey,prospect,2025-12-19 15:43:00
+ACC-0316,Quarry Lane Advisors,quarrylaneadvisors.example,Professional Services,966,US,FL,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,prospect,2025-12-26 15:52:00
+ACC-0317,Stonebridge Digital Inc.,stonebridgedigital.example,Software,879,US,CA,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,closed_lost,2025-12-27 11:03:00
+ACC-0318,Granite Peak Structures Inc.,granitepeakstructures.example,Construction,141,GB,,NetSuite,SMB,Dana Merriweather,closed_lost,2025-12-28 17:56:00
+ACC-0319,Bluestone Mercantile,bluestonemercantile.example,Retail,10985,US,CO,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,prospect,2026-01-01 15:12:00
+ACC-0320,Marlowe Bay Industries,marlowebayindustries.example,Manufacturing,3692,US,TN,NetSuite,Enterprise,Gabriela Tormey,prospect,2026-01-03 08:13:00
+ACC-0321,Redfern Supply Co,redfernsupplyco.example,Wholesale Distribution,103,US,CO,Sage Intacct,SMB,Dana Merriweather,prospect,2026-01-06 10:17:00
+ACC-0322,Millbrook Systems,millbrooksystems.example,Software,416,US,AZ,NetSuite,Mid-Market,Ravi Kendrick,customer,2026-01-08 10:14:00
+ACC-0323,Windmere Systems,windmeresystems.example,Software,252,US,OH,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,closed_lost,2026-01-18 09:13:00
+ACC-0324,Upland Advisors Inc.,uplandadvisors.example,Professional Services,159,US,IL,Sage Intacct,SMB,Nina Halvorsen,prospect,2026-01-26 13:27:00
+ACC-0325,Birchwood Advisors,birchwoodadvisors.example,Professional Services,1962,US,CA,Unknown,Mid-Market,Lena Okonkwo-Price,closed_lost,2026-02-01 08:52:00
+ACC-0326,Lakemont Partners Inc.,lakemontpartners.example,Professional Services,1616,US,WA,Sage Intacct,Mid-Market,Sam Achterberg,prospect,2026-02-07 14:49:00
+ACC-0327,Brightwater Care Network,brightwatercarenetwork.example,Healthcare,301,US,CA,NetSuite,Mid-Market,Ravi Kendrick,closed_lost,2026-02-16 15:14:00
+ACC-0328,Granite Peak Systems,granitepeaksystems.example,Software,2138,US,WA,SAP,Enterprise,Gabriela Tormey,closed_lost,2026-02-17 16:51:00
+ACC-0329,Rosemoor Wholesale Inc.,rosemoorwholesale.example,Wholesale Distribution,352,US,NJ,Sage Intacct,Mid-Market,Ravi Kendrick,closed_lost,2026-02-18 11:36:00
+ACC-0330,Hearthstone Partners Inc.,hearthstonepartners.example,Professional Services,35,GB,,QuickBooks,SMB,Theo Castellano,prospect,2026-02-22 13:28:00
+ACC-0331,Westbrook Freight Inc.,westbrookfreight.example,Logistics,1702,US,MA,Unknown,Mid-Market,Sam Achterberg,prospect,2026-02-27 16:54:00
+ACC-0332,Brackenridge Distributors,brackenridgedistributors.example,Wholesale Distribution,557,US,CA,NetSuite,Mid-Market,Sam Achterberg,customer,2026-03-01 13:54:00
+ACC-0333,Windmere Medical Group,windmeremedicalgroup.example,Healthcare,833,GB,,SAP,Mid-Market,Ravi Kendrick,prospect,2026-03-04 10:16:00
+ACC-0334,Sparrowhawk Wholesale,sparrowhawkwholesale.example,Wholesale Distribution,19,US,PA,QuickBooks,SMB,Theo Castellano,closed_lost,2026-03-04 10:16:00
+ACC-0335,Cedarhill Logistics,cedarhilllogistics.example,Logistics,172,US,TX,QuickBooks,SMB,Theo Castellano,prospect,2026-03-04 15:38:00
+ACC-0336,Sandpiper Components Inc.,sandpipercomponents.example,Manufacturing,536,US,WA,Sage Intacct,Mid-Market,Sam Achterberg,customer,2026-03-05 13:01:00
+ACC-0337,Wrenfield Systems,wrenfieldsystems.example,Software,28773,US,CO,SAP,Enterprise,Gabriela Tormey,prospect,2026-03-07 13:46:00
+ACC-0338,Kestrel Structures Inc.,kestrelstructures.example,Construction,57,US,NJ,QuickBooks,SMB,Nina Halvorsen,prospect,2026-03-08 09:30:00
+ACC-0339,Wrenfield Digital Inc.,wrenfielddigital.example,Software,252,CA,BC,Sage Intacct,Mid-Market,Sam Achterberg,closed_lost,2026-03-08 17:22:00
+ACC-0340,Brightwater Mercantile LLC,brightwatermercantile.example,Retail,277,US,AZ,NetSuite,Mid-Market,Lena Okonkwo-Price,open_opp,2026-03-09 11:15:00
+ACC-0341,Rosemoor Medical Group,rosemoormedicalgroup.example,Healthcare,23677,US,PA,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,closed_lost,2026-03-11 08:44:00
+ACC-0342,Alderpoint Freight,alderpointfreight.example,Logistics,64,US,MA,QuickBooks,SMB,Theo Castellano,prospect,2026-03-11 10:12:00
+ACC-0343,Birchwood Distributors,birchwooddistributors.example,Wholesale Distribution,8504,US,CA,Sage Intacct,Enterprise,Gabriela Tormey,closed_lost,2026-03-19 10:21:00
+ACC-0344,Windmere Outfitters Inc.,windmereoutfitters.example,Retail,663,US,CA,NetSuite,Mid-Market,Lena Okonkwo-Price,prospect,2026-03-19 11:57:00
+ACC-0345,Orchard Row Clinics LLC,orchardrowclinics.example,Healthcare,300,US,NY,SAP,Mid-Market,Ravi Kendrick,closed_lost,2026-04-07 15:04:00
+ACC-0346,Halloway Haulage Inc.,hallowayhaulage.example,Logistics,18489,US,FL,Unknown,Enterprise,Owen Prescott-Vail,prospect,2026-04-21 10:08:00
+ACC-0347,Ridgeway Hotels,ridgewayhotels.example,Hospitality,13221,US,UT,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,open_opp,2026-04-23 13:22:00
+ACC-0348,Ashgrove Systems Inc.,ashgrovesystems.example,Software,246,US,FL,Sage Intacct,Mid-Market,Lena Okonkwo-Price,open_opp,2026-04-29 08:57:00
+ACC-0349,Summerset Fabrication LLC,summersetfabrication.example,Manufacturing,82,US,CO,Sage Intacct,SMB,Theo Castellano,closed_lost,2026-04-30 14:16:00
+ACC-0350,Pinecrest Properties Inc.,pinecrestproperties.example,Real Estate,33,US,CA,QuickBooks,SMB,Theo Castellano,prospect,2026-05-07 08:15:00
+ACC-0351,Meadowlark Medical Group Inc.,meadowlarkmedicalgroup.example,Healthcare,656,US,TN,NetSuite,Mid-Market,Ravi Kendrick,prospect,2026-05-07 13:11:00
+ACC-0352,Skyhollow Foods Inc.,skyhollowfoods.example,Food & Beverage,1006,GB,,Sage Intacct,Mid-Market,Ravi Kendrick,prospect,2026-05-09 15:58:00
+ACC-0353,Greystone Haulage Inc.,greystonehaulage.example,Logistics,1262,GB,,NetSuite,Mid-Market,Ravi Kendrick,customer,2026-05-13 09:47:00
+ACC-0354,Timberline Wholesale LLC,timberlinewholesale.example,Wholesale Distribution,715,US,MA,Unknown,Mid-Market,Lena Okonkwo-Price,open_opp,2026-05-19 09:25:00
+ACC-0355,Zephyr Point Transport LLC,zephyrpointtransport.example,Logistics,23,US,CA,Sage Intacct,SMB,Theo Castellano,prospect,2026-05-21 14:11:00
+ACC-0356,Foxglove Builders Inc,FOXGLOVEBUILDERS.EXAMPLE,Construction,4476,US,NY,SAP,Enterprise,Dana Merriweather,prospect,2026-05-24 16:41:00
+ACC-0357,Redfern Systems LLC,redfernsystems.example,Software,15,US,MI,NetSuite,SMB,Dana Merriweather,closed_lost,2026-05-28 16:28:00
+ACC-0358,Millbrook Mercantile Inc.,millbrookmercantile.example,Retail,1605,US,UT,Unknown,Mid-Market,Sam Achterberg,closed_lost,2026-06-01 10:18:00
+ACC-0359,Zephyr Point Outfitters,zephyrpointoutfitters.example,Retail,36,CA,ON,NetSuite,SMB,Nina Halvorsen,prospect,2026-06-10 17:57:00
+ACC-0360,Maplecrest Care Network,maplecrestcarenetwork.example,Healthcare,552,US,TX,QuickBooks,Mid-Market,Lena Okonkwo-Price,open_opp,2026-06-12 10:15:00
+ACC-0361,Silverleaf Haulage Inc.,silverleafhaulage.example,Logistics,833,US,NY,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,closed_lost,2026-06-19 12:24:00
+ACC-0362,Maplecrest Partners Inc.,maplecrestpartners.example,Professional Services,130,US,MI,QuickBooks,SMB,Nina Halvorsen,closed_lost,2026-06-19 16:30:00
+ACC-0363,Ironwood Components Co.,ironwoodcomponents.example,Manufacturing,37,US,TX,QuickBooks,SMB,Theo Castellano,closed_lost,2026-06-24 17:04:00
+ACC-0364,Summerset Consulting LLC,summersetconsulting.example,Professional Services,244,US,CA,NetSuite,Mid-Market,Ravi Kendrick,prospect,2026-06-29 14:17:00
+ACC-0365,Zephyr Point Construction,zephyrpointconstruction.example,Construction,111,US,FL,NetSuite,SMB,Dana Merriweather,prospect,2026-07-03 11:59:00
+ACC-0366,Wrenfield Distributors LLC,wrenfielddistributors.example,Wholesale Distribution,2336,CA,AB,SAP,Enterprise,Owen Prescott-Vail,prospect,2026-07-06 12:12:00
+ACC-0367,Sparrowhawk Clinics LLC,sparrowhawkclinics.example,Healthcare,154,US,CA,SAP,SMB,Theo Castellano,prospect,2026-07-06 16:43:00
+ACC-0368,Northgate Associates,northgateassociates.example,Professional Services,254,GB,,NetSuite,Mid-Market,Sam Achterberg,customer,2026-07-15 12:44:00
+ACC-0369,Bluestone Logistics Inc.,bluestonelogistics.example,Logistics,219,US,NY,Microsoft Dynamics 365,Mid-Market,Lena Okonkwo-Price,prospect,2026-07-16 08:57:00
+ACC-0370,Cobalt Ridge Care Network LLC,cobaltridgecarenetwork.example,Healthcare,8569,US,TX,Unknown,Enterprise,Owen Prescott-Vail,prospect,2026-07-16 09:20:00
+ACC-0371,Willowbend Labs,willowbendlabs.example,Software,929,US,FL,Sage Intacct,Mid-Market,Lena Okonkwo-Price,open_opp,2026-07-16 13:41:00
+ACC-0372,Summerset Foods Inc.,summersetfoods.example,Food & Beverage,2606,US,NJ,SAP,Enterprise,Gabriela Tormey,prospect,2026-07-17 16:12:00
+ACC-0373,Tamarack Kitchens,tamarackkitchens.example,Food & Beverage,827,US,CA,NetSuite,Mid-Market,Ravi Kendrick,prospect,2026-07-19 11:00:00
+ACC-0374,Rosemoor Software,rosemoorsoftware.example,Software,83,US,NC,NetSuite,SMB,Theo Castellano,closed_lost,2026-07-21 15:21:00
+ACC-0375,Kestrel Medical Group LLC,kestrelmedicalgroup.example,Healthcare,132,US,WA,QuickBooks,SMB,Dana Merriweather,open_opp,2026-07-27 15:12:00
+ACC-0376,Cobalt Ridge Clinics Co.,cobaltridgeclinics.example,Healthcare,829,US,TX,SAP,Mid-Market,Lena Okonkwo-Price,prospect,2026-08-05 12:26:00
+ACC-0377,Marlowe Bay Home Supply Inc.,marlowebayhomesupply.example,Retail,230,CA,BC,Unknown,Mid-Market,Lena Okonkwo-Price,open_opp,2026-08-08 15:37:00
+ACC-0378,Windmere Fabrication Inc.,windmerefabrication.example,Manufacturing,1375,US,AZ,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,closed_lost,2026-08-10 13:31:00
+ACC-0379,Larkspur Medical Group,larkspurmedicalgroup.example,Healthcare,316,GB,,NetSuite,Mid-Market,Ravi Kendrick,prospect,2026-08-12 16:36:00
+ACC-0380,Clearbrook Logistics,clearbrooklogistics.example,Logistics,139,CA,AB,Unknown,SMB,Nina Halvorsen,prospect,2026-08-12 17:34:00
+ACC-0381,Pinecrest Property Management,pinecrestpropertymanagement.example,Real Estate,27754,GB,,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,prospect,2026-08-16 16:45:00
+ACC-0382,Copperline Software Inc.,copperlinesoftware.example,Software,747,US,OH,Microsoft Dynamics 365,Mid-Market,Sam Achterberg,prospect,2026-08-18 09:55:00
+ACC-0383,Halloway Advisors Inc.,hallowayadvisors.example,Professional Services,58,US,TX,SAP,SMB,Nina Halvorsen,prospect,2026-08-18 16:59:00
+ACC-0384,Meadowlark Home Supply Inc.,meadowlarkhomesupply.example,Retail,179,CA,ON,QuickBooks,SMB,Nina Halvorsen,prospect,2026-08-23 12:48:00
+ACC-0385,Silverleaf Foods,silverleaffoods.example,Food & Beverage,17498,US,NJ,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,prospect,2026-08-25 08:05:00
+ACC-0386,Cobalt Ridge Transport LLC,cobaltridgetransport.example,Logistics,50,US,CA,Sage Intacct,SMB,Theo Castellano,prospect,2026-08-27 14:42:00
+ACC-0387,Bluestone Construction LLC,bluestoneconstruction.example,Construction,21,US,TX,Sage Intacct,SMB,Theo Castellano,prospect,2026-08-30 08:18:00
+ACC-0388,Willowbend Logistics,willowbendlogistics.example,Logistics,28810,GB,,Microsoft Dynamics 365,Enterprise,Gabriela Tormey,open_opp,2026-09-11 08:33:00
+ACC-0389,Zephyr Point Fabrication,zephyrpointfabrication.example,Manufacturing,640,US,IL,QuickBooks,Mid-Market,Sam Achterberg,prospect,2026-09-11 10:40:00
+ACC-0390,Hearthstone Structures Inc.,hearthstonestructures.example,Construction,215,US,TX,Sage Intacct,Mid-Market,Ravi Kendrick,prospect,2026-09-14 11:38:00
+ACC-0391,Harborview Hotels Inc.,harborviewhotels.example,Hospitality,6139,US,CA,Microsoft Dynamics 365,Enterprise,Owen Prescott-Vail,prospect,2026-09-15 12:48:00
+ACC-0392,Rosemoor Associates,rosemoorassociates.example,Professional Services,268,US,PA,NetSuite,Mid-Market,Sam Achterberg,prospect,2026-09-16 09:04:00
+ACC-0393,Copperline Mercantile,copperlinemercantile.example,Retail,17,US,NY,NetSuite,SMB,Nina Halvorsen,prospect,2026-09-20 09:13:00
+ACC-0394,Cedarhill Builders,WWW.cedarhillbuilders.example,Construction,1376,US,NY,Sage Intacct,Mid-Market,Lena Okonkwo-Price,prospect,2026-09-23 13:22:00
+ACC-0395,Driftwood Partners LLC,driftwoodpartners.example,Professional Services,1115,US,OH,Microsoft Dynamics 365,Mid-Market,Ravi Kendrick,prospect,2026-09-29 11:07:00
+ACC-0396,Summerset Consulting,www.summersetconsulting.example,Professional Services,244,US,CA,NetSuite,Mid-Market,Ravi Kendrick,prospect,2026-10-03 12:05:00
+ACC-0397,WINDMERE FABRICATION,WINDMEREFABRICATION.EXAMPLE,Manufacturing,1375,US,AZ,Microsoft Dynamics 365,Mid-Market,Nina Halvorsen,prospect,2026-10-16 15:01:00
+ACC-0398,TAMARACK OUTFITTERS,WWW.tamarackoutfitters.example,Retail,1827,US,MI,Sage Intacct,Mid-Market,Lena Okonkwo-Price,prospect,2026-11-01 08:39:00
+ACC-0399,Silverleaf Foods Inc.,WWW.silverleaffoods.example,Food & Beverage,17498,US,NJ,Microsoft Dynamics 365,Enterprise,Ravi Kendrick,prospect,2026-11-07 14:08:00
+ACC-0400,Maplecrest Partners,MAPLECRESTPARTNERS.EXAMPLE,Professional Services,130,US,MI,QuickBooks,SMB,Owen Prescott-Vail,prospect,2026-11-23 13:25:00

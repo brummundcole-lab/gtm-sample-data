@@ -1,0 +1,1243 @@
+signal_id,account_id,signal_type,detected_at,strength,detail
+SIG-00001,ACC-0007,headcount_growth,2025-01-10 20:49:00,2,Headcount grew about 17% over the last six months.
+SIG-00002,ACC-0003,competitor_review,2025-01-19 11:42:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00003,ACC-0074,competitor_review,2025-01-23 03:02:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00004,ACC-0074,funding_round,2025-01-28 10:38:00,1,Announced a $8M Series A round.
+SIG-00005,ACC-0021,competitor_review,2025-01-29 18:10:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00006,ACC-0060,intent_spike,2025-01-31 01:01:00,1,Research activity on invoice processing software jumped this week.
+SIG-00007,ACC-0057,ap_job_posting,2025-01-31 22:28:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00008,ACC-0043,erp_migration,2025-02-02 05:59:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00009,ACC-0007,competitor_review,2025-02-03 09:47:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00010,ACC-0104,competitor_review,2025-02-04 00:41:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00011,ACC-0043,funding_round,2025-02-04 11:08:00,3,Announced a $75M debt round.
+SIG-00012,ACC-0022,ap_job_posting,2025-02-05 10:41:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00013,ACC-0021,new_finance_leader,2025-02-07 05:46:00,3,Named a new CFO who started in the last month.
+SIG-00014,ACC-0043,headcount_growth,2025-02-09 02:45:00,1,Headcount grew about 21% over the last six months.
+SIG-00015,ACC-0021,intent_spike,2025-02-12 22:29:00,3,Research activity on three-way matching jumped this week.
+SIG-00016,ACC-0004,intent_spike,2025-02-13 15:37:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00017,ACC-0079,new_finance_leader,2025-02-20 06:38:00,1,Named a new VP of Finance who started in the last month.
+SIG-00018,ACC-0150,headcount_growth,2025-02-20 17:28:00,2,Headcount grew about 13% over the last six months.
+SIG-00019,ACC-0021,new_finance_leader,2025-02-21 04:38:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00020,ACC-0079,intent_spike,2025-02-21 11:19:00,2,Research activity on three-way matching jumped this week.
+SIG-00021,ACC-0043,funding_round,2025-02-21 13:51:00,1,Announced a $15M Series B round.
+SIG-00022,ACC-0150,competitor_review,2025-02-22 17:22:00,3,A finance user reviewed Quillstack on a software review site.
+SIG-00023,ACC-0142,headcount_growth,2025-02-23 00:16:00,2,Headcount grew about 39% over the last six months.
+SIG-00024,ACC-0057,headcount_growth,2025-02-24 14:52:00,1,Headcount grew about 44% over the last six months.
+SIG-00025,ACC-0185,competitor_review,2025-02-25 23:26:00,3,A finance user reviewed Quillstack on a software review site.
+SIG-00026,ACC-0051,headcount_growth,2025-02-26 00:01:00,2,Headcount grew about 35% over the last six months.
+SIG-00027,ACC-0145,erp_migration,2025-02-26 23:16:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00028,ACC-0037,competitor_review,2025-02-28 19:23:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00029,ACC-0078,intent_spike,2025-03-02 17:02:00,3,Research activity on three-way matching jumped this week.
+SIG-00030,ACC-0187,erp_migration,2025-03-03 20:10:00,1,Job posts and press point to a move onto Sage Intacct.
+SIG-00031,ACC-0149,intent_spike,2025-03-03 22:50:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00032,ACC-0187,intent_spike,2025-03-04 06:57:00,2,Research activity on invoice processing software jumped this week.
+SIG-00033,ACC-0093,competitor_review,2025-03-06 02:13:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00034,ACC-0150,intent_spike,2025-03-06 02:34:00,1,Research activity on three-way matching jumped this week.
+SIG-00035,ACC-0197,intent_spike,2025-03-06 15:09:00,2,Research activity on AP automation jumped this week.
+SIG-00036,ACC-0089,erp_migration,2025-03-09 07:02:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00037,ACC-0057,ap_job_posting,2025-03-09 16:09:00,1,Posted an opening for an AP Manager.
+SIG-00038,ACC-0100,erp_migration,2025-03-10 17:00:00,3,Job posts and press point to a move onto SAP.
+SIG-00039,ACC-0127,headcount_growth,2025-03-11 02:45:00,3,Headcount grew about 15% over the last six months.
+SIG-00040,ACC-0159,intent_spike,2025-03-11 06:16:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00041,ACC-0158,new_finance_leader,2025-03-11 10:57:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00042,ACC-0091,intent_spike,2025-03-11 21:21:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00043,ACC-0112,ap_job_posting,2025-03-12 23:36:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00044,ACC-0150,erp_migration,2025-03-13 03:11:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00045,ACC-0057,intent_spike,2025-03-13 13:07:00,1,Research activity on three-way matching jumped this week.
+SIG-00046,ACC-0073,intent_spike,2025-03-14 16:32:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00047,ACC-0042,intent_spike,2025-03-15 04:02:00,2,Research activity on invoice processing software jumped this week.
+SIG-00048,ACC-0197,funding_round,2025-03-15 12:02:00,1,Announced a $8M debt round.
+SIG-00049,ACC-0043,new_finance_leader,2025-03-15 17:31:00,1,Named a new CFO who started in the last month.
+SIG-00050,ACC-0140,erp_migration,2025-03-16 05:39:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00051,ACC-0159,ap_job_posting,2025-03-16 06:06:00,1,Posted an opening for a Payables Coordinator.
+SIG-00052,ACC-0079,headcount_growth,2025-03-16 14:26:00,3,Headcount grew about 34% over the last six months.
+SIG-00053,ACC-0004,intent_spike,2025-03-17 04:43:00,2,Research activity on three-way matching jumped this week.
+SIG-00054,ACC-0012,funding_round,2025-03-18 04:24:00,2,Announced a $60M Series C round.
+SIG-00055,ACC-0079,funding_round,2025-03-18 09:50:00,3,Announced a $75M Series B round.
+SIG-00056,ACC-0161,competitor_review,2025-03-19 19:06:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00057,ACC-0043,funding_round,2025-03-20 01:31:00,1,Announced a $40M Series A round.
+SIG-00058,ACC-0077,ap_job_posting,2025-03-20 03:43:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00059,ACC-0016,intent_spike,2025-03-21 12:35:00,2,Research activity on AP automation jumped this week.
+SIG-00060,ACC-0207,headcount_growth,2025-03-22 09:57:00,1,Headcount grew about 28% over the last six months.
+SIG-00061,ACC-0159,new_finance_leader,2025-03-22 10:41:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00062,ACC-0155,intent_spike,2025-03-22 12:02:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00063,ACC-0164,ap_job_posting,2025-03-23 09:55:00,2,Posted an opening for an AP Team Lead.
+SIG-00064,ACC-0187,ap_job_posting,2025-03-23 10:47:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00065,ACC-0083,erp_migration,2025-03-24 02:39:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00066,ACC-0103,ap_job_posting,2025-03-24 07:01:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00067,ACC-0197,erp_migration,2025-03-24 08:13:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00068,ACC-0024,funding_round,2025-03-25 11:19:00,1,Announced a $75M debt round.
+SIG-00069,ACC-0022,intent_spike,2025-03-25 14:47:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00070,ACC-0127,funding_round,2025-03-25 19:47:00,1,Announced a $75M Series C round.
+SIG-00071,ACC-0187,ap_job_posting,2025-03-26 07:36:00,2,Posted an opening for a Payables Coordinator.
+SIG-00072,ACC-0068,competitor_review,2025-03-28 10:21:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00073,ACC-0022,headcount_growth,2025-03-29 22:59:00,1,Headcount grew about 31% over the last six months.
+SIG-00074,ACC-0061,funding_round,2025-03-30 00:12:00,1,Announced a $40M growth equity round.
+SIG-00075,ACC-0093,erp_migration,2025-03-31 13:57:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00076,ACC-0127,new_finance_leader,2025-03-31 19:42:00,1,Named a new Controller who started in the last month.
+SIG-00077,ACC-0023,headcount_growth,2025-03-31 22:28:00,1,Headcount grew about 40% over the last six months.
+SIG-00078,ACC-0038,competitor_review,2025-04-01 06:33:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00079,ACC-0022,ap_job_posting,2025-04-02 19:44:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00080,ACC-0158,headcount_growth,2025-04-02 22:45:00,2,Headcount grew about 40% over the last six months.
+SIG-00081,ACC-0207,intent_spike,2025-04-03 22:33:00,3,Research activity on AP automation jumped this week.
+SIG-00082,ACC-0212,funding_round,2025-04-05 02:53:00,2,Announced a $12M Series A round.
+SIG-00083,ACC-0197,intent_spike,2025-04-05 03:05:00,2,Research activity on invoice processing software jumped this week.
+SIG-00084,ACC-0059,intent_spike,2025-04-06 14:19:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00085,ACC-0020,erp_migration,2025-04-07 01:37:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00086,ACC-0139,intent_spike,2025-04-07 12:45:00,2,Research activity on AP automation jumped this week.
+SIG-00087,ACC-0193,new_finance_leader,2025-04-08 08:14:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00088,ACC-0158,new_finance_leader,2025-04-08 19:25:00,1,Named a new VP of Finance who started in the last month.
+SIG-00089,ACC-0077,erp_migration,2025-04-08 23:04:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00090,ACC-0012,new_finance_leader,2025-04-08 23:18:00,1,Named a new CFO who started in the last month.
+SIG-00091,ACC-0150,erp_migration,2025-04-09 14:12:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00092,ACC-0189,headcount_growth,2025-04-12 01:11:00,2,Headcount grew about 37% over the last six months.
+SIG-00093,ACC-0076,intent_spike,2025-04-13 09:57:00,2,Research activity on invoice processing software jumped this week.
+SIG-00094,ACC-0216,new_finance_leader,2025-04-13 18:42:00,2,Named a new Controller who started in the last month.
+SIG-00095,ACC-0200,ap_job_posting,2025-04-14 21:21:00,1,Posted an opening for a Payables Coordinator.
+SIG-00096,ACC-0162,intent_spike,2025-04-15 13:40:00,2,Research activity on invoice processing software jumped this week.
+SIG-00097,ACC-0034,headcount_growth,2025-04-15 18:56:00,1,Headcount grew about 16% over the last six months.
+SIG-00098,ACC-0076,competitor_review,2025-04-17 12:19:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00099,ACC-0220,ap_job_posting,2025-04-20 05:06:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00100,ACC-0136,erp_migration,2025-04-22 03:28:00,3,Job posts and press point to a move onto NetSuite.
+SIG-00101,ACC-0136,intent_spike,2025-04-22 03:49:00,1,Research activity on AP automation jumped this week.
+SIG-00102,ACC-0090,erp_migration,2025-04-23 01:00:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00103,ACC-0152,intent_spike,2025-04-23 20:51:00,1,Research activity on AP automation jumped this week.
+SIG-00104,ACC-0160,intent_spike,2025-04-24 14:55:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00105,ACC-0193,intent_spike,2025-04-24 17:03:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00106,ACC-0202,ap_job_posting,2025-04-26 16:34:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00107,ACC-0169,funding_round,2025-04-27 04:50:00,1,Announced a $8M Series A round.
+SIG-00108,ACC-0169,new_finance_leader,2025-04-28 00:48:00,1,Named a new VP of Finance who started in the last month.
+SIG-00109,ACC-0070,ap_job_posting,2025-04-29 01:55:00,3,Posted an opening for an AP Team Lead.
+SIG-00110,ACC-0047,intent_spike,2025-04-29 04:34:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00111,ACC-0130,intent_spike,2025-05-01 01:59:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00112,ACC-0136,erp_migration,2025-05-01 02:31:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00113,ACC-0228,intent_spike,2025-05-01 17:38:00,3,Research activity on three-way matching jumped this week.
+SIG-00114,ACC-0057,new_finance_leader,2025-05-01 22:33:00,1,Named a new VP of Finance who started in the last month.
+SIG-00115,ACC-0076,competitor_review,2025-05-02 10:35:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00116,ACC-0207,intent_spike,2025-05-02 18:37:00,3,Research activity on three-way matching jumped this week.
+SIG-00117,ACC-0189,competitor_review,2025-05-06 06:30:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00118,ACC-0129,headcount_growth,2025-05-06 09:25:00,1,Headcount grew about 37% over the last six months.
+SIG-00119,ACC-0113,headcount_growth,2025-05-08 05:53:00,3,Headcount grew about 33% over the last six months.
+SIG-00120,ACC-0047,ap_job_posting,2025-05-08 20:00:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00121,ACC-0129,intent_spike,2025-05-09 07:31:00,3,Research activity on three-way matching jumped this week.
+SIG-00122,ACC-0234,competitor_review,2025-05-09 20:57:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00123,ACC-0035,intent_spike,2025-05-10 09:24:00,2,Research activity on three-way matching jumped this week.
+SIG-00124,ACC-0139,competitor_review,2025-05-10 14:55:00,3,A finance user reviewed Tallyforge on a software review site.
+SIG-00125,ACC-0108,intent_spike,2025-05-11 03:38:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00126,ACC-0067,ap_job_posting,2025-05-11 08:26:00,2,Posted an opening for an AP Manager.
+SIG-00127,ACC-0028,new_finance_leader,2025-05-11 13:10:00,2,Named a new CFO who started in the last month.
+SIG-00128,ACC-0224,erp_migration,2025-05-12 08:49:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00129,ACC-0096,erp_migration,2025-05-13 18:20:00,3,Job posts mention an upcoming ERP selection project.
+SIG-00130,ACC-0169,competitor_review,2025-05-13 22:48:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00131,ACC-0047,erp_migration,2025-05-15 13:06:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00132,ACC-0186,ap_job_posting,2025-05-16 16:52:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00133,ACC-0059,new_finance_leader,2025-05-17 00:29:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00134,ACC-0011,headcount_growth,2025-05-17 13:33:00,2,Headcount grew about 16% over the last six months.
+SIG-00135,ACC-0085,headcount_growth,2025-05-17 20:39:00,1,Headcount grew about 33% over the last six months.
+SIG-00136,ACC-0214,intent_spike,2025-05-17 21:30:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00137,ACC-0145,headcount_growth,2025-05-19 19:13:00,3,Headcount grew about 14% over the last six months.
+SIG-00138,ACC-0186,competitor_review,2025-05-20 00:27:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00139,ACC-0031,erp_migration,2025-05-21 00:24:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-00140,ACC-0047,headcount_growth,2025-05-21 01:46:00,2,Headcount grew about 18% over the last six months.
+SIG-00141,ACC-0113,new_finance_leader,2025-05-21 02:41:00,1,Named a new VP of Finance who started in the last month.
+SIG-00142,ACC-0023,ap_job_posting,2025-05-21 04:41:00,3,Posted an opening for an AP Team Lead.
+SIG-00143,ACC-0047,funding_round,2025-05-23 04:57:00,2,Announced a $30M Series B round.
+SIG-00144,ACC-0004,intent_spike,2025-05-23 21:50:00,2,Research activity on AP automation jumped this week.
+SIG-00145,ACC-0123,competitor_review,2025-05-25 13:17:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00146,ACC-0186,headcount_growth,2025-05-26 02:58:00,2,Headcount grew about 43% over the last six months.
+SIG-00147,ACC-0199,funding_round,2025-05-26 11:00:00,2,Announced a $8M Series A round.
+SIG-00148,ACC-0115,intent_spike,2025-05-27 06:30:00,2,Research activity on AP automation jumped this week.
+SIG-00149,ACC-0057,competitor_review,2025-05-27 12:19:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00150,ACC-0217,ap_job_posting,2025-05-27 14:18:00,3,Posted an opening for a Payables Coordinator.
+SIG-00151,ACC-0181,erp_migration,2025-05-27 19:56:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00152,ACC-0244,intent_spike,2025-05-28 06:28:00,1,Research activity on AP automation jumped this week.
+SIG-00153,ACC-0142,competitor_review,2025-05-30 03:54:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00154,ACC-0093,new_finance_leader,2025-05-30 05:48:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00155,ACC-0174,erp_migration,2025-05-30 06:55:00,1,Job posts and press point to a move onto Sage Intacct.
+SIG-00156,ACC-0023,intent_spike,2025-05-30 08:59:00,1,Research activity on invoice processing software jumped this week.
+SIG-00157,ACC-0030,intent_spike,2025-05-30 09:38:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00158,ACC-0199,competitor_review,2025-05-30 13:38:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00159,ACC-0036,ap_job_posting,2025-05-31 07:40:00,2,Posted an opening for an AP Team Lead.
+SIG-00160,ACC-0093,headcount_growth,2025-06-01 06:27:00,3,Headcount grew about 40% over the last six months.
+SIG-00161,ACC-0047,erp_migration,2025-06-01 08:07:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00162,ACC-0214,erp_migration,2025-06-01 09:12:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00163,ACC-0041,erp_migration,2025-06-01 23:22:00,1,Job posts and press point to a move onto SAP.
+SIG-00164,ACC-0139,ap_job_posting,2025-06-02 03:39:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00165,ACC-0138,new_finance_leader,2025-06-02 19:39:00,2,Named a new VP of Finance who started in the last month.
+SIG-00166,ACC-0194,new_finance_leader,2025-06-04 20:01:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00167,ACC-0013,ap_job_posting,2025-06-05 05:42:00,3,Posted an opening for an AP Team Lead.
+SIG-00168,ACC-0244,funding_round,2025-06-06 10:45:00,1,Announced a $12M growth equity round.
+SIG-00169,ACC-0196,ap_job_posting,2025-06-07 10:06:00,1,Posted an opening for an AP Manager.
+SIG-00170,ACC-0004,ap_job_posting,2025-06-07 12:56:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00171,ACC-0080,ap_job_posting,2025-06-08 00:40:00,2,Posted an opening for an AP Manager.
+SIG-00172,ACC-0123,headcount_growth,2025-06-08 00:50:00,2,Headcount grew about 18% over the last six months.
+SIG-00173,ACC-0031,funding_round,2025-06-08 06:40:00,1,Announced a $25M debt round.
+SIG-00174,ACC-0039,intent_spike,2025-06-08 07:16:00,1,Research activity on three-way matching jumped this week.
+SIG-00175,ACC-0014,competitor_review,2025-06-08 09:09:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00176,ACC-0133,headcount_growth,2025-06-09 09:07:00,2,Headcount grew about 44% over the last six months.
+SIG-00177,ACC-0084,headcount_growth,2025-06-09 09:10:00,3,Headcount grew about 15% over the last six months.
+SIG-00178,ACC-0053,ap_job_posting,2025-06-10 04:39:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00179,ACC-0179,erp_migration,2025-06-10 07:47:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00180,ACC-0230,intent_spike,2025-06-10 11:26:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00181,ACC-0004,competitor_review,2025-06-10 15:33:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00182,ACC-0168,headcount_growth,2025-06-10 16:34:00,2,Headcount grew about 30% over the last six months.
+SIG-00183,ACC-0031,headcount_growth,2025-06-10 18:42:00,1,Headcount grew about 39% over the last six months.
+SIG-00184,ACC-0049,ap_job_posting,2025-06-10 23:12:00,2,Posted an opening for an AP Manager.
+SIG-00185,ACC-0007,competitor_review,2025-06-11 14:54:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00186,ACC-0028,ap_job_posting,2025-06-13 00:20:00,1,Posted an opening for an AP Team Lead.
+SIG-00187,ACC-0129,new_finance_leader,2025-06-13 00:55:00,1,Named a new Controller who started in the last month.
+SIG-00188,ACC-0173,intent_spike,2025-06-13 02:06:00,2,Research activity on AP automation jumped this week.
+SIG-00189,ACC-0022,erp_migration,2025-06-14 12:12:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00190,ACC-0108,headcount_growth,2025-06-15 08:06:00,3,Headcount grew about 28% over the last six months.
+SIG-00191,ACC-0244,headcount_growth,2025-06-18 23:37:00,3,Headcount grew about 21% over the last six months.
+SIG-00192,ACC-0112,erp_migration,2025-06-19 01:36:00,3,Job posts and press point to a move onto SAP.
+SIG-00193,ACC-0158,intent_spike,2025-06-19 11:48:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00194,ACC-0109,intent_spike,2025-06-19 16:42:00,1,Research activity on three-way matching jumped this week.
+SIG-00195,ACC-0201,competitor_review,2025-06-19 21:42:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00196,ACC-0177,ap_job_posting,2025-06-20 22:17:00,3,Posted an opening for a Payables Coordinator.
+SIG-00197,ACC-0138,funding_round,2025-06-21 15:34:00,1,Announced a $30M Series B round.
+SIG-00198,ACC-0047,ap_job_posting,2025-06-22 14:35:00,1,Posted an opening for a Payables Coordinator.
+SIG-00199,ACC-0078,competitor_review,2025-06-22 16:11:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00200,ACC-0110,new_finance_leader,2025-06-23 01:53:00,3,Named a new VP of Finance who started in the last month.
+SIG-00201,ACC-0150,erp_migration,2025-06-23 20:11:00,3,Job posts mention an upcoming ERP selection project.
+SIG-00202,ACC-0230,competitor_review,2025-06-24 18:56:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00203,ACC-0233,competitor_review,2025-06-25 21:50:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00204,ACC-0190,funding_round,2025-06-26 05:07:00,1,Announced a $15M growth equity round.
+SIG-00205,ACC-0181,intent_spike,2025-06-26 20:44:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00206,ACC-0100,intent_spike,2025-06-27 06:45:00,1,Research activity on AP automation jumped this week.
+SIG-00207,ACC-0233,ap_job_posting,2025-06-27 21:26:00,2,Posted an opening for an AP Team Lead.
+SIG-00208,ACC-0115,headcount_growth,2025-06-28 20:03:00,3,Headcount grew about 43% over the last six months.
+SIG-00209,ACC-0059,headcount_growth,2025-06-29 00:29:00,1,Headcount grew about 13% over the last six months.
+SIG-00210,ACC-0199,new_finance_leader,2025-07-01 01:19:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00211,ACC-0166,ap_job_posting,2025-07-01 14:44:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00212,ACC-0176,funding_round,2025-07-01 21:26:00,1,Announced a $15M Series B round.
+SIG-00213,ACC-0031,intent_spike,2025-07-02 15:59:00,1,Research activity on three-way matching jumped this week.
+SIG-00214,ACC-0066,new_finance_leader,2025-07-03 07:18:00,1,Named a new CFO who started in the last month.
+SIG-00215,ACC-0013,new_finance_leader,2025-07-03 07:43:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00216,ACC-0073,funding_round,2025-07-03 20:48:00,1,Announced a $75M Series C round.
+SIG-00217,ACC-0045,new_finance_leader,2025-07-04 17:52:00,2,Named a new CFO who started in the last month.
+SIG-00218,ACC-0061,ap_job_posting,2025-07-05 06:35:00,3,Posted an opening for an AP Team Lead.
+SIG-00219,ACC-0118,erp_migration,2025-07-05 11:13:00,2,Job posts and press point to a move onto SAP.
+SIG-00220,ACC-0074,intent_spike,2025-07-05 15:35:00,2,Research activity on AP automation jumped this week.
+SIG-00221,ACC-0190,intent_spike,2025-07-05 20:13:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00222,ACC-0153,erp_migration,2025-07-06 03:24:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00223,ACC-0199,ap_job_posting,2025-07-06 20:09:00,3,Posted an opening for an AP Manager.
+SIG-00224,ACC-0161,competitor_review,2025-07-08 22:16:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00225,ACC-0184,headcount_growth,2025-07-09 03:43:00,1,Headcount grew about 16% over the last six months.
+SIG-00226,ACC-0023,funding_round,2025-07-09 17:14:00,3,Announced a $60M Series B round.
+SIG-00227,ACC-0161,funding_round,2025-07-09 21:35:00,1,Announced a $75M debt round.
+SIG-00228,ACC-0174,ap_job_posting,2025-07-10 00:51:00,2,Posted an opening for a Payables Coordinator.
+SIG-00229,ACC-0011,new_finance_leader,2025-07-10 13:51:00,1,Named a new Controller who started in the last month.
+SIG-00230,ACC-0078,intent_spike,2025-07-11 04:36:00,3,Research activity on AP automation jumped this week.
+SIG-00231,ACC-0206,funding_round,2025-07-11 05:32:00,2,Announced a $12M Series B round.
+SIG-00232,ACC-0159,erp_migration,2025-07-11 06:40:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00233,ACC-0174,intent_spike,2025-07-12 03:38:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00234,ACC-0078,ap_job_posting,2025-07-12 09:07:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00235,ACC-0058,ap_job_posting,2025-07-12 11:24:00,3,Posted an opening for an AP Manager.
+SIG-00236,ACC-0216,intent_spike,2025-07-12 16:37:00,1,Research activity on three-way matching jumped this week.
+SIG-00237,ACC-0047,intent_spike,2025-07-13 22:20:00,1,Research activity on AP automation jumped this week.
+SIG-00238,ACC-0047,headcount_growth,2025-07-15 01:25:00,3,Headcount grew about 42% over the last six months.
+SIG-00239,ACC-0065,new_finance_leader,2025-07-16 14:33:00,1,Named a new CFO who started in the last month.
+SIG-00240,ACC-0206,ap_job_posting,2025-07-16 22:19:00,1,Posted an opening for an AP Manager.
+SIG-00241,ACC-0118,intent_spike,2025-07-17 02:35:00,2,Research activity on three-way matching jumped this week.
+SIG-00242,ACC-0024,competitor_review,2025-07-17 20:18:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00243,ACC-0199,competitor_review,2025-07-18 00:26:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00244,ACC-0065,headcount_growth,2025-07-18 12:07:00,2,Headcount grew about 32% over the last six months.
+SIG-00245,ACC-0118,funding_round,2025-07-21 09:24:00,1,Announced a $40M growth equity round.
+SIG-00246,ACC-0061,headcount_growth,2025-07-21 23:05:00,2,Headcount grew about 38% over the last six months.
+SIG-00247,ACC-0175,ap_job_posting,2025-07-21 23:08:00,2,Posted an opening for a Payables Coordinator.
+SIG-00248,ACC-0239,ap_job_posting,2025-07-22 01:46:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00249,ACC-0250,intent_spike,2025-07-22 14:25:00,1,Research activity on three-way matching jumped this week.
+SIG-00250,ACC-0042,competitor_review,2025-07-23 07:54:00,3,A finance user reviewed Tallyforge on a software review site.
+SIG-00251,ACC-0215,erp_migration,2025-07-24 03:55:00,3,Job posts mention an upcoming ERP selection project.
+SIG-00252,ACC-0134,ap_job_posting,2025-07-24 17:19:00,1,Posted an opening for a Payables Coordinator.
+SIG-00253,ACC-0242,competitor_review,2025-07-25 15:19:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00254,ACC-0036,funding_round,2025-07-26 03:24:00,2,Announced a $75M debt round.
+SIG-00255,ACC-0070,erp_migration,2025-07-26 11:10:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-00256,ACC-0149,headcount_growth,2025-07-26 13:28:00,3,Headcount grew about 18% over the last six months.
+SIG-00257,ACC-0073,intent_spike,2025-07-28 15:01:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00258,ACC-0174,competitor_review,2025-07-28 23:54:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00259,ACC-0249,intent_spike,2025-07-29 07:30:00,2,Research activity on AP automation jumped this week.
+SIG-00260,ACC-0043,intent_spike,2025-07-29 07:56:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00261,ACC-0022,intent_spike,2025-07-29 11:36:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00262,ACC-0041,intent_spike,2025-07-29 23:51:00,1,Research activity on three-way matching jumped this week.
+SIG-00263,ACC-0201,erp_migration,2025-07-31 03:48:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00264,ACC-0135,intent_spike,2025-07-31 06:51:00,2,Research activity on invoice processing software jumped this week.
+SIG-00265,ACC-0157,headcount_growth,2025-07-31 22:12:00,3,Headcount grew about 17% over the last six months.
+SIG-00266,ACC-0201,headcount_growth,2025-08-01 20:29:00,1,Headcount grew about 40% over the last six months.
+SIG-00267,ACC-0239,headcount_growth,2025-08-02 01:03:00,2,Headcount grew about 32% over the last six months.
+SIG-00268,ACC-0016,intent_spike,2025-08-02 11:05:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00269,ACC-0216,ap_job_posting,2025-08-02 19:23:00,1,Posted an opening for a Payables Coordinator.
+SIG-00270,ACC-0173,intent_spike,2025-08-04 19:47:00,3,Research activity on three-way matching jumped this week.
+SIG-00271,ACC-0168,ap_job_posting,2025-08-05 04:25:00,2,Posted an opening for a Payables Coordinator.
+SIG-00272,ACC-0153,headcount_growth,2025-08-05 06:28:00,1,Headcount grew about 36% over the last six months.
+SIG-00273,ACC-0022,ap_job_posting,2025-08-05 21:22:00,1,Posted an opening for an AP Team Lead.
+SIG-00274,ACC-0261,erp_migration,2025-08-06 00:23:00,2,Job posts and press point to a move onto SAP.
+SIG-00275,ACC-0208,intent_spike,2025-08-06 13:11:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00276,ACC-0055,competitor_review,2025-08-06 20:34:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00277,ACC-0065,erp_migration,2025-08-07 08:31:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00278,ACC-0260,intent_spike,2025-08-07 14:45:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00279,ACC-0208,new_finance_leader,2025-08-08 16:59:00,2,Named a new VP of Finance who started in the last month.
+SIG-00280,ACC-0261,funding_round,2025-08-09 03:28:00,1,Announced a $12M growth equity round.
+SIG-00281,ACC-0242,erp_migration,2025-08-09 03:41:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00282,ACC-0259,intent_spike,2025-08-09 15:43:00,2,Research activity on invoice processing software jumped this week.
+SIG-00283,ACC-0237,competitor_review,2025-08-10 08:18:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00284,ACC-0122,competitor_review,2025-08-12 05:07:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00285,ACC-0124,competitor_review,2025-08-12 07:14:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00286,ACC-0259,erp_migration,2025-08-12 10:32:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-00287,ACC-0099,headcount_growth,2025-08-12 13:19:00,1,Headcount grew about 30% over the last six months.
+SIG-00288,ACC-0065,funding_round,2025-08-12 13:53:00,2,Announced a $25M debt round.
+SIG-00289,ACC-0162,competitor_review,2025-08-12 17:31:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00290,ACC-0208,erp_migration,2025-08-13 07:18:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00291,ACC-0261,intent_spike,2025-08-13 22:39:00,3,Research activity on three-way matching jumped this week.
+SIG-00292,ACC-0041,new_finance_leader,2025-08-14 10:07:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00293,ACC-0139,headcount_growth,2025-08-15 05:40:00,2,Headcount grew about 32% over the last six months.
+SIG-00294,ACC-0241,funding_round,2025-08-15 16:18:00,1,Announced a $25M Series B round.
+SIG-00295,ACC-0102,headcount_growth,2025-08-15 23:30:00,2,Headcount grew about 12% over the last six months.
+SIG-00296,ACC-0235,ap_job_posting,2025-08-16 05:29:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00297,ACC-0205,headcount_growth,2025-08-16 13:34:00,3,Headcount grew about 15% over the last six months.
+SIG-00298,ACC-0020,funding_round,2025-08-17 09:47:00,1,Announced a $40M Series A round.
+SIG-00299,ACC-0253,intent_spike,2025-08-17 13:15:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00300,ACC-0221,headcount_growth,2025-08-18 18:07:00,2,Headcount grew about 18% over the last six months.
+SIG-00301,ACC-0042,competitor_review,2025-08-18 21:08:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00302,ACC-0157,ap_job_posting,2025-08-18 22:46:00,2,Posted an opening for an AP Manager.
+SIG-00303,ACC-0043,ap_job_posting,2025-08-18 23:34:00,3,Posted an opening for a Payables Coordinator.
+SIG-00304,ACC-0180,intent_spike,2025-08-19 00:25:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00305,ACC-0122,funding_round,2025-08-19 06:09:00,3,Announced a $25M Series C round.
+SIG-00306,ACC-0179,intent_spike,2025-08-19 12:35:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00307,ACC-0102,new_finance_leader,2025-08-23 19:07:00,2,Named a new Controller who started in the last month.
+SIG-00308,ACC-0259,new_finance_leader,2025-08-23 23:48:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00309,ACC-0167,new_finance_leader,2025-08-25 11:14:00,2,Named a new CFO who started in the last month.
+SIG-00310,ACC-0124,intent_spike,2025-08-26 00:24:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00311,ACC-0183,intent_spike,2025-08-26 05:48:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00312,ACC-0002,funding_round,2025-08-26 13:09:00,1,Announced a $30M debt round.
+SIG-00313,ACC-0124,erp_migration,2025-08-26 17:57:00,1,Job posts and press point to a move onto SAP.
+SIG-00314,ACC-0162,ap_job_posting,2025-08-27 07:27:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00315,ACC-0025,new_finance_leader,2025-08-30 11:57:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00316,ACC-0177,intent_spike,2025-08-31 02:41:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00317,ACC-0242,headcount_growth,2025-08-31 09:17:00,1,Headcount grew about 25% over the last six months.
+SIG-00318,ACC-0237,erp_migration,2025-08-31 17:43:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00319,ACC-0239,funding_round,2025-09-01 19:17:00,1,Announced a $12M Series B round.
+SIG-00320,ACC-0042,erp_migration,2025-09-03 01:22:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00321,ACC-0122,headcount_growth,2025-09-03 15:54:00,1,Headcount grew about 27% over the last six months.
+SIG-00322,ACC-0181,funding_round,2025-09-04 22:40:00,1,Announced a $8M Series C round.
+SIG-00323,ACC-0050,funding_round,2025-09-05 05:46:00,1,Announced a $40M Series C round.
+SIG-00324,ACC-0214,headcount_growth,2025-09-05 14:39:00,2,Headcount grew about 44% over the last six months.
+SIG-00325,ACC-0162,funding_round,2025-09-05 22:09:00,2,Announced a $15M Series B round.
+SIG-00326,ACC-0099,ap_job_posting,2025-09-05 23:11:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00327,ACC-0070,erp_migration,2025-09-05 23:13:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00328,ACC-0002,erp_migration,2025-09-06 06:53:00,1,Job posts and press point to a move onto SAP.
+SIG-00329,ACC-0073,ap_job_posting,2025-09-07 12:12:00,3,Posted an opening for an AP Team Lead.
+SIG-00330,ACC-0131,headcount_growth,2025-09-07 17:31:00,2,Headcount grew about 12% over the last six months.
+SIG-00331,ACC-0231,new_finance_leader,2025-09-08 14:37:00,2,Named a new Controller who started in the last month.
+SIG-00332,ACC-0253,headcount_growth,2025-09-09 11:54:00,3,Headcount grew about 40% over the last six months.
+SIG-00333,ACC-0042,ap_job_posting,2025-09-09 14:31:00,3,Posted an opening for an AP Manager.
+SIG-00334,ACC-0054,intent_spike,2025-09-10 19:09:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00335,ACC-0107,new_finance_leader,2025-09-10 21:11:00,2,Named a new Controller who started in the last month.
+SIG-00336,ACC-0020,headcount_growth,2025-09-11 00:54:00,1,Headcount grew about 16% over the last six months.
+SIG-00337,ACC-0008,headcount_growth,2025-09-11 05:57:00,3,Headcount grew about 35% over the last six months.
+SIG-00338,ACC-0177,headcount_growth,2025-09-11 12:12:00,2,Headcount grew about 21% over the last six months.
+SIG-00339,ACC-0105,new_finance_leader,2025-09-11 18:32:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00340,ACC-0039,ap_job_posting,2025-09-12 10:22:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00341,ACC-0135,ap_job_posting,2025-09-12 12:26:00,2,Posted an opening for a Payables Coordinator.
+SIG-00342,ACC-0249,headcount_growth,2025-09-12 14:59:00,1,Headcount grew about 37% over the last six months.
+SIG-00343,ACC-0272,competitor_review,2025-09-12 15:19:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00344,ACC-0257,headcount_growth,2025-09-12 17:21:00,1,Headcount grew about 31% over the last six months.
+SIG-00345,ACC-0214,ap_job_posting,2025-09-12 19:31:00,2,Posted an opening for a Payables Coordinator.
+SIG-00346,ACC-0273,new_finance_leader,2025-09-13 19:11:00,1,Named a new VP of Finance who started in the last month.
+SIG-00347,ACC-0067,erp_migration,2025-09-14 09:38:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00348,ACC-0096,erp_migration,2025-09-14 11:17:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00349,ACC-0011,headcount_growth,2025-09-14 13:31:00,1,Headcount grew about 26% over the last six months.
+SIG-00350,ACC-0080,new_finance_leader,2025-09-14 20:00:00,1,Named a new Controller who started in the last month.
+SIG-00351,ACC-0132,headcount_growth,2025-09-16 03:01:00,2,Headcount grew about 13% over the last six months.
+SIG-00352,ACC-0013,new_finance_leader,2025-09-19 01:16:00,1,Named a new CFO who started in the last month.
+SIG-00353,ACC-0170,headcount_growth,2025-09-19 04:45:00,2,Headcount grew about 44% over the last six months.
+SIG-00354,ACC-0077,intent_spike,2025-09-20 02:37:00,2,Research activity on invoice processing software jumped this week.
+SIG-00355,ACC-0054,ap_job_posting,2025-09-20 05:40:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00356,ACC-0033,competitor_review,2025-09-20 12:33:00,3,A finance user reviewed Tallyforge on a software review site.
+SIG-00357,ACC-0002,headcount_growth,2025-09-20 23:56:00,1,Headcount grew about 25% over the last six months.
+SIG-00358,ACC-0243,competitor_review,2025-09-21 01:25:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00359,ACC-0006,new_finance_leader,2025-09-21 07:52:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00360,ACC-0177,ap_job_posting,2025-09-21 10:06:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00361,ACC-0156,funding_round,2025-09-21 22:04:00,2,Announced a $40M growth equity round.
+SIG-00362,ACC-0198,erp_migration,2025-09-24 01:48:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00363,ACC-0202,ap_job_posting,2025-09-24 07:06:00,1,Posted an opening for a Payables Coordinator.
+SIG-00364,ACC-0013,ap_job_posting,2025-09-24 21:00:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00365,ACC-0069,intent_spike,2025-09-25 12:35:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00366,ACC-0169,funding_round,2025-09-26 11:09:00,3,Announced a $75M Series A round.
+SIG-00367,ACC-0004,headcount_growth,2025-09-28 17:16:00,3,Headcount grew about 27% over the last six months.
+SIG-00368,ACC-0192,erp_migration,2025-09-29 10:12:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-00369,ACC-0146,ap_job_posting,2025-09-29 20:02:00,2,Posted an opening for a Payables Coordinator.
+SIG-00370,ACC-0170,ap_job_posting,2025-09-29 21:13:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00371,ACC-0001,competitor_review,2025-09-30 16:38:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00372,ACC-0269,erp_migration,2025-09-30 18:12:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00373,ACC-0011,ap_job_posting,2025-09-30 21:43:00,3,Posted an opening for an AP Team Lead.
+SIG-00374,ACC-0155,intent_spike,2025-10-01 15:10:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00375,ACC-0192,ap_job_posting,2025-10-01 15:20:00,2,Posted an opening for an AP Team Lead.
+SIG-00376,ACC-0159,erp_migration,2025-10-01 17:57:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00377,ACC-0216,new_finance_leader,2025-10-02 09:32:00,1,Named a new VP of Finance who started in the last month.
+SIG-00378,ACC-0204,competitor_review,2025-10-02 14:44:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00379,ACC-0053,intent_spike,2025-10-03 05:17:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00380,ACC-0169,headcount_growth,2025-10-04 16:28:00,2,Headcount grew about 42% over the last six months.
+SIG-00381,ACC-0051,new_finance_leader,2025-10-04 18:06:00,3,Named a new CFO who started in the last month.
+SIG-00382,ACC-0227,funding_round,2025-10-05 02:44:00,3,Announced a $75M Series B round.
+SIG-00383,ACC-0005,intent_spike,2025-10-05 22:46:00,1,Research activity on AP automation jumped this week.
+SIG-00384,ACC-0112,intent_spike,2025-10-06 06:14:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00385,ACC-0206,ap_job_posting,2025-10-06 14:59:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00386,ACC-0259,competitor_review,2025-10-06 16:29:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00387,ACC-0071,new_finance_leader,2025-10-06 18:02:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00388,ACC-0146,new_finance_leader,2025-10-07 06:16:00,2,Named a new Controller who started in the last month.
+SIG-00389,ACC-0002,competitor_review,2025-10-07 12:40:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00390,ACC-0279,headcount_growth,2025-10-07 13:05:00,3,Headcount grew about 25% over the last six months.
+SIG-00391,ACC-0063,ap_job_posting,2025-10-07 16:38:00,1,Posted an opening for an AP Team Lead.
+SIG-00392,ACC-0146,intent_spike,2025-10-07 21:58:00,1,Research activity on invoice processing software jumped this week.
+SIG-00393,ACC-0059,funding_round,2025-10-08 11:06:00,3,Announced a $20M growth equity round.
+SIG-00394,ACC-0087,intent_spike,2025-10-09 00:29:00,2,Research activity on AP automation jumped this week.
+SIG-00395,ACC-0059,ap_job_posting,2025-10-11 17:58:00,3,Posted an opening for an AP Team Lead.
+SIG-00396,ACC-0159,funding_round,2025-10-12 17:14:00,2,Announced a $8M Series C round.
+SIG-00397,ACC-0085,intent_spike,2025-10-13 18:32:00,2,Research activity on invoice processing software jumped this week.
+SIG-00398,ACC-0025,intent_spike,2025-10-13 20:55:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00399,ACC-0001,erp_migration,2025-10-14 08:17:00,2,Job posts and press point to a move onto SAP.
+SIG-00400,ACC-0009,ap_job_posting,2025-10-14 17:38:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00401,ACC-0192,intent_spike,2025-10-14 22:34:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00402,ACC-0011,competitor_review,2025-10-15 18:47:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00403,ACC-0091,erp_migration,2025-10-16 03:53:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00404,ACC-0203,erp_migration,2025-10-17 15:13:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00405,ACC-0069,headcount_growth,2025-10-18 02:01:00,1,Headcount grew about 18% over the last six months.
+SIG-00406,ACC-0085,erp_migration,2025-10-20 01:47:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00407,ACC-0040,intent_spike,2025-10-20 08:37:00,3,Research activity on three-way matching jumped this week.
+SIG-00408,ACC-0059,headcount_growth,2025-10-20 13:00:00,1,Headcount grew about 29% over the last six months.
+SIG-00409,ACC-0177,erp_migration,2025-10-21 06:48:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00410,ACC-0170,ap_job_posting,2025-10-21 08:40:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00411,ACC-0069,ap_job_posting,2025-10-22 05:59:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00412,ACC-0281,funding_round,2025-10-22 07:12:00,3,Announced a $30M debt round.
+SIG-00413,ACC-0239,intent_spike,2025-10-24 02:46:00,2,Research activity on AP automation jumped this week.
+SIG-00414,ACC-0053,new_finance_leader,2025-10-24 04:57:00,2,Named a new CFO who started in the last month.
+SIG-00415,ACC-0204,competitor_review,2025-10-24 22:28:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-00416,ACC-0209,erp_migration,2025-10-25 09:51:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00417,ACC-0059,competitor_review,2025-10-25 15:01:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00418,ACC-0041,ap_job_posting,2025-10-26 21:22:00,1,Posted an opening for a Payables Coordinator.
+SIG-00419,ACC-0289,headcount_growth,2025-10-27 03:13:00,2,Headcount grew about 14% over the last six months.
+SIG-00420,ACC-0088,intent_spike,2025-10-29 05:15:00,2,Research activity on AP automation jumped this week.
+SIG-00421,ACC-0263,intent_spike,2025-10-29 05:24:00,2,Research activity on AP automation jumped this week.
+SIG-00422,ACC-0123,intent_spike,2025-10-29 19:47:00,3,Research activity on AP automation jumped this week.
+SIG-00423,ACC-0077,new_finance_leader,2025-10-30 19:30:00,1,Named a new CFO who started in the last month.
+SIG-00424,ACC-0258,new_finance_leader,2025-10-31 01:31:00,3,Named a new Controller who started in the last month.
+SIG-00425,ACC-0009,intent_spike,2025-10-31 01:57:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00426,ACC-0040,erp_migration,2025-10-31 12:27:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00427,ACC-0254,erp_migration,2025-10-31 18:52:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00428,ACC-0113,competitor_review,2025-10-31 22:18:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00429,ACC-0230,ap_job_posting,2025-10-31 23:53:00,2,Posted an opening for an AP Team Lead.
+SIG-00430,ACC-0123,headcount_growth,2025-11-01 07:43:00,2,Headcount grew about 24% over the last six months.
+SIG-00431,ACC-0093,erp_migration,2025-11-03 02:13:00,3,Job posts mention an upcoming ERP selection project.
+SIG-00432,ACC-0146,headcount_growth,2025-11-04 02:39:00,2,Headcount grew about 43% over the last six months.
+SIG-00433,ACC-0225,funding_round,2025-11-05 00:50:00,2,Announced a $20M Series A round.
+SIG-00434,ACC-0052,intent_spike,2025-11-05 05:37:00,1,Research activity on three-way matching jumped this week.
+SIG-00435,ACC-0085,competitor_review,2025-11-05 10:55:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00436,ACC-0034,competitor_review,2025-11-05 15:03:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00437,ACC-0139,ap_job_posting,2025-11-06 11:20:00,1,Posted an opening for an AP Team Lead.
+SIG-00438,ACC-0113,intent_spike,2025-11-06 23:16:00,1,Research activity on AP automation jumped this week.
+SIG-00439,ACC-0024,headcount_growth,2025-11-07 00:16:00,1,Headcount grew about 30% over the last six months.
+SIG-00440,ACC-0199,intent_spike,2025-11-07 06:37:00,2,Research activity on invoice processing software jumped this week.
+SIG-00441,ACC-0110,funding_round,2025-11-07 09:23:00,2,Announced a $60M Series C round.
+SIG-00442,ACC-0196,erp_migration,2025-11-07 15:12:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00443,ACC-0069,new_finance_leader,2025-11-08 20:26:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00444,ACC-0279,ap_job_posting,2025-11-09 14:48:00,1,Posted an opening for an AP Manager.
+SIG-00445,ACC-0033,erp_migration,2025-11-09 17:48:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00446,ACC-0226,intent_spike,2025-11-10 04:01:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00447,ACC-0288,ap_job_posting,2025-11-10 05:20:00,3,Posted an opening for a Payables Coordinator.
+SIG-00448,ACC-0156,headcount_growth,2025-11-11 06:03:00,1,Headcount grew about 35% over the last six months.
+SIG-00449,ACC-0142,new_finance_leader,2025-11-11 17:19:00,3,Named a new Controller who started in the last month.
+SIG-00450,ACC-0289,intent_spike,2025-11-11 20:35:00,3,Research activity on invoice processing software jumped this week.
+SIG-00451,ACC-0024,competitor_review,2025-11-12 22:00:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00452,ACC-0288,new_finance_leader,2025-11-13 11:50:00,3,Named a new Controller who started in the last month.
+SIG-00453,ACC-0059,ap_job_posting,2025-11-14 06:03:00,1,Posted an opening for an AP Team Lead.
+SIG-00454,ACC-0288,headcount_growth,2025-11-14 09:02:00,1,Headcount grew about 19% over the last six months.
+SIG-00455,ACC-0041,new_finance_leader,2025-11-14 13:26:00,2,Named a new CFO who started in the last month.
+SIG-00456,ACC-0226,new_finance_leader,2025-11-14 16:20:00,1,Named a new CFO who started in the last month.
+SIG-00457,ACC-0061,erp_migration,2025-11-15 03:55:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00458,ACC-0142,headcount_growth,2025-11-15 13:42:00,2,Headcount grew about 42% over the last six months.
+SIG-00459,ACC-0077,competitor_review,2025-11-15 14:00:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00460,ACC-0012,intent_spike,2025-11-15 18:14:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00461,ACC-0196,intent_spike,2025-11-15 21:18:00,1,Research activity on invoice processing software jumped this week.
+SIG-00462,ACC-0086,ap_job_posting,2025-11-16 11:06:00,2,Posted an opening for an AP Team Lead.
+SIG-00463,ACC-0124,intent_spike,2025-11-16 19:45:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00464,ACC-0123,new_finance_leader,2025-11-17 10:01:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00465,ACC-0086,erp_migration,2025-11-18 00:04:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00466,ACC-0061,ap_job_posting,2025-11-18 07:40:00,1,Posted an opening for an AP Manager.
+SIG-00467,ACC-0142,funding_round,2025-11-18 23:18:00,2,Announced a $75M Series C round.
+SIG-00468,ACC-0011,new_finance_leader,2025-11-19 03:30:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00469,ACC-0210,competitor_review,2025-11-19 13:42:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00470,ACC-0088,headcount_growth,2025-11-20 01:47:00,2,Headcount grew about 28% over the last six months.
+SIG-00471,ACC-0196,ap_job_posting,2025-11-20 20:35:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00472,ACC-0104,intent_spike,2025-11-21 04:56:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00473,ACC-0226,erp_migration,2025-11-21 19:33:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00474,ACC-0225,headcount_growth,2025-11-22 07:07:00,2,Headcount grew about 34% over the last six months.
+SIG-00475,ACC-0045,new_finance_leader,2025-11-22 08:16:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00476,ACC-0238,headcount_growth,2025-11-22 19:38:00,3,Headcount grew about 20% over the last six months.
+SIG-00477,ACC-0079,ap_job_posting,2025-11-23 07:22:00,3,Posted an opening for a Payables Coordinator.
+SIG-00478,ACC-0012,headcount_growth,2025-11-23 08:54:00,2,Headcount grew about 17% over the last six months.
+SIG-00479,ACC-0271,intent_spike,2025-11-23 09:25:00,1,Research activity on invoice processing software jumped this week.
+SIG-00480,ACC-0241,intent_spike,2025-11-24 12:31:00,1,Research activity on invoice processing software jumped this week.
+SIG-00481,ACC-0050,funding_round,2025-11-25 00:20:00,1,Announced a $30M Series C round.
+SIG-00482,ACC-0003,intent_spike,2025-11-25 04:49:00,1,Research activity on AP automation jumped this week.
+SIG-00483,ACC-0086,ap_job_posting,2025-11-25 04:57:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00484,ACC-0080,headcount_growth,2025-11-25 11:48:00,2,Headcount grew about 33% over the last six months.
+SIG-00485,ACC-0232,intent_spike,2025-11-25 15:16:00,1,Research activity on three-way matching jumped this week.
+SIG-00486,ACC-0063,competitor_review,2025-11-27 00:39:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00487,ACC-0007,funding_round,2025-11-27 01:41:00,2,Announced a $20M Series B round.
+SIG-00488,ACC-0220,funding_round,2025-11-27 06:14:00,2,Announced a $12M growth equity round.
+SIG-00489,ACC-0199,ap_job_posting,2025-11-27 20:04:00,2,Posted an opening for a Payables Coordinator.
+SIG-00490,ACC-0145,ap_job_posting,2025-11-27 21:42:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00491,ACC-0227,erp_migration,2025-11-28 04:09:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00492,ACC-0051,ap_job_posting,2025-11-28 10:37:00,3,Posted an opening for an AP Team Lead.
+SIG-00493,ACC-0102,competitor_review,2025-11-30 06:25:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00494,ACC-0033,ap_job_posting,2025-11-30 08:00:00,1,Posted an opening for a Payables Coordinator.
+SIG-00495,ACC-0011,erp_migration,2025-11-30 09:17:00,2,Job posts and press point to a move onto SAP.
+SIG-00496,ACC-0104,erp_migration,2025-12-02 01:57:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00497,ACC-0024,erp_migration,2025-12-02 04:03:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00498,ACC-0007,new_finance_leader,2025-12-02 06:07:00,1,Named a new VP of Finance who started in the last month.
+SIG-00499,ACC-0199,competitor_review,2025-12-02 10:22:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00500,ACC-0053,new_finance_leader,2025-12-03 00:46:00,3,Named a new Controller who started in the last month.
+SIG-00501,ACC-0033,competitor_review,2025-12-03 22:52:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00502,ACC-0086,competitor_review,2025-12-04 13:22:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00503,ACC-0210,intent_spike,2025-12-05 02:34:00,3,Research activity on three-way matching jumped this week.
+SIG-00504,ACC-0103,funding_round,2025-12-08 03:19:00,1,Announced a $8M debt round.
+SIG-00505,ACC-0262,headcount_growth,2025-12-08 08:33:00,2,Headcount grew about 28% over the last six months.
+SIG-00506,ACC-0014,intent_spike,2025-12-09 01:43:00,1,Research activity on three-way matching jumped this week.
+SIG-00507,ACC-0061,competitor_review,2025-12-09 03:46:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00508,ACC-0210,funding_round,2025-12-09 04:20:00,1,Announced a $60M debt round.
+SIG-00509,ACC-0192,competitor_review,2025-12-09 18:44:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00510,ACC-0104,ap_job_posting,2025-12-10 00:38:00,1,Posted an opening for an AP Manager.
+SIG-00511,ACC-0019,new_finance_leader,2025-12-11 10:35:00,1,Named a new CFO who started in the last month.
+SIG-00512,ACC-0304,ap_job_posting,2025-12-11 18:14:00,2,Posted an opening for an AP Team Lead.
+SIG-00513,ACC-0066,erp_migration,2025-12-12 16:41:00,3,Job posts and press point to a move onto NetSuite.
+SIG-00514,ACC-0251,funding_round,2025-12-12 19:15:00,3,Announced a $8M Series B round.
+SIG-00515,ACC-0088,competitor_review,2025-12-13 03:03:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00516,ACC-0191,funding_round,2025-12-13 14:27:00,1,Announced a $20M Series A round.
+SIG-00517,ACC-0212,funding_round,2025-12-15 07:52:00,3,Announced a $15M growth equity round.
+SIG-00518,ACC-0066,headcount_growth,2025-12-15 15:58:00,2,Headcount grew about 42% over the last six months.
+SIG-00519,ACC-0100,funding_round,2025-12-15 16:11:00,3,Announced a $8M Series B round.
+SIG-00520,ACC-0140,ap_job_posting,2025-12-15 19:10:00,2,Posted an opening for a Payables Coordinator.
+SIG-00521,ACC-0253,new_finance_leader,2025-12-16 16:28:00,2,Named a new VP of Finance who started in the last month.
+SIG-00522,ACC-0027,intent_spike,2025-12-17 21:16:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00523,ACC-0109,intent_spike,2025-12-18 18:02:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00524,ACC-0086,intent_spike,2025-12-20 02:54:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00525,ACC-0027,erp_migration,2025-12-21 04:16:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00526,ACC-0295,erp_migration,2025-12-21 15:38:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00527,ACC-0193,intent_spike,2025-12-22 07:07:00,2,Research activity on invoice processing software jumped this week.
+SIG-00528,ACC-0238,funding_round,2025-12-22 09:36:00,2,Announced a $25M Series A round.
+SIG-00529,ACC-0048,new_finance_leader,2025-12-22 18:17:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00530,ACC-0153,headcount_growth,2025-12-22 23:27:00,1,Headcount grew about 12% over the last six months.
+SIG-00531,ACC-0192,funding_round,2025-12-24 15:15:00,1,Announced a $30M Series B round.
+SIG-00532,ACC-0172,new_finance_leader,2025-12-25 01:27:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00533,ACC-0046,headcount_growth,2025-12-25 03:42:00,1,Headcount grew about 25% over the last six months.
+SIG-00534,ACC-0110,new_finance_leader,2025-12-25 04:56:00,3,Named a new VP of Finance who started in the last month.
+SIG-00535,ACC-0295,new_finance_leader,2025-12-27 04:21:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00536,ACC-0203,headcount_growth,2025-12-28 16:44:00,1,Headcount grew about 17% over the last six months.
+SIG-00537,ACC-0093,new_finance_leader,2025-12-28 22:44:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00538,ACC-0197,headcount_growth,2025-12-29 02:24:00,3,Headcount grew about 42% over the last six months.
+SIG-00539,ACC-0304,erp_migration,2025-12-30 23:55:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00540,ACC-0248,intent_spike,2025-12-31 04:04:00,2,Research activity on AP automation jumped this week.
+SIG-00541,ACC-0013,new_finance_leader,2025-12-31 10:19:00,1,Named a new Controller who started in the last month.
+SIG-00542,ACC-0087,intent_spike,2026-01-01 20:26:00,3,Research activity on AP automation jumped this week.
+SIG-00543,ACC-0019,intent_spike,2026-01-03 19:47:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00544,ACC-0286,new_finance_leader,2026-01-04 02:44:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00545,ACC-0185,new_finance_leader,2026-01-04 22:31:00,2,Named a new CFO who started in the last month.
+SIG-00546,ACC-0251,competitor_review,2026-01-05 18:46:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00547,ACC-0198,new_finance_leader,2026-01-06 07:10:00,1,Named a new CFO who started in the last month.
+SIG-00548,ACC-0143,erp_migration,2026-01-06 07:23:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00549,ACC-0191,headcount_growth,2026-01-06 11:44:00,2,Headcount grew about 16% over the last six months.
+SIG-00550,ACC-0286,intent_spike,2026-01-06 23:20:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00551,ACC-0215,intent_spike,2026-01-07 22:45:00,3,Research activity on invoice processing software jumped this week.
+SIG-00552,ACC-0200,ap_job_posting,2026-01-08 17:31:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00553,ACC-0170,new_finance_leader,2026-01-08 21:33:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00554,ACC-0265,erp_migration,2026-01-09 10:06:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00555,ACC-0122,competitor_review,2026-01-09 11:38:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00556,ACC-0027,headcount_growth,2026-01-10 02:45:00,2,Headcount grew about 33% over the last six months.
+SIG-00557,ACC-0099,new_finance_leader,2026-01-10 06:36:00,3,Named a new CFO who started in the last month.
+SIG-00558,ACC-0061,intent_spike,2026-01-10 07:17:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00559,ACC-0124,competitor_review,2026-01-10 07:56:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00560,ACC-0043,new_finance_leader,2026-01-10 10:36:00,1,Named a new VP of Finance who started in the last month.
+SIG-00561,ACC-0197,new_finance_leader,2026-01-11 10:16:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00562,ACC-0238,headcount_growth,2026-01-11 16:13:00,1,Headcount grew about 44% over the last six months.
+SIG-00563,ACC-0208,ap_job_posting,2026-01-11 17:57:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00564,ACC-0243,ap_job_posting,2026-01-12 02:24:00,1,Posted an opening for an AP Team Lead.
+SIG-00565,ACC-0034,ap_job_posting,2026-01-12 09:36:00,1,Posted an opening for an AP Manager.
+SIG-00566,ACC-0297,new_finance_leader,2026-01-12 11:33:00,2,Named a new CFO who started in the last month.
+SIG-00567,ACC-0096,erp_migration,2026-01-12 12:36:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00568,ACC-0129,ap_job_posting,2026-01-13 01:53:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00569,ACC-0049,funding_round,2026-01-14 15:21:00,3,Announced a $25M Series B round.
+SIG-00570,ACC-0185,ap_job_posting,2026-01-14 20:44:00,3,Posted an opening for a Payables Coordinator.
+SIG-00571,ACC-0247,new_finance_leader,2026-01-15 00:30:00,2,Named a new VP of Finance who started in the last month.
+SIG-00572,ACC-0150,ap_job_posting,2026-01-17 00:14:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00573,ACC-0210,intent_spike,2026-01-18 02:08:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00574,ACC-0064,intent_spike,2026-01-19 18:25:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00575,ACC-0302,competitor_review,2026-01-20 23:03:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00576,ACC-0215,new_finance_leader,2026-01-21 05:45:00,2,Named a new Controller who started in the last month.
+SIG-00577,ACC-0104,intent_spike,2026-01-21 14:05:00,1,Research activity on AP automation jumped this week.
+SIG-00578,ACC-0286,ap_job_posting,2026-01-22 08:36:00,2,Posted an opening for an AP Team Lead.
+SIG-00579,ACC-0210,headcount_growth,2026-01-22 13:39:00,1,Headcount grew about 19% over the last six months.
+SIG-00580,ACC-0047,new_finance_leader,2026-01-23 00:08:00,2,Named a new Controller who started in the last month.
+SIG-00581,ACC-0105,erp_migration,2026-01-23 02:25:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00582,ACC-0050,new_finance_leader,2026-01-23 07:44:00,3,Named a new CFO who started in the last month.
+SIG-00583,ACC-0210,ap_job_posting,2026-01-24 03:06:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00584,ACC-0251,ap_job_posting,2026-01-24 14:53:00,2,Posted an opening for an AP Manager.
+SIG-00585,ACC-0228,competitor_review,2026-01-25 03:52:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00586,ACC-0132,erp_migration,2026-01-26 09:41:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-00587,ACC-0162,funding_round,2026-01-26 12:18:00,2,Announced a $12M growth equity round.
+SIG-00588,ACC-0132,ap_job_posting,2026-01-27 17:58:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00589,ACC-0123,ap_job_posting,2026-01-28 19:24:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00590,ACC-0101,new_finance_leader,2026-01-29 21:36:00,3,Named a new CFO who started in the last month.
+SIG-00591,ACC-0251,ap_job_posting,2026-01-30 01:08:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00592,ACC-0096,new_finance_leader,2026-01-31 01:48:00,2,Named a new CFO who started in the last month.
+SIG-00593,ACC-0108,competitor_review,2026-01-31 11:50:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00594,ACC-0108,funding_round,2026-02-01 09:55:00,2,Announced a $25M Series B round.
+SIG-00595,ACC-0108,ap_job_posting,2026-02-01 23:28:00,1,Posted an opening for an AP Manager.
+SIG-00596,ACC-0250,ap_job_posting,2026-02-02 07:10:00,2,Posted an opening for an AP Manager.
+SIG-00597,ACC-0096,intent_spike,2026-02-02 15:55:00,1,Research activity on invoice processing software jumped this week.
+SIG-00598,ACC-0208,erp_migration,2026-02-03 10:39:00,3,Job posts mention an upcoming ERP selection project.
+SIG-00599,ACC-0302,funding_round,2026-02-03 18:44:00,2,Announced a $75M growth equity round.
+SIG-00600,ACC-0105,headcount_growth,2026-02-04 12:30:00,2,Headcount grew about 43% over the last six months.
+SIG-00601,ACC-0219,intent_spike,2026-02-06 06:19:00,2,Research activity on invoice processing software jumped this week.
+SIG-00602,ACC-0226,headcount_growth,2026-02-07 22:31:00,2,Headcount grew about 12% over the last six months.
+SIG-00603,ACC-0216,new_finance_leader,2026-02-08 01:02:00,1,Named a new CFO who started in the last month.
+SIG-00604,ACC-0260,intent_spike,2026-02-08 10:11:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00605,ACC-0026,ap_job_posting,2026-02-08 15:24:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00606,ACC-0105,funding_round,2026-02-08 16:16:00,1,Announced a $40M Series C round.
+SIG-00607,ACC-0092,ap_job_posting,2026-02-08 19:43:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00608,ACC-0050,headcount_growth,2026-02-09 01:55:00,2,Headcount grew about 17% over the last six months.
+SIG-00609,ACC-0198,intent_spike,2026-02-09 04:52:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00610,ACC-0148,competitor_review,2026-02-09 08:39:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00611,ACC-0246,ap_job_posting,2026-02-09 12:03:00,2,Posted an opening for an AP Manager.
+SIG-00612,ACC-0241,ap_job_posting,2026-02-09 15:16:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00613,ACC-0262,funding_round,2026-02-10 18:26:00,2,Announced a $15M Series C round.
+SIG-00614,ACC-0113,ap_job_posting,2026-02-11 00:51:00,2,Posted an opening for an AP Manager.
+SIG-00615,ACC-0072,headcount_growth,2026-02-11 05:59:00,2,Headcount grew about 34% over the last six months.
+SIG-00616,ACC-0281,funding_round,2026-02-16 00:27:00,2,Announced a $20M Series A round.
+SIG-00617,ACC-0226,competitor_review,2026-02-16 10:15:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00618,ACC-0184,ap_job_posting,2026-02-16 23:14:00,2,Posted an opening for an AP Manager.
+SIG-00619,ACC-0047,ap_job_posting,2026-02-16 23:39:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00620,ACC-0190,intent_spike,2026-02-17 03:48:00,1,Research activity on invoice processing software jumped this week.
+SIG-00621,ACC-0246,intent_spike,2026-02-17 23:33:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00622,ACC-0145,ap_job_posting,2026-02-18 09:43:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00623,ACC-0040,intent_spike,2026-02-19 02:49:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00624,ACC-0219,ap_job_posting,2026-02-19 05:45:00,2,Posted an opening for a Payables Coordinator.
+SIG-00625,ACC-0226,ap_job_posting,2026-02-20 01:19:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00626,ACC-0010,intent_spike,2026-02-20 02:02:00,3,Research activity on AP automation jumped this week.
+SIG-00627,ACC-0307,funding_round,2026-02-21 08:41:00,2,Announced a $12M Series B round.
+SIG-00628,ACC-0241,headcount_growth,2026-02-21 10:45:00,1,Headcount grew about 26% over the last six months.
+SIG-00629,ACC-0066,funding_round,2026-02-21 22:24:00,2,Announced a $40M growth equity round.
+SIG-00630,ACC-0262,headcount_growth,2026-02-22 03:23:00,3,Headcount grew about 39% over the last six months.
+SIG-00631,ACC-0147,intent_spike,2026-02-22 18:41:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00632,ACC-0153,ap_job_posting,2026-02-24 19:38:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00633,ACC-0271,new_finance_leader,2026-02-25 12:15:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00634,ACC-0135,funding_round,2026-02-25 17:10:00,1,Announced a $15M growth equity round.
+SIG-00635,ACC-0113,erp_migration,2026-02-26 05:18:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00636,ACC-0145,headcount_growth,2026-02-27 04:07:00,3,Headcount grew about 26% over the last six months.
+SIG-00637,ACC-0198,erp_migration,2026-02-27 04:11:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00638,ACC-0143,competitor_review,2026-02-28 19:22:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00639,ACC-0084,new_finance_leader,2026-03-01 04:59:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00640,ACC-0331,competitor_review,2026-03-01 21:44:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00641,ACC-0246,erp_migration,2026-03-02 01:30:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00642,ACC-0174,new_finance_leader,2026-03-03 12:20:00,1,Named a new Controller who started in the last month.
+SIG-00643,ACC-0029,competitor_review,2026-03-04 13:31:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00644,ACC-0327,intent_spike,2026-03-04 22:04:00,2,Research activity on invoice processing software jumped this week.
+SIG-00645,ACC-0327,headcount_growth,2026-03-05 00:19:00,3,Headcount grew about 37% over the last six months.
+SIG-00646,ACC-0008,competitor_review,2026-03-05 02:15:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00647,ACC-0121,erp_migration,2026-03-05 11:20:00,1,Job posts and press point to a move onto SAP.
+SIG-00648,ACC-0241,competitor_review,2026-03-05 19:57:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00649,ACC-0274,competitor_review,2026-03-06 06:42:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00650,ACC-0011,headcount_growth,2026-03-06 07:15:00,2,Headcount grew about 13% over the last six months.
+SIG-00651,ACC-0091,headcount_growth,2026-03-06 11:06:00,1,Headcount grew about 36% over the last six months.
+SIG-00652,ACC-0060,headcount_growth,2026-03-07 04:57:00,2,Headcount grew about 33% over the last six months.
+SIG-00653,ACC-0331,funding_round,2026-03-07 16:02:00,3,Announced a $15M Series C round.
+SIG-00654,ACC-0331,ap_job_posting,2026-03-07 22:01:00,2,Posted an opening for an AP Team Lead.
+SIG-00655,ACC-0040,headcount_growth,2026-03-08 05:13:00,3,Headcount grew about 44% over the last six months.
+SIG-00656,ACC-0006,funding_round,2026-03-08 07:26:00,2,Announced a $60M Series A round.
+SIG-00657,ACC-0301,new_finance_leader,2026-03-08 13:45:00,1,Named a new VP of Finance who started in the last month.
+SIG-00658,ACC-0298,intent_spike,2026-03-09 03:47:00,1,Research activity on AP automation jumped this week.
+SIG-00659,ACC-0184,erp_migration,2026-03-10 00:51:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00660,ACC-0080,intent_spike,2026-03-10 12:19:00,2,Research activity on invoice processing software jumped this week.
+SIG-00661,ACC-0226,new_finance_leader,2026-03-10 21:45:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00662,ACC-0011,ap_job_posting,2026-03-11 15:27:00,2,Posted an opening for an AP Team Lead.
+SIG-00663,ACC-0198,erp_migration,2026-03-11 19:45:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00664,ACC-0322,ap_job_posting,2026-03-12 00:57:00,1,Posted an opening for a Payables Coordinator.
+SIG-00665,ACC-0207,ap_job_posting,2026-03-12 03:50:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00666,ACC-0003,new_finance_leader,2026-03-13 04:56:00,2,Named a new VP of Finance who started in the last month.
+SIG-00667,ACC-0006,headcount_growth,2026-03-14 17:21:00,1,Headcount grew about 24% over the last six months.
+SIG-00668,ACC-0011,intent_spike,2026-03-14 17:29:00,2,Research activity on invoice processing software jumped this week.
+SIG-00669,ACC-0246,headcount_growth,2026-03-15 01:37:00,2,Headcount grew about 33% over the last six months.
+SIG-00670,ACC-0090,ap_job_posting,2026-03-16 08:15:00,3,Posted an opening for an AP Manager.
+SIG-00671,ACC-0064,erp_migration,2026-03-16 09:05:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00672,ACC-0330,erp_migration,2026-03-16 12:47:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00673,ACC-0139,intent_spike,2026-03-17 02:51:00,1,Research activity on AP automation jumped this week.
+SIG-00674,ACC-0252,competitor_review,2026-03-17 18:31:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00675,ACC-0062,new_finance_leader,2026-03-18 10:06:00,1,Named a new Controller who started in the last month.
+SIG-00676,ACC-0258,new_finance_leader,2026-03-18 21:41:00,2,Named a new CFO who started in the last month.
+SIG-00677,ACC-0329,funding_round,2026-03-18 23:35:00,1,Announced a $75M debt round.
+SIG-00678,ACC-0170,ap_job_posting,2026-03-19 05:16:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00679,ACC-0288,erp_migration,2026-03-19 13:35:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00680,ACC-0246,new_finance_leader,2026-03-19 13:42:00,1,Named a new CFO who started in the last month.
+SIG-00681,ACC-0207,intent_spike,2026-03-19 14:47:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00682,ACC-0309,erp_migration,2026-03-20 02:00:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00683,ACC-0213,funding_round,2026-03-20 09:03:00,2,Announced a $12M Series B round.
+SIG-00684,ACC-0135,erp_migration,2026-03-20 14:06:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00685,ACC-0160,ap_job_posting,2026-03-21 20:02:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00686,ACC-0060,funding_round,2026-03-23 17:19:00,3,Announced a $75M Series A round.
+SIG-00687,ACC-0282,intent_spike,2026-03-23 23:25:00,2,Research activity on three-way matching jumped this week.
+SIG-00688,ACC-0230,funding_round,2026-03-24 20:08:00,1,Announced a $15M Series A round.
+SIG-00689,ACC-0246,competitor_review,2026-03-24 21:26:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00690,ACC-0074,intent_spike,2026-03-25 01:15:00,2,Research activity on invoice processing software jumped this week.
+SIG-00691,ACC-0339,headcount_growth,2026-03-25 01:49:00,1,Headcount grew about 27% over the last six months.
+SIG-00692,ACC-0230,competitor_review,2026-03-25 02:09:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00693,ACC-0172,ap_job_posting,2026-03-25 05:25:00,1,Posted an opening for an AP Team Lead.
+SIG-00694,ACC-0084,ap_job_posting,2026-03-25 19:37:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00695,ACC-0057,new_finance_leader,2026-03-25 20:10:00,2,Named a new Controller who started in the last month.
+SIG-00696,ACC-0098,ap_job_posting,2026-03-26 05:13:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00697,ACC-0141,headcount_growth,2026-03-27 01:54:00,3,Headcount grew about 39% over the last six months.
+SIG-00698,ACC-0203,competitor_review,2026-03-27 12:47:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00699,ACC-0231,new_finance_leader,2026-03-27 15:57:00,1,Named a new Controller who started in the last month.
+SIG-00700,ACC-0115,erp_migration,2026-03-27 16:22:00,3,Job posts and press point to a move onto SAP.
+SIG-00701,ACC-0074,competitor_review,2026-03-27 22:45:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00702,ACC-0064,ap_job_posting,2026-03-30 03:59:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00703,ACC-0135,headcount_growth,2026-03-30 14:09:00,1,Headcount grew about 37% over the last six months.
+SIG-00704,ACC-0209,erp_migration,2026-03-30 18:22:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00705,ACC-0151,intent_spike,2026-03-31 05:23:00,3,Research activity on three-way matching jumped this week.
+SIG-00706,ACC-0258,headcount_growth,2026-03-31 07:00:00,2,Headcount grew about 24% over the last six months.
+SIG-00707,ACC-0093,intent_spike,2026-04-01 04:30:00,3,Research activity on invoice processing software jumped this week.
+SIG-00708,ACC-0285,competitor_review,2026-04-01 05:41:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00709,ACC-0032,funding_round,2026-04-02 05:34:00,1,Announced a $30M Series C round.
+SIG-00710,ACC-0227,ap_job_posting,2026-04-02 12:58:00,3,Posted an opening for a Payables Coordinator.
+SIG-00711,ACC-0288,new_finance_leader,2026-04-02 13:48:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00712,ACC-0286,intent_spike,2026-04-03 07:36:00,3,Research activity on three-way matching jumped this week.
+SIG-00713,ACC-0098,funding_round,2026-04-03 12:17:00,2,Announced a $8M growth equity round.
+SIG-00714,ACC-0304,competitor_review,2026-04-03 12:47:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00715,ACC-0154,ap_job_posting,2026-04-04 12:14:00,2,Posted an opening for a Payables Coordinator.
+SIG-00716,ACC-0078,erp_migration,2026-04-04 23:43:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00717,ACC-0288,intent_spike,2026-04-05 10:51:00,2,Research activity on three-way matching jumped this week.
+SIG-00718,ACC-0100,new_finance_leader,2026-04-06 00:25:00,1,Named a new Controller who started in the last month.
+SIG-00719,ACC-0098,intent_spike,2026-04-06 21:27:00,2,Research activity on AP automation jumped this week.
+SIG-00720,ACC-0284,funding_round,2026-04-06 23:48:00,2,Announced a $25M Series B round.
+SIG-00721,ACC-0222,headcount_growth,2026-04-07 05:33:00,1,Headcount grew about 34% over the last six months.
+SIG-00722,ACC-0281,competitor_review,2026-04-07 07:06:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00723,ACC-0168,erp_migration,2026-04-07 14:48:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00724,ACC-0106,new_finance_leader,2026-04-08 00:47:00,1,Named a new VP of Finance who started in the last month.
+SIG-00725,ACC-0338,erp_migration,2026-04-08 00:55:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00726,ACC-0038,erp_migration,2026-04-08 03:32:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00727,ACC-0184,erp_migration,2026-04-08 04:05:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00728,ACC-0157,competitor_review,2026-04-08 11:22:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00729,ACC-0309,ap_job_posting,2026-04-08 15:28:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00730,ACC-0269,erp_migration,2026-04-09 19:41:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00731,ACC-0148,ap_job_posting,2026-04-09 20:47:00,3,Posted an opening for an Accounts Payable Specialist.
+SIG-00732,ACC-0074,headcount_growth,2026-04-10 08:43:00,2,Headcount grew about 38% over the last six months.
+SIG-00733,ACC-0304,intent_spike,2026-04-10 09:43:00,1,Research activity on AP automation jumped this week.
+SIG-00734,ACC-0055,new_finance_leader,2026-04-10 11:35:00,2,Named a new CFO who started in the last month.
+SIG-00735,ACC-0167,ap_job_posting,2026-04-10 13:03:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00736,ACC-0315,new_finance_leader,2026-04-10 17:54:00,1,Named a new Controller who started in the last month.
+SIG-00737,ACC-0342,new_finance_leader,2026-04-11 05:05:00,2,Named a new Controller who started in the last month.
+SIG-00738,ACC-0106,erp_migration,2026-04-11 10:38:00,3,Job posts and press point to a move onto NetSuite.
+SIG-00739,ACC-0148,intent_spike,2026-04-12 06:27:00,2,Research activity on three-way matching jumped this week.
+SIG-00740,ACC-0264,headcount_growth,2026-04-12 08:49:00,1,Headcount grew about 25% over the last six months.
+SIG-00741,ACC-0110,intent_spike,2026-04-13 06:53:00,3,Research activity on three-way matching jumped this week.
+SIG-00742,ACC-0309,funding_round,2026-04-13 20:00:00,1,Announced a $30M Series C round.
+SIG-00743,ACC-0299,competitor_review,2026-04-14 14:53:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00744,ACC-0122,ap_job_posting,2026-04-15 03:59:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00745,ACC-0281,new_finance_leader,2026-04-16 04:02:00,2,Named a new VP of Finance who started in the last month.
+SIG-00746,ACC-0222,erp_migration,2026-04-16 05:00:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00747,ACC-0262,erp_migration,2026-04-17 00:09:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00748,ACC-0128,headcount_growth,2026-04-18 03:35:00,2,Headcount grew about 12% over the last six months.
+SIG-00749,ACC-0052,headcount_growth,2026-04-18 04:49:00,1,Headcount grew about 22% over the last six months.
+SIG-00750,ACC-0093,erp_migration,2026-04-18 09:24:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00751,ACC-0040,new_finance_leader,2026-04-18 09:49:00,2,Named a new CFO who started in the last month.
+SIG-00752,ACC-0195,intent_spike,2026-04-18 19:46:00,3,Research activity on invoice processing software jumped this week.
+SIG-00753,ACC-0001,ap_job_posting,2026-04-19 06:20:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00754,ACC-0309,competitor_review,2026-04-19 09:53:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00755,ACC-0315,ap_job_posting,2026-04-19 11:34:00,1,Posted an opening for an AP Manager.
+SIG-00756,ACC-0152,intent_spike,2026-04-19 17:37:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00757,ACC-0209,funding_round,2026-04-19 19:37:00,2,Announced a $15M Series B round.
+SIG-00758,ACC-0259,erp_migration,2026-04-20 02:00:00,3,Job posts and press point to a move onto Sage Intacct.
+SIG-00759,ACC-0269,competitor_review,2026-04-20 10:35:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00760,ACC-0030,erp_migration,2026-04-20 19:29:00,1,Job posts and press point to a move onto SAP.
+SIG-00761,ACC-0269,headcount_growth,2026-04-21 16:24:00,3,Headcount grew about 30% over the last six months.
+SIG-00762,ACC-0130,headcount_growth,2026-04-23 23:47:00,2,Headcount grew about 13% over the last six months.
+SIG-00763,ACC-0304,erp_migration,2026-04-24 14:32:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00764,ACC-0086,funding_round,2026-04-25 07:38:00,2,Announced a $15M Series C round.
+SIG-00765,ACC-0158,new_finance_leader,2026-04-26 08:56:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00766,ACC-0172,ap_job_posting,2026-04-27 02:13:00,3,Posted an opening for an AP Team Lead.
+SIG-00767,ACC-0118,headcount_growth,2026-04-27 19:13:00,1,Headcount grew about 18% over the last six months.
+SIG-00768,ACC-0004,headcount_growth,2026-04-27 21:27:00,1,Headcount grew about 15% over the last six months.
+SIG-00769,ACC-0054,new_finance_leader,2026-04-28 11:53:00,3,Named a new CFO who started in the last month.
+SIG-00770,ACC-0177,headcount_growth,2026-04-28 23:47:00,2,Headcount grew about 21% over the last six months.
+SIG-00771,ACC-0002,headcount_growth,2026-04-29 21:15:00,2,Headcount grew about 14% over the last six months.
+SIG-00772,ACC-0025,ap_job_posting,2026-04-30 02:47:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00773,ACC-0207,headcount_growth,2026-04-30 15:02:00,2,Headcount grew about 27% over the last six months.
+SIG-00774,ACC-0053,erp_migration,2026-04-30 19:49:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00775,ACC-0344,competitor_review,2026-04-30 23:13:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00776,ACC-0252,erp_migration,2026-04-30 23:36:00,1,Job posts and press point to a move onto Sage Intacct.
+SIG-00777,ACC-0199,ap_job_posting,2026-05-01 04:22:00,2,Posted an opening for a Payables Coordinator.
+SIG-00778,ACC-0024,intent_spike,2026-05-02 02:18:00,1,Research activity on three-way matching jumped this week.
+SIG-00779,ACC-0344,erp_migration,2026-05-02 06:27:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00780,ACC-0193,headcount_growth,2026-05-03 03:03:00,3,Headcount grew about 15% over the last six months.
+SIG-00781,ACC-0051,competitor_review,2026-05-03 06:18:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00782,ACC-0063,erp_migration,2026-05-03 13:39:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00783,ACC-0105,intent_spike,2026-05-03 21:03:00,3,Research activity on invoice processing software jumped this week.
+SIG-00784,ACC-0197,new_finance_leader,2026-05-04 02:41:00,3,Named a new VP of Finance who started in the last month.
+SIG-00785,ACC-0148,competitor_review,2026-05-04 16:09:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00786,ACC-0284,funding_round,2026-05-04 20:13:00,1,Announced a $40M growth equity round.
+SIG-00787,ACC-0001,competitor_review,2026-05-05 00:45:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00788,ACC-0146,new_finance_leader,2026-05-05 08:00:00,1,Named a new CFO who started in the last month.
+SIG-00789,ACC-0332,headcount_growth,2026-05-05 14:53:00,1,Headcount grew about 42% over the last six months.
+SIG-00790,ACC-0183,intent_spike,2026-05-06 02:38:00,3,Research activity on AP automation jumped this week.
+SIG-00791,ACC-0283,ap_job_posting,2026-05-06 08:15:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00792,ACC-0120,intent_spike,2026-05-07 11:14:00,3,Research activity on invoice processing software jumped this week.
+SIG-00793,ACC-0330,intent_spike,2026-05-07 17:41:00,3,Research activity on invoice processing software jumped this week.
+SIG-00794,ACC-0109,erp_migration,2026-05-08 00:34:00,1,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00795,ACC-0049,intent_spike,2026-05-08 02:40:00,1,Research activity on invoice processing software jumped this week.
+SIG-00796,ACC-0063,funding_round,2026-05-08 05:48:00,1,Announced a $40M Series C round.
+SIG-00797,ACC-0235,intent_spike,2026-05-08 15:22:00,2,Research activity on invoice processing software jumped this week.
+SIG-00798,ACC-0052,new_finance_leader,2026-05-09 04:11:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00799,ACC-0096,funding_round,2026-05-09 14:46:00,2,Announced a $25M growth equity round.
+SIG-00800,ACC-0197,ap_job_posting,2026-05-11 17:39:00,3,Posted an opening for a Payables Coordinator.
+SIG-00801,ACC-0341,competitor_review,2026-05-12 02:33:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00802,ACC-0078,ap_job_posting,2026-05-12 19:41:00,1,Posted an opening for an AP Manager.
+SIG-00803,ACC-0049,ap_job_posting,2026-05-12 21:43:00,2,Posted an opening for a Payables Coordinator.
+SIG-00804,ACC-0328,intent_spike,2026-05-13 19:04:00,3,Research activity on approval workflow tools jumped this week.
+SIG-00805,ACC-0240,ap_job_posting,2026-05-14 02:39:00,2,Posted an opening for a Payables Coordinator.
+SIG-00806,ACC-0013,competitor_review,2026-05-14 02:44:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00807,ACC-0294,erp_migration,2026-05-14 22:30:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00808,ACC-0004,competitor_review,2026-05-14 22:32:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00809,ACC-0145,funding_round,2026-05-15 06:14:00,1,Announced a $30M Series A round.
+SIG-00810,ACC-0207,intent_spike,2026-05-15 08:11:00,3,Research activity on AP automation jumped this week.
+SIG-00811,ACC-0276,ap_job_posting,2026-05-15 21:43:00,1,Posted an opening for an AP Team Lead.
+SIG-00812,ACC-0240,funding_round,2026-05-16 05:53:00,3,Announced a $25M debt round.
+SIG-00813,ACC-0128,headcount_growth,2026-05-16 15:08:00,1,Headcount grew about 26% over the last six months.
+SIG-00814,ACC-0084,ap_job_posting,2026-05-18 00:37:00,1,Posted an opening for a Payables Coordinator.
+SIG-00815,ACC-0240,headcount_growth,2026-05-18 04:47:00,3,Headcount grew about 24% over the last six months.
+SIG-00816,ACC-0274,ap_job_posting,2026-05-18 07:16:00,1,Posted an opening for a Payables Coordinator.
+SIG-00817,ACC-0041,intent_spike,2026-05-18 12:38:00,3,Research activity on three-way matching jumped this week.
+SIG-00818,ACC-0170,ap_job_posting,2026-05-18 22:42:00,3,Posted an opening for an AP Team Lead.
+SIG-00819,ACC-0325,intent_spike,2026-05-19 12:30:00,1,Research activity on three-way matching jumped this week.
+SIG-00820,ACC-0184,competitor_review,2026-05-20 06:31:00,3,A finance user reviewed Tallyforge on a software review site.
+SIG-00821,ACC-0085,ap_job_posting,2026-05-21 07:35:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00822,ACC-0024,headcount_growth,2026-05-21 10:50:00,2,Headcount grew about 25% over the last six months.
+SIG-00823,ACC-0078,headcount_growth,2026-05-21 15:40:00,1,Headcount grew about 14% over the last six months.
+SIG-00824,ACC-0028,funding_round,2026-05-21 18:37:00,1,Announced a $60M debt round.
+SIG-00825,ACC-0215,ap_job_posting,2026-05-23 10:15:00,1,Posted an opening for a Senior AP Clerk.
+SIG-00826,ACC-0168,competitor_review,2026-05-23 10:44:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00827,ACC-0084,headcount_growth,2026-05-23 12:52:00,2,Headcount grew about 33% over the last six months.
+SIG-00828,ACC-0001,new_finance_leader,2026-05-24 13:16:00,3,Named a new Head of Accounting who started in the last month.
+SIG-00829,ACC-0302,headcount_growth,2026-05-24 16:24:00,1,Headcount grew about 44% over the last six months.
+SIG-00830,ACC-0096,competitor_review,2026-05-24 17:02:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00831,ACC-0104,erp_migration,2026-05-25 14:12:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00832,ACC-0341,erp_migration,2026-05-25 16:47:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00833,ACC-0197,headcount_growth,2026-05-25 23:57:00,2,Headcount grew about 33% over the last six months.
+SIG-00834,ACC-0011,intent_spike,2026-05-26 05:43:00,1,Research activity on AP automation jumped this week.
+SIG-00835,ACC-0128,intent_spike,2026-05-26 18:43:00,2,Research activity on three-way matching jumped this week.
+SIG-00836,ACC-0021,headcount_growth,2026-05-27 10:24:00,3,Headcount grew about 15% over the last six months.
+SIG-00837,ACC-0062,competitor_review,2026-05-27 12:08:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-00838,ACC-0032,headcount_growth,2026-05-27 17:43:00,2,Headcount grew about 30% over the last six months.
+SIG-00839,ACC-0035,headcount_growth,2026-05-27 18:31:00,1,Headcount grew about 35% over the last six months.
+SIG-00840,ACC-0171,ap_job_posting,2026-05-27 20:38:00,2,Posted an opening for a Payables Coordinator.
+SIG-00841,ACC-0272,competitor_review,2026-05-28 04:43:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-00842,ACC-0328,funding_round,2026-05-28 05:59:00,1,Announced a $25M growth equity round.
+SIG-00843,ACC-0130,erp_migration,2026-05-28 08:00:00,3,Job posts mention an upcoming ERP selection project.
+SIG-00844,ACC-0013,headcount_growth,2026-05-28 20:33:00,3,Headcount grew about 12% over the last six months.
+SIG-00845,ACC-0235,competitor_review,2026-05-29 10:46:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00846,ACC-0330,headcount_growth,2026-05-29 13:04:00,1,Headcount grew about 44% over the last six months.
+SIG-00847,ACC-0001,erp_migration,2026-05-29 17:30:00,2,Job posts and press point to a move onto SAP.
+SIG-00848,ACC-0236,ap_job_posting,2026-05-29 22:10:00,1,Posted an opening for an AP Manager.
+SIG-00849,ACC-0280,intent_spike,2026-05-30 14:33:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-00850,ACC-0179,funding_round,2026-05-31 22:07:00,1,Announced a $8M Series C round.
+SIG-00851,ACC-0090,intent_spike,2026-06-01 01:05:00,2,Research activity on three-way matching jumped this week.
+SIG-00852,ACC-0098,headcount_growth,2026-06-01 14:37:00,1,Headcount grew about 44% over the last six months.
+SIG-00853,ACC-0334,ap_job_posting,2026-06-01 22:15:00,1,Posted an opening for an AP Manager.
+SIG-00854,ACC-0084,competitor_review,2026-06-02 03:45:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00855,ACC-0148,new_finance_leader,2026-06-03 04:16:00,2,Named a new VP of Finance who started in the last month.
+SIG-00856,ACC-0253,headcount_growth,2026-06-03 09:45:00,1,Headcount grew about 30% over the last six months.
+SIG-00857,ACC-0204,headcount_growth,2026-06-04 00:31:00,3,Headcount grew about 39% over the last six months.
+SIG-00858,ACC-0194,ap_job_posting,2026-06-04 01:08:00,1,Posted an opening for an AP Team Lead.
+SIG-00859,ACC-0074,ap_job_posting,2026-06-04 01:29:00,2,Posted an opening for a Payables Coordinator.
+SIG-00860,ACC-0030,new_finance_leader,2026-06-04 18:55:00,1,Named a new VP of Finance who started in the last month.
+SIG-00861,ACC-0144,intent_spike,2026-06-04 18:57:00,2,Research activity on AP automation jumped this week.
+SIG-00862,ACC-0289,ap_job_posting,2026-06-05 15:40:00,1,Posted an opening for a Payables Coordinator.
+SIG-00863,ACC-0197,ap_job_posting,2026-06-05 23:00:00,3,Posted an opening for an AP Manager.
+SIG-00864,ACC-0204,headcount_growth,2026-06-06 00:26:00,2,Headcount grew about 32% over the last six months.
+SIG-00865,ACC-0128,erp_migration,2026-06-06 19:22:00,1,Job posts and press point to a move onto Sage Intacct.
+SIG-00866,ACC-0274,intent_spike,2026-06-07 11:30:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00867,ACC-0328,intent_spike,2026-06-08 04:16:00,1,Research activity on AP automation jumped this week.
+SIG-00868,ACC-0007,ap_job_posting,2026-06-08 06:47:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00869,ACC-0011,erp_migration,2026-06-08 14:15:00,3,Job posts and press point to a move onto SAP.
+SIG-00870,ACC-0023,intent_spike,2026-06-08 21:45:00,1,Research activity on invoice processing software jumped this week.
+SIG-00871,ACC-0052,headcount_growth,2026-06-09 03:09:00,1,Headcount grew about 26% over the last six months.
+SIG-00872,ACC-0253,ap_job_posting,2026-06-10 00:45:00,3,Posted an opening for a Payables Coordinator.
+SIG-00873,ACC-0084,erp_migration,2026-06-10 16:46:00,3,Job posts and press point to a move onto SAP.
+SIG-00874,ACC-0077,intent_spike,2026-06-11 18:34:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00875,ACC-0030,headcount_growth,2026-06-12 03:00:00,1,Headcount grew about 19% over the last six months.
+SIG-00876,ACC-0084,headcount_growth,2026-06-12 10:47:00,2,Headcount grew about 24% over the last six months.
+SIG-00877,ACC-0220,headcount_growth,2026-06-12 15:14:00,2,Headcount grew about 28% over the last six months.
+SIG-00878,ACC-0173,new_finance_leader,2026-06-12 16:20:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00879,ACC-0113,competitor_review,2026-06-13 08:12:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00880,ACC-0287,headcount_growth,2026-06-14 02:47:00,1,Headcount grew about 25% over the last six months.
+SIG-00881,ACC-0084,new_finance_leader,2026-06-14 10:36:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00882,ACC-0301,new_finance_leader,2026-06-14 14:41:00,1,Named a new Controller who started in the last month.
+SIG-00883,ACC-0342,funding_round,2026-06-14 20:08:00,3,Announced a $25M Series B round.
+SIG-00884,ACC-0043,intent_spike,2026-06-14 20:41:00,2,Research activity on invoice processing software jumped this week.
+SIG-00885,ACC-0359,erp_migration,2026-06-14 20:43:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00886,ACC-0345,new_finance_leader,2026-06-15 07:53:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00887,ACC-0132,intent_spike,2026-06-15 08:38:00,1,Research activity on three-way matching jumped this week.
+SIG-00888,ACC-0217,ap_job_posting,2026-06-16 16:21:00,1,Posted an opening for a Payables Coordinator.
+SIG-00889,ACC-0035,funding_round,2026-06-16 17:06:00,1,Announced a $25M Series A round.
+SIG-00890,ACC-0359,new_finance_leader,2026-06-16 21:54:00,2,Named a new VP of Finance who started in the last month.
+SIG-00891,ACC-0039,new_finance_leader,2026-06-16 22:26:00,3,Named a new CFO who started in the last month.
+SIG-00892,ACC-0359,intent_spike,2026-06-17 01:31:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-00893,ACC-0175,headcount_growth,2026-06-17 03:08:00,1,Headcount grew about 15% over the last six months.
+SIG-00894,ACC-0011,funding_round,2026-06-17 10:08:00,1,Announced a $20M Series C round.
+SIG-00895,ACC-0176,competitor_review,2026-06-20 01:48:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00896,ACC-0276,erp_migration,2026-06-21 09:58:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00897,ACC-0246,headcount_growth,2026-06-21 20:29:00,1,Headcount grew about 14% over the last six months.
+SIG-00898,ACC-0062,funding_round,2026-06-22 02:17:00,2,Announced a $12M debt round.
+SIG-00899,ACC-0346,erp_migration,2026-06-22 10:46:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00900,ACC-0166,new_finance_leader,2026-06-22 22:06:00,3,Named a new VP of Finance who started in the last month.
+SIG-00901,ACC-0113,intent_spike,2026-06-23 02:39:00,1,Research activity on three-way matching jumped this week.
+SIG-00902,ACC-0007,erp_migration,2026-06-23 13:29:00,1,Job posts and press point to a move onto NetSuite.
+SIG-00903,ACC-0314,intent_spike,2026-06-23 18:33:00,2,Research activity on AP automation jumped this week.
+SIG-00904,ACC-0212,intent_spike,2026-06-24 00:00:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00905,ACC-0054,erp_migration,2026-06-24 17:07:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00906,ACC-0144,erp_migration,2026-06-24 23:46:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00907,ACC-0341,intent_spike,2026-06-25 02:48:00,2,Research activity on three-way matching jumped this week.
+SIG-00908,ACC-0257,erp_migration,2026-06-25 03:40:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00909,ACC-0216,headcount_growth,2026-06-25 09:02:00,1,Headcount grew about 38% over the last six months.
+SIG-00910,ACC-0287,new_finance_leader,2026-06-25 12:18:00,2,Named a new Head of Accounting who started in the last month.
+SIG-00911,ACC-0175,intent_spike,2026-06-25 12:33:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00912,ACC-0043,ap_job_posting,2026-06-25 23:44:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00913,ACC-0265,new_finance_leader,2026-06-26 00:12:00,2,Named a new CFO who started in the last month.
+SIG-00914,ACC-0345,ap_job_posting,2026-06-26 08:53:00,2,Posted an opening for an AP Team Lead.
+SIG-00915,ACC-0188,headcount_growth,2026-06-26 12:28:00,1,Headcount grew about 18% over the last six months.
+SIG-00916,ACC-0290,headcount_growth,2026-06-26 15:53:00,3,Headcount grew about 15% over the last six months.
+SIG-00917,ACC-0252,ap_job_posting,2026-06-26 15:59:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-00918,ACC-0332,erp_migration,2026-06-26 20:32:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00919,ACC-0175,erp_migration,2026-06-27 07:11:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-00920,ACC-0128,ap_job_posting,2026-06-27 12:36:00,2,Posted an opening for a Payables Coordinator.
+SIG-00921,ACC-0300,new_finance_leader,2026-06-28 01:32:00,1,Named a new Controller who started in the last month.
+SIG-00922,ACC-0204,competitor_review,2026-06-28 02:11:00,3,A finance user reviewed Quillstack on a software review site.
+SIG-00923,ACC-0134,funding_round,2026-06-29 01:32:00,1,Announced a $40M debt round.
+SIG-00924,ACC-0188,erp_migration,2026-06-29 01:39:00,1,Job posts mention an upcoming ERP selection project.
+SIG-00925,ACC-0291,funding_round,2026-06-29 06:38:00,3,Announced a $75M growth equity round.
+SIG-00926,ACC-0318,intent_spike,2026-06-29 10:14:00,2,Research activity on invoice processing software jumped this week.
+SIG-00927,ACC-0329,funding_round,2026-06-29 19:23:00,2,Announced a $40M debt round.
+SIG-00928,ACC-0058,funding_round,2026-06-29 22:42:00,3,Announced a $75M debt round.
+SIG-00929,ACC-0336,competitor_review,2026-06-30 00:34:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-00930,ACC-0290,new_finance_leader,2026-06-30 01:34:00,1,Named a new Head of Accounting who started in the last month.
+SIG-00931,ACC-0017,intent_spike,2026-06-30 09:00:00,1,Research activity on invoice processing software jumped this week.
+SIG-00932,ACC-0088,new_finance_leader,2026-06-30 17:10:00,1,Named a new Controller who started in the last month.
+SIG-00933,ACC-0002,headcount_growth,2026-06-30 22:23:00,3,Headcount grew about 13% over the last six months.
+SIG-00934,ACC-0124,ap_job_posting,2026-07-01 09:36:00,3,Posted an opening for a Senior AP Clerk.
+SIG-00935,ACC-0324,intent_spike,2026-07-01 12:03:00,2,Research activity on invoice processing software jumped this week.
+SIG-00936,ACC-0276,headcount_growth,2026-07-01 17:42:00,1,Headcount grew about 20% over the last six months.
+SIG-00937,ACC-0300,ap_job_posting,2026-07-01 19:41:00,2,Posted an opening for an AP Manager.
+SIG-00938,ACC-0172,intent_spike,2026-07-02 20:37:00,3,Research activity on vendor payment platforms jumped this week.
+SIG-00939,ACC-0284,ap_job_posting,2026-07-03 16:49:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00940,ACC-0088,intent_spike,2026-07-03 18:49:00,1,Research activity on AP automation jumped this week.
+SIG-00941,ACC-0113,headcount_growth,2026-07-03 20:50:00,1,Headcount grew about 21% over the last six months.
+SIG-00942,ACC-0178,headcount_growth,2026-07-03 22:02:00,2,Headcount grew about 15% over the last six months.
+SIG-00943,ACC-0178,erp_migration,2026-07-04 01:48:00,3,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00944,ACC-0162,intent_spike,2026-07-04 03:33:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00945,ACC-0051,headcount_growth,2026-07-04 22:44:00,2,Headcount grew about 37% over the last six months.
+SIG-00946,ACC-0049,competitor_review,2026-07-05 01:46:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-00947,ACC-0056,funding_round,2026-07-05 05:12:00,1,Announced a $30M Series C round.
+SIG-00948,ACC-0242,competitor_review,2026-07-05 12:48:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00949,ACC-0106,ap_job_posting,2026-07-05 22:31:00,2,Posted an opening for an AP Manager.
+SIG-00950,ACC-0116,intent_spike,2026-07-05 23:53:00,2,Research activity on AP automation jumped this week.
+SIG-00951,ACC-0324,headcount_growth,2026-07-06 01:56:00,2,Headcount grew about 22% over the last six months.
+SIG-00952,ACC-0206,ap_job_posting,2026-07-06 02:00:00,2,Posted an opening for an AP Manager.
+SIG-00953,ACC-0106,funding_round,2026-07-06 03:17:00,2,Announced a $30M growth equity round.
+SIG-00954,ACC-0064,competitor_review,2026-07-06 13:00:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00955,ACC-0244,intent_spike,2026-07-07 10:21:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00956,ACC-0011,intent_spike,2026-07-07 21:18:00,3,Research activity on invoice processing software jumped this week.
+SIG-00957,ACC-0178,funding_round,2026-07-08 05:43:00,3,Announced a $12M growth equity round.
+SIG-00958,ACC-0297,intent_spike,2026-07-08 06:45:00,3,Research activity on invoice processing software jumped this week.
+SIG-00959,ACC-0257,intent_spike,2026-07-08 09:02:00,1,Research activity on invoice processing software jumped this week.
+SIG-00960,ACC-0188,ap_job_posting,2026-07-08 16:17:00,2,Posted an opening for a Senior AP Clerk.
+SIG-00961,ACC-0071,headcount_growth,2026-07-09 04:43:00,2,Headcount grew about 16% over the last six months.
+SIG-00962,ACC-0132,ap_job_posting,2026-07-09 05:34:00,3,Posted an opening for an AP Team Lead.
+SIG-00963,ACC-0286,intent_spike,2026-07-09 06:21:00,2,Research activity on approval workflow tools jumped this week.
+SIG-00964,ACC-0261,competitor_review,2026-07-09 13:02:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00965,ACC-0072,new_finance_leader,2026-07-09 20:37:00,2,Named a new Controller who started in the last month.
+SIG-00966,ACC-0162,new_finance_leader,2026-07-10 01:38:00,3,Named a new VP of Finance who started in the last month.
+SIG-00967,ACC-0345,erp_migration,2026-07-10 11:20:00,1,Job posts and press point to a move onto SAP.
+SIG-00968,ACC-0018,competitor_review,2026-07-10 23:30:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-00969,ACC-0178,ap_job_posting,2026-07-11 01:35:00,1,Posted an opening for an AP Team Lead.
+SIG-00970,ACC-0115,ap_job_posting,2026-07-11 04:13:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00971,ACC-0178,erp_migration,2026-07-11 11:59:00,2,Job posts mention an upcoming ERP selection project.
+SIG-00972,ACC-0182,erp_migration,2026-07-13 15:53:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00973,ACC-0257,intent_spike,2026-07-13 18:13:00,1,Research activity on approval workflow tools jumped this week.
+SIG-00974,ACC-0037,headcount_growth,2026-07-13 18:30:00,3,Headcount grew about 12% over the last six months.
+SIG-00975,ACC-0115,competitor_review,2026-07-13 19:40:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-00976,ACC-0243,competitor_review,2026-07-14 05:05:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00977,ACC-0006,ap_job_posting,2026-07-14 11:16:00,1,Posted an opening for an AP Team Lead.
+SIG-00978,ACC-0073,competitor_review,2026-07-15 04:50:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00979,ACC-0178,ap_job_posting,2026-07-16 03:49:00,1,Posted an opening for an AP Manager.
+SIG-00980,ACC-0257,new_finance_leader,2026-07-16 11:15:00,2,Named a new VP of Finance who started in the last month.
+SIG-00981,ACC-0058,competitor_review,2026-07-16 15:38:00,3,A finance user reviewed Tallyforge on a software review site.
+SIG-00982,ACC-0162,funding_round,2026-07-16 18:29:00,3,Announced a $20M debt round.
+SIG-00983,ACC-0058,erp_migration,2026-07-16 20:49:00,2,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-00984,ACC-0052,competitor_review,2026-07-18 02:45:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-00985,ACC-0340,ap_job_posting,2026-07-18 20:55:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-00986,ACC-0154,erp_migration,2026-07-19 06:38:00,3,Job posts and press point to a move onto NetSuite.
+SIG-00987,ACC-0162,competitor_review,2026-07-20 05:02:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-00988,ACC-0006,competitor_review,2026-07-20 11:54:00,2,A finance user reviewed Tallyforge on a software review site.
+SIG-00989,ACC-0214,erp_migration,2026-07-21 09:32:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-00990,ACC-0034,new_finance_leader,2026-07-21 14:40:00,3,Named a new CFO who started in the last month.
+SIG-00991,ACC-0150,headcount_growth,2026-07-23 00:20:00,1,Headcount grew about 44% over the last six months.
+SIG-00992,ACC-0248,intent_spike,2026-07-24 03:49:00,1,Research activity on three-way matching jumped this week.
+SIG-00993,ACC-0115,new_finance_leader,2026-07-24 08:58:00,2,Named a new Controller who started in the last month.
+SIG-00994,ACC-0139,intent_spike,2026-07-25 03:21:00,3,Research activity on three-way matching jumped this week.
+SIG-00995,ACC-0023,new_finance_leader,2026-07-25 11:53:00,1,Named a new CFO who started in the last month.
+SIG-00996,ACC-0243,erp_migration,2026-07-25 13:12:00,2,Job posts and press point to a move onto NetSuite.
+SIG-00997,ACC-0154,intent_spike,2026-07-25 14:00:00,3,Research activity on AP automation jumped this week.
+SIG-00998,ACC-0243,ap_job_posting,2026-07-26 07:06:00,2,Posted an opening for an AP Team Lead.
+SIG-00999,ACC-0180,intent_spike,2026-07-27 03:09:00,3,Research activity on three-way matching jumped this week.
+SIG-01000,ACC-0221,ap_job_posting,2026-07-28 10:19:00,2,Posted an opening for a Payables Coordinator.
+SIG-01001,ACC-0324,new_finance_leader,2026-07-28 11:26:00,2,Named a new Head of Accounting who started in the last month.
+SIG-01002,ACC-0295,competitor_review,2026-07-28 13:51:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-01003,ACC-0244,intent_spike,2026-07-29 00:08:00,1,Research activity on AP automation jumped this week.
+SIG-01004,ACC-0260,ap_job_posting,2026-07-29 01:26:00,1,Posted an opening for a Senior AP Clerk.
+SIG-01005,ACC-0013,ap_job_posting,2026-07-29 09:45:00,1,Posted an opening for a Payables Coordinator.
+SIG-01006,ACC-0023,competitor_review,2026-08-02 01:36:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-01007,ACC-0254,intent_spike,2026-08-02 10:47:00,2,Research activity on AP automation jumped this week.
+SIG-01008,ACC-0302,ap_job_posting,2026-08-02 15:08:00,1,Posted an opening for an AP Manager.
+SIG-01009,ACC-0331,headcount_growth,2026-08-02 23:47:00,1,Headcount grew about 30% over the last six months.
+SIG-01010,ACC-0295,intent_spike,2026-08-03 10:54:00,3,Research activity on AP automation jumped this week.
+SIG-01011,ACC-0073,headcount_growth,2026-08-03 11:37:00,2,Headcount grew about 34% over the last six months.
+SIG-01012,ACC-0073,new_finance_leader,2026-08-03 17:46:00,1,Named a new VP of Finance who started in the last month.
+SIG-01013,ACC-0121,funding_round,2026-08-03 21:28:00,2,Announced a $12M Series C round.
+SIG-01014,ACC-0162,erp_migration,2026-08-05 01:30:00,3,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-01015,ACC-0142,new_finance_leader,2026-08-05 15:54:00,1,Named a new Controller who started in the last month.
+SIG-01016,ACC-0298,headcount_growth,2026-08-05 22:21:00,2,Headcount grew about 18% over the last six months.
+SIG-01017,ACC-0183,new_finance_leader,2026-08-05 23:28:00,1,Named a new CFO who started in the last month.
+SIG-01018,ACC-0182,intent_spike,2026-08-06 23:22:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01019,ACC-0272,competitor_review,2026-08-07 20:28:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-01020,ACC-0126,headcount_growth,2026-08-08 21:42:00,3,Headcount grew about 35% over the last six months.
+SIG-01021,ACC-0073,headcount_growth,2026-08-11 02:19:00,3,Headcount grew about 21% over the last six months.
+SIG-01022,ACC-0152,funding_round,2026-08-11 21:30:00,3,Announced a $25M Series B round.
+SIG-01023,ACC-0351,headcount_growth,2026-08-12 00:11:00,2,Headcount grew about 28% over the last six months.
+SIG-01024,ACC-0319,competitor_review,2026-08-12 09:02:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-01025,ACC-0183,intent_spike,2026-08-12 13:25:00,2,Research activity on AP automation jumped this week.
+SIG-01026,ACC-0321,headcount_growth,2026-08-13 13:00:00,3,Headcount grew about 42% over the last six months.
+SIG-01027,ACC-0183,headcount_growth,2026-08-13 16:56:00,2,Headcount grew about 18% over the last six months.
+SIG-01028,ACC-0071,competitor_review,2026-08-13 23:28:00,3,A finance user reviewed Remitrix on a software review site.
+SIG-01029,ACC-0271,headcount_growth,2026-08-14 11:50:00,1,Headcount grew about 37% over the last six months.
+SIG-01030,ACC-0035,ap_job_posting,2026-08-14 22:22:00,1,Posted an opening for an AP Team Lead.
+SIG-01031,ACC-0004,erp_migration,2026-08-15 05:57:00,2,Job posts and press point to a move onto Sage Intacct.
+SIG-01032,ACC-0233,intent_spike,2026-08-15 09:41:00,2,Research activity on AP automation jumped this week.
+SIG-01033,ACC-0243,intent_spike,2026-08-16 08:56:00,2,Research activity on approval workflow tools jumped this week.
+SIG-01034,ACC-0243,headcount_growth,2026-08-16 14:38:00,2,Headcount grew about 39% over the last six months.
+SIG-01035,ACC-0243,ap_job_posting,2026-08-17 08:06:00,1,Posted an opening for an AP Manager.
+SIG-01036,ACC-0083,intent_spike,2026-08-18 01:04:00,2,Research activity on vendor payment platforms jumped this week.
+SIG-01037,ACC-0291,new_finance_leader,2026-08-18 09:01:00,1,Named a new Controller who started in the last month.
+SIG-01038,ACC-0085,new_finance_leader,2026-08-19 08:24:00,2,Named a new VP of Finance who started in the last month.
+SIG-01039,ACC-0272,erp_migration,2026-08-19 11:08:00,3,Job posts and press point to a move onto NetSuite.
+SIG-01040,ACC-0272,ap_job_posting,2026-08-19 23:03:00,1,Posted an opening for an AP Team Lead.
+SIG-01041,ACC-0378,new_finance_leader,2026-08-20 01:52:00,3,Named a new CFO who started in the last month.
+SIG-01042,ACC-0343,intent_spike,2026-08-20 04:00:00,1,Research activity on AP automation jumped this week.
+SIG-01043,ACC-0013,new_finance_leader,2026-08-20 04:55:00,2,Named a new Controller who started in the last month.
+SIG-01044,ACC-0002,intent_spike,2026-08-21 07:52:00,2,Research activity on invoice processing software jumped this week.
+SIG-01045,ACC-0053,headcount_growth,2026-08-22 22:24:00,2,Headcount grew about 16% over the last six months.
+SIG-01046,ACC-0205,erp_migration,2026-08-23 08:15:00,3,Job posts and press point to a move onto NetSuite.
+SIG-01047,ACC-0230,new_finance_leader,2026-08-23 17:14:00,1,Named a new Controller who started in the last month.
+SIG-01048,ACC-0206,headcount_growth,2026-08-24 00:13:00,3,Headcount grew about 26% over the last six months.
+SIG-01049,ACC-0154,erp_migration,2026-08-24 06:28:00,1,Job posts and press point to a move onto NetSuite.
+SIG-01050,ACC-0191,ap_job_posting,2026-08-25 04:38:00,1,Posted an opening for an AP Team Lead.
+SIG-01051,ACC-0331,new_finance_leader,2026-08-25 09:15:00,3,Named a new CFO who started in the last month.
+SIG-01052,ACC-0348,funding_round,2026-08-25 10:13:00,2,Announced a $75M Series C round.
+SIG-01053,ACC-0348,ap_job_posting,2026-08-25 13:08:00,1,Posted an opening for an AP Manager.
+SIG-01054,ACC-0133,new_finance_leader,2026-08-25 20:35:00,1,Named a new Controller who started in the last month.
+SIG-01055,ACC-0086,funding_round,2026-08-27 01:47:00,2,Announced a $25M Series B round.
+SIG-01056,ACC-0246,ap_job_posting,2026-08-28 03:31:00,1,Posted an opening for an AP Team Lead.
+SIG-01057,ACC-0242,funding_round,2026-08-28 12:23:00,1,Announced a $20M debt round.
+SIG-01058,ACC-0289,erp_migration,2026-08-28 20:00:00,1,Job posts and press point to a move onto NetSuite.
+SIG-01059,ACC-0122,ap_job_posting,2026-08-29 14:32:00,1,Posted an opening for a Senior AP Clerk.
+SIG-01060,ACC-0246,competitor_review,2026-08-30 00:11:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-01061,ACC-0050,erp_migration,2026-08-30 03:33:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-01062,ACC-0035,funding_round,2026-08-30 08:52:00,3,Announced a $30M growth equity round.
+SIG-01063,ACC-0006,headcount_growth,2026-08-31 19:08:00,1,Headcount grew about 35% over the last six months.
+SIG-01064,ACC-0376,headcount_growth,2026-09-01 09:18:00,3,Headcount grew about 39% over the last six months.
+SIG-01065,ACC-0013,funding_round,2026-09-01 15:47:00,2,Announced a $12M Series B round.
+SIG-01066,ACC-0184,intent_spike,2026-09-01 20:06:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-01067,ACC-0002,new_finance_leader,2026-09-02 18:42:00,2,Named a new Head of Accounting who started in the last month.
+SIG-01068,ACC-0046,ap_job_posting,2026-09-02 21:55:00,2,Posted an opening for an AP Manager.
+SIG-01069,ACC-0005,headcount_growth,2026-09-02 22:48:00,2,Headcount grew about 28% over the last six months.
+SIG-01070,ACC-0128,competitor_review,2026-09-03 02:45:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-01071,ACC-0114,intent_spike,2026-09-03 10:34:00,3,Research activity on AP automation jumped this week.
+SIG-01072,ACC-0094,intent_spike,2026-09-04 06:53:00,2,Research activity on approval workflow tools jumped this week.
+SIG-01073,ACC-0251,funding_round,2026-09-04 15:13:00,2,Announced a $30M growth equity round.
+SIG-01074,ACC-0046,erp_migration,2026-09-04 17:28:00,3,Job posts mention an upcoming ERP selection project.
+SIG-01075,ACC-0351,funding_round,2026-09-04 18:54:00,2,Announced a $30M Series B round.
+SIG-01076,ACC-0034,intent_spike,2026-09-05 00:01:00,1,Research activity on three-way matching jumped this week.
+SIG-01077,ACC-0117,new_finance_leader,2026-09-05 10:45:00,1,Named a new Head of Accounting who started in the last month.
+SIG-01078,ACC-0054,headcount_growth,2026-09-05 19:52:00,2,Headcount grew about 21% over the last six months.
+SIG-01079,ACC-0376,erp_migration,2026-09-06 01:34:00,2,Job posts and press point to a move onto SAP.
+SIG-01080,ACC-0098,headcount_growth,2026-09-07 06:48:00,2,Headcount grew about 38% over the last six months.
+SIG-01081,ACC-0008,competitor_review,2026-09-07 06:55:00,3,A finance user reviewed Quillstack on a software review site.
+SIG-01082,ACC-0243,erp_migration,2026-09-07 13:16:00,1,Job posts and press point to a move onto NetSuite.
+SIG-01083,ACC-0027,new_finance_leader,2026-09-07 14:13:00,2,Named a new CFO who started in the last month.
+SIG-01084,ACC-0294,ap_job_posting,2026-09-08 15:25:00,2,Posted an opening for an Accounts Payable Specialist.
+SIG-01085,ACC-0191,funding_round,2026-09-08 19:05:00,2,Announced a $60M Series A round.
+SIG-01086,ACC-0104,ap_job_posting,2026-09-10 00:10:00,2,Posted an opening for a Payables Coordinator.
+SIG-01087,ACC-0122,competitor_review,2026-09-10 03:52:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-01088,ACC-0206,ap_job_posting,2026-09-11 21:08:00,1,Posted an opening for a Senior AP Clerk.
+SIG-01089,ACC-0094,competitor_review,2026-09-11 22:40:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-01090,ACC-0343,ap_job_posting,2026-09-11 23:51:00,2,Posted an opening for a Senior AP Clerk.
+SIG-01091,ACC-0047,headcount_growth,2026-09-12 16:03:00,1,Headcount grew about 28% over the last six months.
+SIG-01092,ACC-0011,ap_job_posting,2026-09-12 20:31:00,1,Posted an opening for an AP Manager.
+SIG-01093,ACC-0263,erp_migration,2026-09-13 03:19:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-01094,ACC-0128,new_finance_leader,2026-09-13 14:08:00,2,Named a new Controller who started in the last month.
+SIG-01095,ACC-0022,headcount_growth,2026-09-14 03:46:00,1,Headcount grew about 27% over the last six months.
+SIG-01096,ACC-0376,ap_job_posting,2026-09-14 13:48:00,3,Posted an opening for an AP Manager.
+SIG-01097,ACC-0070,headcount_growth,2026-09-15 01:01:00,1,Headcount grew about 43% over the last six months.
+SIG-01098,ACC-0036,headcount_growth,2026-09-15 12:38:00,2,Headcount grew about 33% over the last six months.
+SIG-01099,ACC-0109,intent_spike,2026-09-16 01:41:00,2,Research activity on invoice processing software jumped this week.
+SIG-01100,ACC-0158,erp_migration,2026-09-16 07:51:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-01101,ACC-0351,new_finance_leader,2026-09-16 18:08:00,3,Named a new Head of Accounting who started in the last month.
+SIG-01102,ACC-0276,headcount_growth,2026-09-17 00:06:00,2,Headcount grew about 41% over the last six months.
+SIG-01103,ACC-0390,funding_round,2026-09-17 04:56:00,3,Announced a $15M Series B round.
+SIG-01104,ACC-0158,ap_job_posting,2026-09-17 16:27:00,2,Posted an opening for an AP Manager.
+SIG-01105,ACC-0286,headcount_growth,2026-09-18 05:01:00,2,Headcount grew about 40% over the last six months.
+SIG-01106,ACC-0156,headcount_growth,2026-09-18 08:18:00,1,Headcount grew about 26% over the last six months.
+SIG-01107,ACC-0390,competitor_review,2026-09-18 11:55:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-01108,ACC-0173,intent_spike,2026-09-18 13:10:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01109,ACC-0040,headcount_growth,2026-09-18 17:20:00,3,Headcount grew about 24% over the last six months.
+SIG-01110,ACC-0128,intent_spike,2026-09-18 17:30:00,1,Research activity on invoice processing software jumped this week.
+SIG-01111,ACC-0213,headcount_growth,2026-09-20 13:45:00,1,Headcount grew about 41% over the last six months.
+SIG-01112,ACC-0075,funding_round,2026-09-20 15:00:00,2,Announced a $15M Series C round.
+SIG-01113,ACC-0234,ap_job_posting,2026-09-21 15:33:00,1,Posted an opening for a Senior AP Clerk.
+SIG-01114,ACC-0145,intent_spike,2026-09-22 01:27:00,1,Research activity on invoice processing software jumped this week.
+SIG-01115,ACC-0122,intent_spike,2026-09-23 03:37:00,1,Research activity on invoice processing software jumped this week.
+SIG-01116,ACC-0067,new_finance_leader,2026-09-24 12:29:00,2,Named a new CFO who started in the last month.
+SIG-01117,ACC-0212,headcount_growth,2026-09-24 14:16:00,3,Headcount grew about 39% over the last six months.
+SIG-01118,ACC-0094,headcount_growth,2026-09-24 16:14:00,3,Headcount grew about 41% over the last six months.
+SIG-01119,ACC-0145,ap_job_posting,2026-09-25 06:53:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-01120,ACC-0388,erp_migration,2026-09-25 09:38:00,3,Job posts and press point to a move onto Microsoft Dynamics 365.
+SIG-01121,ACC-0256,new_finance_leader,2026-09-25 19:10:00,2,Named a new CFO who started in the last month.
+SIG-01122,ACC-0034,competitor_review,2026-09-26 01:44:00,3,A finance user reviewed Vouchwell on a software review site.
+SIG-01123,ACC-0388,competitor_review,2026-09-26 12:09:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-01124,ACC-0332,erp_migration,2026-09-26 19:07:00,2,Job posts and press point to a move onto NetSuite.
+SIG-01125,ACC-0311,intent_spike,2026-09-27 09:39:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01126,ACC-0351,erp_migration,2026-09-28 15:20:00,2,Job posts and press point to a move onto NetSuite.
+SIG-01127,ACC-0331,intent_spike,2026-09-28 20:02:00,1,Research activity on invoice processing software jumped this week.
+SIG-01128,ACC-0021,ap_job_posting,2026-09-29 23:56:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-01129,ACC-0158,intent_spike,2026-09-30 14:21:00,2,Research activity on approval workflow tools jumped this week.
+SIG-01130,ACC-0013,ap_job_posting,2026-10-01 19:11:00,1,Posted an opening for a Payables Coordinator.
+SIG-01131,ACC-0114,new_finance_leader,2026-10-02 02:07:00,2,Named a new Head of Accounting who started in the last month.
+SIG-01132,ACC-0243,intent_spike,2026-10-02 15:32:00,1,Research activity on AP automation jumped this week.
+SIG-01133,ACC-0047,headcount_growth,2026-10-02 21:20:00,2,Headcount grew about 32% over the last six months.
+SIG-01134,ACC-0355,headcount_growth,2026-10-04 12:57:00,1,Headcount grew about 36% over the last six months.
+SIG-01135,ACC-0339,new_finance_leader,2026-10-04 17:58:00,1,Named a new Controller who started in the last month.
+SIG-01136,ACC-0387,headcount_growth,2026-10-05 20:10:00,3,Headcount grew about 12% over the last six months.
+SIG-01137,ACC-0071,headcount_growth,2026-10-06 15:25:00,1,Headcount grew about 15% over the last six months.
+SIG-01138,ACC-0031,competitor_review,2026-10-07 07:40:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-01139,ACC-0269,funding_round,2026-10-07 23:21:00,2,Announced a $30M growth equity round.
+SIG-01140,ACC-0303,new_finance_leader,2026-10-08 04:06:00,1,Named a new CFO who started in the last month.
+SIG-01141,ACC-0201,intent_spike,2026-10-08 08:02:00,2,Research activity on invoice processing software jumped this week.
+SIG-01142,ACC-0087,new_finance_leader,2026-10-10 14:09:00,3,Named a new CFO who started in the last month.
+SIG-01143,ACC-0387,intent_spike,2026-10-11 17:03:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01144,ACC-0097,erp_migration,2026-10-12 06:22:00,2,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-01145,ACC-0070,ap_job_posting,2026-10-12 09:04:00,2,Posted an opening for an AP Team Lead.
+SIG-01146,ACC-0283,intent_spike,2026-10-12 16:35:00,3,Research activity on approval workflow tools jumped this week.
+SIG-01147,ACC-0010,intent_spike,2026-10-13 14:16:00,1,Research activity on invoice processing software jumped this week.
+SIG-01148,ACC-0317,competitor_review,2026-10-14 05:28:00,1,A finance user reviewed Quillstack on a software review site.
+SIG-01149,ACC-0363,erp_migration,2026-10-14 22:39:00,1,Finance team is evaluating a move off spreadsheets to a new ERP.
+SIG-01150,ACC-0070,intent_spike,2026-10-15 04:24:00,2,Research activity on AP automation jumped this week.
+SIG-01151,ACC-0232,intent_spike,2026-10-15 05:49:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01152,ACC-0155,new_finance_leader,2026-10-15 16:44:00,3,Named a new Controller who started in the last month.
+SIG-01153,ACC-0227,funding_round,2026-10-16 05:43:00,3,Announced a $12M Series A round.
+SIG-01154,ACC-0058,headcount_growth,2026-10-16 14:31:00,2,Headcount grew about 15% over the last six months.
+SIG-01155,ACC-0210,ap_job_posting,2026-10-17 12:03:00,1,Posted an opening for a Payables Coordinator.
+SIG-01156,ACC-0001,erp_migration,2026-10-17 14:52:00,3,Job posts and press point to a move onto SAP.
+SIG-01157,ACC-0145,funding_round,2026-10-17 23:40:00,1,Announced a $25M Series C round.
+SIG-01158,ACC-0336,ap_job_posting,2026-10-18 01:37:00,3,Posted an opening for a Senior AP Clerk.
+SIG-01159,ACC-0331,new_finance_leader,2026-10-18 03:31:00,2,Named a new VP of Finance who started in the last month.
+SIG-01160,ACC-0210,new_finance_leader,2026-10-18 03:42:00,2,Named a new Controller who started in the last month.
+SIG-01161,ACC-0260,competitor_review,2026-10-18 04:55:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-01162,ACC-0190,competitor_review,2026-10-18 21:25:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-01163,ACC-0281,competitor_review,2026-10-19 00:46:00,1,A finance user reviewed Remitrix on a software review site.
+SIG-01164,ACC-0255,ap_job_posting,2026-10-19 03:57:00,2,Posted an opening for a Payables Coordinator.
+SIG-01165,ACC-0125,intent_spike,2026-10-19 09:27:00,1,Research activity on AP automation jumped this week.
+SIG-01166,ACC-0044,ap_job_posting,2026-10-19 21:51:00,1,Posted an opening for a Payables Coordinator.
+SIG-01167,ACC-0190,headcount_growth,2026-10-20 00:27:00,3,Headcount grew about 44% over the last six months.
+SIG-01168,ACC-0303,intent_spike,2026-10-20 01:37:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01169,ACC-0165,intent_spike,2026-10-20 14:55:00,1,Research activity on AP automation jumped this week.
+SIG-01170,ACC-0081,headcount_growth,2026-10-21 23:04:00,2,Headcount grew about 36% over the last six months.
+SIG-01171,ACC-0331,ap_job_posting,2026-10-22 18:56:00,1,Posted an opening for an Accounts Payable Specialist.
+SIG-01172,ACC-0227,headcount_growth,2026-10-23 03:56:00,2,Headcount grew about 37% over the last six months.
+SIG-01173,ACC-0242,intent_spike,2026-10-23 04:23:00,2,Research activity on approval workflow tools jumped this week.
+SIG-01174,ACC-0257,headcount_growth,2026-10-23 10:44:00,2,Headcount grew about 28% over the last six months.
+SIG-01175,ACC-0044,headcount_growth,2026-10-24 00:03:00,1,Headcount grew about 28% over the last six months.
+SIG-01176,ACC-0258,ap_job_posting,2026-10-24 14:18:00,1,Posted an opening for a Senior AP Clerk.
+SIG-01177,ACC-0047,new_finance_leader,2026-10-26 14:30:00,1,Named a new Controller who started in the last month.
+SIG-01178,ACC-0283,competitor_review,2026-10-26 15:50:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-01179,ACC-0387,headcount_growth,2026-10-26 17:10:00,1,Headcount grew about 40% over the last six months.
+SIG-01180,ACC-0144,ap_job_posting,2026-10-26 23:45:00,2,Posted an opening for a Payables Coordinator.
+SIG-01181,ACC-0029,competitor_review,2026-10-27 11:02:00,2,A finance user reviewed Vouchwell on a software review site.
+SIG-01182,ACC-0218,intent_spike,2026-10-27 17:14:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-01183,ACC-0283,ap_job_posting,2026-10-27 18:24:00,1,Posted an opening for a Payables Coordinator.
+SIG-01184,ACC-0212,ap_job_posting,2026-10-27 18:41:00,2,Posted an opening for a Payables Coordinator.
+SIG-01185,ACC-0330,funding_round,2026-10-28 13:43:00,1,Announced a $8M Series C round.
+SIG-01186,ACC-0316,headcount_growth,2026-10-28 17:37:00,2,Headcount grew about 14% over the last six months.
+SIG-01187,ACC-0209,competitor_review,2026-10-29 10:27:00,2,A finance user reviewed Remitrix on a software review site.
+SIG-01188,ACC-0318,competitor_review,2026-10-30 00:45:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-01189,ACC-0364,erp_migration,2026-10-30 21:16:00,3,Job posts and press point to a move onto NetSuite.
+SIG-01190,ACC-0093,new_finance_leader,2026-10-30 23:45:00,3,Named a new Controller who started in the last month.
+SIG-01191,ACC-0303,erp_migration,2026-10-31 12:28:00,2,Job posts and press point to a move onto SAP.
+SIG-01192,ACC-0195,new_finance_leader,2026-10-31 12:41:00,3,Named a new Head of Accounting who started in the last month.
+SIG-01193,ACC-0026,new_finance_leader,2026-10-31 13:30:00,1,Named a new Head of Accounting who started in the last month.
+SIG-01194,ACC-0123,competitor_review,2026-10-31 23:50:00,3,A finance user reviewed Quillstack on a software review site.
+SIG-01195,ACC-0341,funding_round,2026-11-01 04:12:00,2,Announced a $12M Series A round.
+SIG-01196,ACC-0304,erp_migration,2026-11-02 05:06:00,1,Job posts mention an upcoming ERP selection project.
+SIG-01197,ACC-0006,competitor_review,2026-11-02 23:30:00,2,A finance user reviewed Quillstack on a software review site.
+SIG-01198,ACC-0179,competitor_review,2026-11-03 14:16:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-01199,ACC-0212,intent_spike,2026-11-03 21:58:00,1,Research activity on invoice processing software jumped this week.
+SIG-01200,ACC-0199,competitor_review,2026-11-03 22:40:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-01201,ACC-0020,ap_job_posting,2026-11-04 00:46:00,2,Posted an opening for an AP Team Lead.
+SIG-01202,ACC-0155,new_finance_leader,2026-11-04 07:00:00,2,Named a new Controller who started in the last month.
+SIG-01203,ACC-0281,intent_spike,2026-11-04 22:28:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01204,ACC-0154,intent_spike,2026-11-05 05:37:00,2,Research activity on AP automation jumped this week.
+SIG-01205,ACC-0100,ap_job_posting,2026-11-05 19:23:00,2,Posted an opening for an AP Team Lead.
+SIG-01206,ACC-0370,erp_migration,2026-11-06 02:04:00,1,Job posts mention an upcoming ERP selection project.
+SIG-01207,ACC-0186,intent_spike,2026-11-06 08:50:00,2,Research activity on AP automation jumped this week.
+SIG-01208,ACC-0304,headcount_growth,2026-11-07 00:59:00,1,Headcount grew about 33% over the last six months.
+SIG-01209,ACC-0364,intent_spike,2026-11-07 14:25:00,1,Research activity on vendor payment platforms jumped this week.
+SIG-01210,ACC-0171,new_finance_leader,2026-11-07 23:19:00,3,Named a new Controller who started in the last month.
+SIG-01211,ACC-0190,funding_round,2026-11-08 14:39:00,2,Announced a $25M Series C round.
+SIG-01212,ACC-0155,headcount_growth,2026-11-09 01:03:00,2,Headcount grew about 30% over the last six months.
+SIG-01213,ACC-0188,headcount_growth,2026-11-09 02:44:00,1,Headcount grew about 23% over the last six months.
+SIG-01214,ACC-0074,intent_spike,2026-11-09 05:12:00,2,Research activity on AP automation jumped this week.
+SIG-01215,ACC-0118,ap_job_posting,2026-11-10 15:03:00,2,Posted an opening for a Senior AP Clerk.
+SIG-01216,ACC-0139,ap_job_posting,2026-11-11 17:14:00,2,Posted an opening for an AP Manager.
+SIG-01217,ACC-0124,intent_spike,2026-11-13 14:06:00,3,Research activity on AP automation jumped this week.
+SIG-01218,ACC-0100,headcount_growth,2026-11-15 10:05:00,3,Headcount grew about 41% over the last six months.
+SIG-01219,ACC-0093,ap_job_posting,2026-11-15 13:17:00,1,Posted an opening for an AP Manager.
+SIG-01220,ACC-0029,funding_round,2026-11-16 13:23:00,2,Announced a $20M Series A round.
+SIG-01221,ACC-0020,intent_spike,2026-11-16 22:39:00,1,Research activity on invoice processing software jumped this week.
+SIG-01222,ACC-0012,ap_job_posting,2026-11-17 04:46:00,2,Posted an opening for a Senior AP Clerk.
+SIG-01223,ACC-0209,intent_spike,2026-11-17 18:32:00,2,Research activity on AP automation jumped this week.
+SIG-01224,ACC-0155,intent_spike,2026-11-19 02:16:00,1,Research activity on approval workflow tools jumped this week.
+SIG-01225,ACC-0102,headcount_growth,2026-11-19 23:28:00,2,Headcount grew about 33% over the last six months.
+SIG-01226,ACC-0099,new_finance_leader,2026-11-20 03:46:00,2,Named a new VP of Finance who started in the last month.
+SIG-01227,ACC-0219,competitor_review,2026-11-20 03:53:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-01228,ACC-0318,headcount_growth,2026-11-20 05:57:00,2,Headcount grew about 16% over the last six months.
+SIG-01229,ACC-0007,erp_migration,2026-11-20 12:02:00,3,Job posts and press point to a move onto NetSuite.
+SIG-01230,ACC-0337,intent_spike,2026-11-20 14:51:00,3,Research activity on invoice processing software jumped this week.
+SIG-01231,ACC-0304,ap_job_posting,2026-11-21 02:30:00,3,Posted an opening for a Payables Coordinator.
+SIG-01232,ACC-0013,headcount_growth,2026-11-22 04:50:00,2,Headcount grew about 38% over the last six months.
+SIG-01233,ACC-0318,funding_round,2026-11-23 06:42:00,1,Announced a $30M Series C round.
+SIG-01234,ACC-0020,headcount_growth,2026-11-24 14:44:00,1,Headcount grew about 13% over the last six months.
+SIG-01235,ACC-0238,competitor_review,2026-11-25 04:36:00,1,A finance user reviewed Vouchwell on a software review site.
+SIG-01236,ACC-0180,ap_job_posting,2026-11-25 08:38:00,2,Posted an opening for a Senior AP Clerk.
+SIG-01237,ACC-0019,funding_round,2026-11-25 13:05:00,3,Announced a $12M debt round.
+SIG-01238,ACC-0373,erp_migration,2026-11-25 13:21:00,2,Job posts and press point to a move onto NetSuite.
+SIG-01239,ACC-0361,intent_spike,2026-11-25 15:59:00,3,Research activity on approval workflow tools jumped this week.
+SIG-01240,ACC-0395,competitor_review,2026-11-26 01:33:00,1,A finance user reviewed Tallyforge on a software review site.
+SIG-01241,ACC-0255,funding_round,2026-11-28 03:03:00,3,Announced a $25M debt round.
+SIG-01242,ACC-0058,intent_spike,2026-11-30 21:37:00,1,Research activity on approval workflow tools jumped this week.
